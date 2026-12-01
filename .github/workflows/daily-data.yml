@@ -49,6 +49,19 @@ jobs:
             echo "NFL offseason, skipping."; exit 0
           fi
           python fetch_fantasypros_leaders.py --year "$year"
+          echo "fetched=true" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild NFL site data
+        id: nflbuild
+        if: steps.nfl.outputs.fetched == 'true'
+        continue-on-error: true
+        working-directory: python/FF pipeline
+        run: |
+          # Skip the ~1 minute Monte Carlo rebuild if the raw weekly data didn't change.
+          if [ -z "$(git status --porcelain -- '../../Past FF Data/20*.csv')" ]; then
+            echo "Raw NFL data unchanged, skipping rebuild."; exit 0
+          fi
+          python build_ff_site_data.py
 
       - name: Commit and push changes
         id: commit
@@ -73,7 +86,7 @@ jobs:
         run: gh workflow run pages.yml --ref main
 
       - name: Fail if a fetch failed
-        if: steps.nba.outcome == 'failure' || steps.nfl.outcome == 'failure'
+        if: steps.nba.outcome == 'failure' || steps.nfl.outcome == 'failure' || steps.nflbuild.outcome == 'failure'
         run: |
-          echo "NBA: ${{ steps.nba.outcome }}, NFL: ${{ steps.nfl.outcome }}"
+          echo "NBA: ${{ steps.nba.outcome }}, NFL fetch: ${{ steps.nfl.outcome }}, NFL build: ${{ steps.nflbuild.outcome }}"
           exit 1

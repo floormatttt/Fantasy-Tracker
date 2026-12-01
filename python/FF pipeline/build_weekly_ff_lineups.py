@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
 """
-Create unique weekly fantasy football lineups from player_points_above_cutoff.csv.
+Create unique weekly fantasy football lineups from a points-above-cutoff CSV.
 
-A lineup contains:
-- 1 QB
-- 2 RB
-- 2 WR
-- 1 TE
-- 2 FLEX (RB/WR/TE)
+The lineup shape comes from a league config (--config, default 10-team
+1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX). Non-default configs read the
+points_above_cutoff.csv that build_ff_datasets.py writes for that config.
 
 Lineups are treated as unique regardless of swapping players between same-position
 slots and FLEX slots. For example, a lineup with the same QB and the same set of
@@ -22,25 +19,21 @@ from __future__ import annotations
 
 import argparse
 import csv
-from itertools import combinations
+from itertools import combinations, product
 from math import comb
 from pathlib import Path
 from typing import Iterable
 
+from league_config import DEFAULT_CONFIG, LeagueConfig, config_by_key
+
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 INPUT_FILE = ROOT_DIR / "Past FF Data" / "player_points_above_cutoff.csv"
+CONFIGS_DIR = ROOT_DIR / "Past FF Data" / "league_configs"
 OUTPUT_DIR = ROOT_DIR / "Past FF Data" / "weekly_lineups"
 
 WEEK_COLUMNS = [str(week) for week in range(1, 19)]
-SKILL_PATTERNS = [
-    (2, 2, 3),
-    (2, 3, 2),
-    (2, 4, 1),
-    (3, 2, 2),
-    (3, 3, 1),
-    (4, 2, 1),
-]
+POSITIONS = ["QB", "RB", "WR", "TE"]
 
 POSITION_RULES = {
     "QB": {"min_games": 7, "avg_threshold": -4.0, "week_threshold": -3.0},
@@ -60,8 +53,14 @@ def parse_float(value: str | None) -> float | None:
     return float(stripped)
 
 
-def load_rows() -> list[dict]:
-    with INPUT_FILE.open(newline="", encoding="utf-8-sig") as csv_file:
+def input_file_for(config: LeagueConfig) -> Path:
+    if config == DEFAULT_CONFIG:
+        return INPUT_FILE
+    return CONFIGS_DIR / config.key / "points_above_cutoff.csv"
+
+
+def load_rows(input_file: Path) -> list[dict]:
+    with input_file.open(newline="", encoding="utf-8-sig") as csv_file:
         return list(csv.DictReader(csv_file))
 
 
@@ -95,87 +94,96 @@ def is_eligible(row: dict, week: str) -> bool:
     return meets_average_rule or meets_week_rule
 
 
-def estimate_lineups(qb_count: int, rb_count: int, wr_count: int, te_count: int) -> int:
+def feasible_patterns(counts: dict[str, int], config: LeagueConfig) -> list[tuple[int, ...]]:
+    return [
+        pattern
+        for pattern in config.lineup_patterns()
+        if all(counts[position] >= need for position, need in zip(POSITIONS, pattern))
+    ]
+
+
+def estimate_lineups(counts: dict[str, int], config: LeagueConfig) -> int:
     total = 0
-    for rb_needed, wr_needed, te_needed in SKILL_PATTERNS:
-        if rb_count < rb_needed or wr_count < wr_needed or te_count < te_needed:
-            continue
-        total += (
-            comb(rb_count, rb_needed)
-            * comb(wr_count, wr_needed)
-            * comb(te_count, te_needed)
-        )
-    return qb_count * total
+    for pattern in feasible_patterns(counts, config):
+        lineups = 1
+        for position, need in zip(POSITIONS, pattern):
+            lineups *= comb(counts[position], need)
+        total += lineups
+    return total
+
+
+def slot_names(config: LeagueConfig) -> list[str]:
+    names = [
+        f"{position.lower()}{index}"
+        for position, count in config.starters
+        for index in range(1, count + 1)
+    ]
+    names += [f"flex{index}" for index in range(1, config.flex + 1)]
+    names += [f"sf{index}" for index in range(1, config.superflex + 1)]
+    return names
 
 
 def build_lineup_row(
     season: str,
     week: str,
-    qb: dict,
-    rb_group: tuple[dict, ...],
-    wr_group: tuple[dict, ...],
-    te_group: tuple[dict, ...],
+    groups: dict[str, tuple[dict, ...]],
+    config: LeagueConfig,
 ) -> dict:
-    sorted_rbs = sort_players(rb_group)
-    sorted_wrs = sort_players(wr_group)
-    sorted_tes = sort_players(te_group)
+    sorted_groups = {position: sort_players(groups[position]) for position in POSITIONS}
 
-    base_rbs = sorted_rbs[:2]
-    base_wrs = sorted_wrs[:2]
-    base_te = sorted_tes[:1]
-    flex_pool = sort_players(sorted_rbs[2:] + sorted_wrs[2:] + sorted_tes[1:])
+    slots: list[dict] = []
+    leftovers: list[dict] = []
+    for position, count in config.starters:
+        slots.extend(sorted_groups[position][:count])
+        leftovers.extend(sorted_groups[position][count:])
 
-    skill_players = sort_players(list(rb_group) + list(wr_group) + list(te_group))
-    lineup_key = " | ".join([player_label(qb)] + [player_label(row) for row in skill_players])
+    # Flex takes the first skill-position leftovers; superflex takes the rest (QBs included).
+    leftovers = sort_players(leftovers)
+    flex_players = [row for row in leftovers if row["Pos"] != "QB"][: config.flex]
+    superflex_players = [row for row in leftovers if not any(row is used for used in flex_players)]
+    slots.extend(flex_players)
+    slots.extend(superflex_players)
 
-    return {
-        "season": season,
-        "week": week,
-        "qb": player_label(qb),
-        "rb1": player_label(base_rbs[0]),
-        "rb2": player_label(base_rbs[1]),
-        "wr1": player_label(base_wrs[0]),
-        "wr2": player_label(base_wrs[1]),
-        "te1": player_label(base_te[0]),
-        "flex1": player_label(flex_pool[0]),
-        "flex2": player_label(flex_pool[1]),
-        "rb_count": str(len(rb_group)),
-        "wr_count": str(len(wr_group)),
-        "te_count": str(len(te_group)),
-        "lineup_key": lineup_key,
-    }
+    skill_players = sort_players(
+        player for position in ("RB", "WR", "TE") for player in sorted_groups[position]
+    )
+    lineup_key = " | ".join(player_label(row) for row in [*sorted_groups["QB"], *skill_players])
+
+    row = {"season": season, "week": week}
+    row.update({name: player_label(player) for name, player in zip(slot_names(config), slots)})
+    row.update({f"{position.lower()}_count": str(len(groups[position])) for position in POSITIONS})
+    row["lineup_key"] = lineup_key
+    return row
 
 
 def write_weekly_lineups(
     rows: list[dict],
+    config: LeagueConfig,
     season: str,
     week: str,
     max_lineups: int,
     force: bool,
 ) -> None:
-    eligible_by_position = {"QB": [], "RB": [], "WR": [], "TE": []}
+    eligible_by_position = {position: [] for position in POSITIONS}
     for row in rows:
         if row["season"] != season:
             continue
         if is_eligible(row, week):
             eligible_by_position[row["Pos"]].append(row)
 
-    qb_players = sort_players(eligible_by_position["QB"])
-    rb_players = sort_players(eligible_by_position["RB"])
-    wr_players = sort_players(eligible_by_position["WR"])
-    te_players = sort_players(eligible_by_position["TE"])
+    players = {position: sort_players(eligible_by_position[position]) for position in POSITIONS}
+    counts = {position: len(players[position]) for position in POSITIONS}
+    estimate = estimate_lineups(counts, config)
 
-    estimate = estimate_lineups(
-        len(qb_players), len(rb_players), len(wr_players), len(te_players)
-    )
-    output_path = OUTPUT_DIR / f"{season}_week_{int(week):02d}_lineups.csv"
+    output_dir = OUTPUT_DIR if config == DEFAULT_CONFIG else OUTPUT_DIR / config.key
+    output_path = output_dir / f"{season}_week_{int(week):02d}_lineups.csv"
 
     print(
-        f"{season} week {week}: QB={len(qb_players)} RB={len(rb_players)} "
-        f"WR={len(wr_players)} TE={len(te_players)} estimated_lineups={estimate}"
+        f"{season} week {week}: QB={counts['QB']} RB={counts['RB']} "
+        f"WR={counts['WR']} TE={counts['TE']} estimated_lineups={estimate}"
     )
 
-    if not qb_players or len(rb_players) < 2 or len(wr_players) < 2 or len(te_players) < 1:
+    if any(counts[position] < need for position, need in config.starters) or estimate == 0:
         print(f"Skipping {season} week {week}: not enough eligible players")
         return
 
@@ -186,21 +194,12 @@ def write_weekly_lineups(
         )
         return
 
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    output_dir.mkdir(parents=True, exist_ok=True)
     fieldnames = [
         "season",
         "week",
-        "qb",
-        "rb1",
-        "rb2",
-        "wr1",
-        "wr2",
-        "te1",
-        "flex1",
-        "flex2",
-        "rb_count",
-        "wr_count",
-        "te_count",
+        *slot_names(config),
+        *[f"{position.lower()}_count" for position in POSITIONS],
         "lineup_key",
     ]
 
@@ -209,24 +208,19 @@ def write_weekly_lineups(
         writer = csv.DictWriter(csv_file, fieldnames=fieldnames)
         writer.writeheader()
 
-        for qb in qb_players:
-            for rb_needed, wr_needed, te_needed in SKILL_PATTERNS:
-                if len(rb_players) < rb_needed or len(wr_players) < wr_needed or len(te_players) < te_needed:
-                    continue
-
-                for rb_group in combinations(rb_players, rb_needed):
-                    for wr_group in combinations(wr_players, wr_needed):
-                        for te_group in combinations(te_players, te_needed):
-                            writer.writerow(
-                                build_lineup_row(season, week, qb, rb_group, wr_group, te_group)
-                            )
-                            lineup_count += 1
+        for pattern in feasible_patterns(counts, config):
+            choices = [combinations(players[position], need) for position, need in zip(POSITIONS, pattern)]
+            for qb_group, rb_group, wr_group, te_group in product(*choices):
+                groups = {"QB": qb_group, "RB": rb_group, "WR": wr_group, "TE": te_group}
+                writer.writerow(build_lineup_row(season, week, groups, config))
+                lineup_count += 1
 
     print(f"Wrote {lineup_count} lineups to {output_path}")
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
+    parser.add_argument("--config", default=DEFAULT_CONFIG.key, help="League config key (see league_config.py)")
     parser.add_argument("--season", help="Only generate lineups for one season")
     parser.add_argument("--week", help="Only generate lineups for one week (1-18)")
     parser.add_argument(
@@ -245,7 +239,8 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    rows = load_rows()
+    config = config_by_key(args.config)
+    rows = load_rows(input_file_for(config))
 
     seasons = sorted({row["season"] for row in rows})
     target_seasons = [args.season] if args.season else seasons
@@ -253,7 +248,7 @@ def main() -> None:
 
     for season in target_seasons:
         for week in target_weeks:
-            write_weekly_lineups(rows, season, week, args.max_lineups, args.force)
+            write_weekly_lineups(rows, config, season, week, args.max_lineups, args.force)
 
 
 if __name__ == "__main__":

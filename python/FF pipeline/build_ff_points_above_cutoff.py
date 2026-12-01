@@ -1,26 +1,24 @@
 #!/usr/bin/env python3
 """
-Build football player CSV outputs in the same wide format as the source
-fantasy football files.
+Points-above-cutoff and WAR for one league configuration.
 
-The points-above-cutoff output replaces each weekly cell with the number of
-points above that week's positional cutoff. A separate WAR output stores
-weekly WAR values plus season-long WAR.
+Each weekly cell becomes the number of points above that week's positional
+cutoff. WAR converts those weekly margins into wins above a replacement lineup,
+using the simulated lineup distribution for the same config.
 
-After those two base CSVs are built, the script also writes two summary CSVs:
-- player_points_above_cutoff_consistency.csv
-- player_weekly_war_consistency.csv
+Cutoffs come from league-wide slot filling (see LeagueConfig):
+1. Fill every position-locked slot: the top teams * starters[pos] at each position.
+2. Fill the flex slots with the best remaining RB/WR/TE.
+3. Fill the superflex slots with the best remaining QB/RB/WR/TE.
+4. A slot's replacement level is the best player eligible for it whom nobody
+   started; a position's cutoff is that of the most flexible slot it can fill.
 
-Each summary CSV contains only:
-- total production
-- average weekly production
-- weekly standard deviation
-- a 0-100 consistency score scaled within each position group
+For the default 10-team config this is the same arithmetic as the original
+hardcoded constants (QB rank 11; top 20 RB / 20 WR / 10 TE, then index 20 of
+the remaining flex pool).
 
-Cutoffs:
-- QB: 11th-highest scorer each week
-- RB/WR/TE: the score of the player after the top 20 RBs, top 20 WRs,
-  top 10 TEs, and top 20 remaining flex-eligible RB/WR/TE players
+This module has no entry point of its own: build_ff_datasets.py runs the whole
+pipeline in memory, so nothing here reads another script's output file.
 """
 
 from __future__ import annotations
@@ -28,30 +26,21 @@ from __future__ import annotations
 import csv
 import math
 from pathlib import Path
-from statistics import NormalDist, pstdev
+from statistics import NormalDist
 from typing import Dict, List
+
+from league_config import FLEX_POSITIONS, POSITIONS, SUPERFLEX_POSITIONS, LeagueConfig
 
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT_DIR / "Past FF Data"
-POINTS_OUTPUT_FILE = DATA_DIR / "player_points_above_cutoff.csv"
-WAR_OUTPUT_FILE = DATA_DIR / "player_weekly_war.csv"
-POINTS_CONSISTENCY_OUTPUT_FILE = DATA_DIR / "player_points_above_cutoff_consistency.csv"
-WAR_CONSISTENCY_OUTPUT_FILE = DATA_DIR / "player_weekly_war_consistency.csv"
-WEEKLY_DISTRIBUTION_FILE = DATA_DIR / "weekly_lineup_distribution_summary.csv"
 
-QB_CUTOFF_RANK = 11
-FLEX_STARTER_COUNTS = {
-    "RB": 20,
-    "WR": 20,
-    "TE": 10,
-}
-FLEX_BENCH_OFFSET = 20
-
-POSITIONS = ["QB", "RB", "WR", "TE"]
 WEEK_COLUMNS = [str(week) for week in range(1, 19)]
 WAR_WEEK_COLUMNS = [f"week {week} WAR" for week in WEEK_COLUMNS]
 STANDARD_NORMAL = NormalDist()
+
+POINTS_FIELDNAMES = ["season", "PLAYER_ID", "#", "Player", "Pos", "Team", "GP", *WEEK_COLUMNS, "AVG", "TTL"]
+WAR_FIELDNAMES = ["season", "PLAYER_ID", "#", "Player", "Pos", "Team", "GP", *WAR_WEEK_COLUMNS, "WAR"]
 
 
 def parse_points(raw_value: str | None) -> float | None:
@@ -85,64 +74,27 @@ def load_rows(file_path: Path) -> List[dict]:
         return rows
 
 
-def load_weekly_distribution_context() -> Dict[tuple[str, str], dict[str, float]]:
-    context: Dict[tuple[str, str], dict[str, float]] = {}
-
-    with WEEKLY_DISTRIBUTION_FILE.open(newline="", encoding="utf-8-sig") as csv_file:
-        for row in csv.DictReader(csv_file):
-            season = (row.get("season") or "").strip()
-            week = (row.get("week") or "").strip()
-            replacement_win_rate = parse_points(row.get("replacement_win_rate"))
-            stdev = parse_points(row.get("stdev"))
-
-            if not season or not week or replacement_win_rate is None or stdev is None or stdev <= 0:
-                continue
-
-            context[(season, week)] = {
-                "replacement_win_rate": replacement_win_rate,
-                "sigma_d": stdev * math.sqrt(2),
-            }
-
-    return context
-
-
-def collect_weekly_scores(rows: List[dict]) -> Dict[str, List[float]]:
-    weekly_scores: Dict[str, List[float]] = {week: [] for week in WEEK_COLUMNS}
-
-    for row in rows:
-        for week in WEEK_COLUMNS:
-            points = parse_points(row.get(week))
-            if points is not None:
-                weekly_scores[week].append(points)
-
-    for scores in weekly_scores.values():
-        scores.sort(reverse=True)
-
-    return weekly_scores
-
-
-def cutoff_for_week(scores: List[float], rank: int) -> float | None:
-    if not scores:
-        return None
-    if len(scores) < rank:
-        return scores[-1]
-    return scores[rank - 1]
-
-
-def score_after_top(scores: List[float], count: int) -> float | None:
-    if not scores:
-        return None
-    if len(scores) <= count:
-        return scores[-1]
-    return scores[count]
-
-
 def season_from_name(file_path: Path) -> str:
     return file_path.stem[:4]
 
 
 def position_from_name(file_path: Path) -> str:
     return file_path.stem[4:].upper()
+
+
+def load_season_rows(data_dir: Path = DATA_DIR) -> Dict[str, Dict[str, List[dict]]]:
+    """Raw weekly source rows, keyed by season then position."""
+    season_rows_by_position: Dict[str, Dict[str, List[dict]]] = {}
+
+    for file_path in sorted(data_dir.glob("20*.csv")):
+        position = position_from_name(file_path)
+        if position not in POSITIONS:
+            continue
+
+        season = season_from_name(file_path)
+        season_rows_by_position.setdefault(season, {})[position] = load_rows(file_path)
+
+    return season_rows_by_position
 
 
 def player_key(row: dict) -> tuple[str, str, str]:
@@ -153,62 +105,147 @@ def player_key(row: dict) -> tuple[str, str, str]:
     )
 
 
+def score_after_top(scores: List[float], count: int) -> float | None:
+    if not scores:
+        return None
+    if len(scores) <= count:
+        return scores[-1]
+    return scores[count]
+
+
+def fill_week(
+    entries_by_position: Dict[str, List[tuple]],
+    config: LeagueConfig,
+) -> tuple[Dict[str, float | None], List[str]]:
+    """
+    Slot-fill one week league-wide and return each slot group's replacement level.
+
+    entries_by_position holds (player_key, points) sorted best first. Returns
+    replacement scores keyed by slot group (QB, RB, WR, TE, plus FLEX and SF when
+    the config has those slots) and the groups whose pool ran out, where the
+    level fell back to the worst eligible player.
+    """
+    exhausted: List[str] = []
+    assigned: set = set()
+    unassigned: Dict[str, List[tuple]] = {}
+
+    for position in POSITIONS:
+        entries = entries_by_position.get(position, [])
+        count = config.league_starters(position)
+        assigned.update(key for key, _ in entries[:count])
+        unassigned[position] = entries[count:]
+
+    def remaining(positions: List[str]) -> List[tuple]:
+        pool = [
+            entry
+            for position in positions
+            for entry in unassigned[position]
+            if entry[0] not in assigned
+        ]
+        pool.sort(key=lambda entry: entry[1], reverse=True)
+        return pool
+
+    for slot_positions, count in (
+        (FLEX_POSITIONS, config.flex_pool_size),
+        (SUPERFLEX_POSITIONS, config.superflex_pool_size),
+    ):
+        if count:
+            assigned.update(key for key, _ in remaining(slot_positions)[:count])
+
+    def replacement(group: str, positions: List[str]) -> float | None:
+        pool = remaining(positions)
+        if pool:
+            return pool[0][1]
+        # Every eligible player started: fall back to the worst of them.
+        every_score = [points for position in positions for _, points in entries_by_position.get(position, [])]
+        if every_score:
+            exhausted.append(group)
+        return min(every_score) if every_score else None
+
+    levels = {position: replacement(position, [position]) for position in POSITIONS}
+    if config.flex:
+        levels["FLEX"] = replacement("FLEX", FLEX_POSITIONS)
+    if config.superflex:
+        levels["SF"] = replacement("SF", SUPERFLEX_POSITIONS)
+    return levels, exhausted
+
+
 def build_weekly_cutoffs_for_season(
     season_rows_by_position: Dict[str, List[dict]],
+    config: LeagueConfig,
 ) -> Dict[str, Dict[str, float | None]]:
-    weekly_cutoffs = {
-        "QB": {week: None for week in WEEK_COLUMNS},
-        "RB": {week: None for week in WEEK_COLUMNS},
-        "WR": {week: None for week in WEEK_COLUMNS},
-        "TE": {week: None for week in WEEK_COLUMNS},
-    }
-
-    qb_scores_by_week = collect_weekly_scores(season_rows_by_position.get("QB", []))
-    for week, scores in qb_scores_by_week.items():
-        weekly_cutoffs["QB"][week] = cutoff_for_week(scores, QB_CUTOFF_RANK)
+    """
+    Weekly cutoffs for one season, keyed by position (QB/RB/WR/TE) and also by
+    slot group (FLEX/SF when present) so callers can price a full lineup.
+    "exhausted" maps each week to the slot groups whose pool ran out.
+    """
+    groups = [*POSITIONS, *(["FLEX"] if config.flex else []), *(["SF"] if config.superflex else [])]
+    weekly_levels: Dict[str, Dict[str, float | None]] = {group: {} for group in groups}
+    weekly_exhausted: Dict[str, List[str]] = {}
 
     for week in WEEK_COLUMNS:
-        selected_keys = set()
-        remaining_entries = []
-
-        for position, starter_count in FLEX_STARTER_COUNTS.items():
-            position_entries = []
+        entries_by_position = {}
+        for position in POSITIONS:
+            entries = []
             for row in season_rows_by_position.get(position, []):
                 points = parse_points(row.get(week))
-                if points is None:
-                    continue
-                position_entries.append((player_key(row), points))
+                if points is not None:
+                    entries.append((player_key(row), points))
+            entries.sort(key=lambda entry: entry[1], reverse=True)
+            entries_by_position[position] = entries
 
-            position_entries.sort(key=lambda entry: entry[1], reverse=True)
-            selected_keys.update(key for key, _ in position_entries[:starter_count])
-            remaining_entries.extend(
-                (key, points) for key, points in position_entries[starter_count:]
-            )
+        if not any(entries_by_position.values()):
+            levels, exhausted = {group: None for group in groups}, []
+        else:
+            levels, exhausted = fill_week(entries_by_position, config)
 
-        remaining_scores = sorted(
-            [points for key, points in remaining_entries if key not in selected_keys],
-            reverse=True,
-        )
-        flex_cutoff = score_after_top(remaining_scores, FLEX_BENCH_OFFSET)
+        for group in groups:
+            weekly_levels[group][week] = levels[group]
+        # Only report groups that actually set a cutoff or price a slot.
+        used_groups = {config.cutoff_stage(position) for position in POSITIONS} | {"FLEX", "SF"}
+        weekly_exhausted[week] = [group for group in exhausted if group in used_groups]
 
-        weekly_cutoffs["RB"][week] = flex_cutoff
-        weekly_cutoffs["WR"][week] = flex_cutoff
-        weekly_cutoffs["TE"][week] = flex_cutoff
-
-    return weekly_cutoffs
+    cutoffs = {position: weekly_levels[config.cutoff_stage(position)] for position in POSITIONS}
+    cutoffs.update({group: weekly_levels[group] for group in groups if group not in POSITIONS})
+    cutoffs["exhausted"] = weekly_exhausted
+    return cutoffs
 
 
-def build_player_row(
+def replacement_lineup_score(
+    season_cutoffs: Dict[str, Dict[str, float | None]],
+    config: LeagueConfig,
+    week: str,
+) -> float | None:
+    """A full lineup of replacement-level players: every slot valued at its cutoff."""
+    slots_by_group: Dict[str, int] = {}
+    for position, count in config.starters:
+        group = config.cutoff_stage(position)
+        slots_by_group[group] = slots_by_group.get(group, 0) + count
+    if config.flex:
+        slots_by_group["FLEX"] = slots_by_group.get("FLEX", 0) + config.flex
+    if config.superflex:
+        slots_by_group["SF"] = slots_by_group.get("SF", 0) + config.superflex
+
+    total = 0.0
+    for group, count in slots_by_group.items():
+        level = season_cutoffs.get(group, {}).get(week)
+        if level is None:
+            return None
+        total += count * level
+    return total
+
+
+def build_points_row(
     season: str,
     position: str,
     source_row: dict,
     weekly_cutoffs: Dict[str, float | None],
-    weekly_distribution_context: Dict[tuple[str, str], dict[str, float]],
 ) -> dict:
-    numeric_diffs: List[float] = []
-    numeric_wars: List[float] = []
+    """Weekly points above cutoff as formatted strings, plus the raw diffs under _diffs."""
+    diffs: Dict[str, float] = {}
     player_row = {
         "season": season,
+        "PLAYER_ID": (source_row.get("PLAYER_ID") or "").strip(),
         "#": "",
         "Player": (source_row.get("Player") or "").strip(),
         "Pos": position,
@@ -223,74 +260,19 @@ def build_player_row(
 
         if points is None or cutoff_points is None:
             player_row[week] = raw_value
-            player_row[f"week {week} WAR"] = ""
             continue
 
         diff = points - cutoff_points
-        numeric_diffs.append(diff)
+        diffs[week] = diff
         player_row[week] = format_points(diff)
 
-        context = weekly_distribution_context.get((season, week))
-        if context is None:
-            player_row[f"week {week} WAR"] = ""
-            continue
-
-        replacement_win_rate = min(
-            max(context["replacement_win_rate"], 1e-9),
-            1 - 1e-9,
-        )
-        sigma_d = context["sigma_d"]
-        weekly_war = (
-            STANDARD_NORMAL.cdf(
-                STANDARD_NORMAL.inv_cdf(replacement_win_rate) + (diff / sigma_d)
-            )
-            - context["replacement_win_rate"]
-        )
-        numeric_wars.append(weekly_war)
-        player_row[f"week {week} WAR"] = format_war(weekly_war)
-
-    total_points = sum(numeric_diffs)
-    average_points = total_points / len(numeric_diffs) if numeric_diffs else 0.0
+    total_points = sum(diffs.values())
+    average_points = total_points / len(diffs) if diffs else 0.0
     player_row["AVG"] = format_points(average_points)
     player_row["TTL"] = format_points(total_points)
-    player_row["WAR"] = format_war(sum(numeric_wars))
+    player_row["_diffs"] = diffs
 
     return player_row
-
-
-def build_points_row(player_row: dict) -> dict:
-    row = {
-        "season": player_row["season"],
-        "#": player_row["#"],
-        "Player": player_row["Player"],
-        "Pos": player_row["Pos"],
-        "Team": player_row["Team"],
-        "GP": player_row["GP"],
-        "AVG": player_row["AVG"],
-        "TTL": player_row["TTL"],
-    }
-
-    for week in WEEK_COLUMNS:
-        row[week] = player_row[week]
-
-    return row
-
-
-def build_war_row(player_row: dict) -> dict:
-    row = {
-        "season": player_row["season"],
-        "#": player_row["#"],
-        "Player": player_row["Player"],
-        "Pos": player_row["Pos"],
-        "Team": player_row["Team"],
-        "GP": player_row["GP"],
-        "WAR": player_row["WAR"],
-    }
-
-    for week_column in WAR_WEEK_COLUMNS:
-        row[week_column] = player_row[week_column]
-
-    return row
 
 
 def played_game_count(row: dict) -> int:
@@ -341,45 +323,24 @@ def should_keep_row(row: dict) -> bool:
     return True
 
 
-def build_output_rows() -> List[dict]:
+def build_points_rows(
+    season_rows_by_position: Dict[str, Dict[str, List[dict]]],
+    cutoffs_by_season: Dict[str, Dict[str, Dict[str, float | None]]],
+) -> List[dict]:
+    """Every kept player-season, ranked by AVG within season and position."""
     output_rows: List[dict] = []
-    weekly_distribution_context = load_weekly_distribution_context()
-    season_rows_by_position: Dict[str, Dict[str, List[dict]]] = {}
-
-    for file_path in sorted(DATA_DIR.glob("*.csv")):
-        position = position_from_name(file_path)
-        if position not in set(POSITIONS):
-            continue
-
-        season = season_from_name(file_path)
-        season_rows_by_position.setdefault(season, {})[position] = load_rows(file_path)
 
     for season in sorted(season_rows_by_position):
         rows_by_position = season_rows_by_position[season]
-        weekly_cutoffs_by_position = build_weekly_cutoffs_for_season(rows_by_position)
+        season_cutoffs = cutoffs_by_season[season]
 
         for position in POSITIONS:
-            source_rows = rows_by_position.get(position, [])
             position_rows = [
-                build_player_row(
-                    season,
-                    position,
-                    source_row,
-                    weekly_cutoffs_by_position[position],
-                    weekly_distribution_context,
-                )
-                for source_row in source_rows
+                build_points_row(season, position, source_row, season_cutoffs[position])
+                for source_row in rows_by_position.get(position, [])
             ]
             position_rows = [row for row in position_rows if should_keep_row(row)]
-
-            position_rows.sort(
-                key=lambda row: (
-                    row["season"],
-                    row["Pos"],
-                    -float(row["AVG"]),
-                    row["Player"],
-                )
-            )
+            position_rows.sort(key=lambda row: (row["season"], row["Pos"], -float(row["AVG"]), row["Player"]))
 
             for index, row in enumerate(position_rows, start=1):
                 row["#"] = str(index)
@@ -389,210 +350,49 @@ def build_output_rows() -> List[dict]:
     return output_rows
 
 
-def average_for_columns(row: dict, value_columns: List[str]) -> float:
-    values = [value for column in value_columns if (value := parse_points(row.get(column))) is not None]
-    if not values:
-        return 0.0
-    return sum(values) / len(values)
+def distribution_context(summary_rows: List[dict]) -> Dict[tuple[str, str], dict[str, float]]:
+    """WAR inputs per (season, week), read from the formatted distribution summary."""
+    context: Dict[tuple[str, str], dict[str, float]] = {}
+
+    for row in summary_rows:
+        season = (row.get("season") or "").strip()
+        week = (row.get("week") or "").strip()
+        replacement_win_rate = parse_points(row.get("replacement_win_rate"))
+        stdev = parse_points(row.get("stdev"))
+
+        if not season or not week or replacement_win_rate is None or stdev is None or stdev <= 0:
+            continue
+
+        context[(season, week)] = {
+            "replacement_win_rate": replacement_win_rate,
+            "sigma_d": stdev * math.sqrt(2),
+        }
+
+    return context
 
 
-def stddev_for_columns(row: dict, value_columns: List[str]) -> float:
-    values = [value for column in value_columns if (value := parse_points(row.get(column))) is not None]
-    if len(values) <= 1:
-        return 0.0
-    return pstdev(values)
-
-
-def slope_for_columns(row: dict, value_columns: List[str]) -> float:
-    points = []
-    for index, column in enumerate(value_columns, start=1):
-        value = parse_points(row.get(column))
-        if value is not None:
-            points.append((index, value))
-
-    if len(points) <= 1:
-        return 0.0
-
-    x_mean = sum(x for x, _ in points) / len(points)
-    y_mean = sum(y for _, y in points) / len(points)
-    numerator = sum((x - x_mean) * (y - y_mean) for x, y in points)
-    denominator = sum((x - x_mean) ** 2 for x, _ in points)
-
-    if math.isclose(denominator, 0.0):
-        return 0.0
-
-    return numerator / denominator
-
-
-def improvement_score_for_columns(row: dict, value_columns: List[str]) -> float:
-    stddev = stddev_for_columns(row, value_columns)
-    if math.isclose(stddev, 0.0):
-        return 50.0
-
-    trend = slope_for_columns(row, value_columns) / stddev
-    powered_trend = math.copysign(abs(trend) ** 0.7, trend)
-    return 50.0 + 50.0 * math.tanh(powered_trend)
-
-
-def add_consistency_scores(rows: List[dict]) -> List[dict]:
-    stdevs_by_position: Dict[str, List[float]] = {}
-
+def add_war(rows: List[dict], context: Dict[tuple[str, str], dict[str, float]]) -> None:
+    """Fill weekly WAR columns and season WAR in place."""
     for row in rows:
-        position = row["Pos"]
-        stdev = float(row["stdev"])
-        stdevs_by_position.setdefault(position, []).append(stdev)
+        weekly_wars: List[float] = []
 
-    ranges_by_position = {
-        position: (min(stdevs), max(stdevs))
-        for position, stdevs in stdevs_by_position.items()
-        if stdevs
-    }
+        for week in WEEK_COLUMNS:
+            column = f"week {week} WAR"
+            diff = row["_diffs"].get(week)
+            week_context = context.get((row["season"], week))
 
-    updated_rows: List[dict] = []
-    for row in rows:
-        updated_row = dict(row)
-        stdev = float(updated_row["stdev"])
-        stdev_min, stdev_max = ranges_by_position[updated_row["Pos"]]
+            if diff is None or week_context is None:
+                row[column] = ""
+                continue
 
-        if math.isclose(stdev_max, stdev_min):
-            score = 100.0
-        else:
-            raw_score = 100.0 * ((stdev_max - stdev) / (stdev_max - stdev_min))
-            score = 100.0 * ((raw_score / 100.0) ** 0.75)
+            replacement_win_rate = min(max(week_context["replacement_win_rate"], 1e-9), 1 - 1e-9)
+            weekly_war = (
+                STANDARD_NORMAL.cdf(
+                    STANDARD_NORMAL.inv_cdf(replacement_win_rate) + (diff / week_context["sigma_d"])
+                )
+                - week_context["replacement_win_rate"]
+            )
+            weekly_wars.append(weekly_war)
+            row[column] = format_war(weekly_war)
 
-        updated_row["consistency_score"] = format_war(score)
-        updated_rows.append(updated_row)
-
-    return updated_rows
-
-
-def build_points_consistency_rows(player_rows: List[dict]) -> List[dict]:
-    rows = []
-    for player_row in player_rows:
-        rows.append(
-            {
-                "season": player_row["season"],
-                "#": player_row["#"],
-                "Player": player_row["Player"],
-                "Pos": player_row["Pos"],
-                "Team": player_row["Team"],
-                "GP": player_row["GP"],
-                "TTL": player_row["TTL"],
-                "AVG": format_points(average_for_columns(player_row, WEEK_COLUMNS)),
-                "stdev": format_war(stddev_for_columns(player_row, WEEK_COLUMNS)),
-                "improvement_score": format_war(
-                    improvement_score_for_columns(player_row, WEEK_COLUMNS)
-                ),
-            }
-        )
-    return add_consistency_scores(rows)
-
-
-def build_war_consistency_rows(player_rows: List[dict]) -> List[dict]:
-    rows = []
-    for player_row in player_rows:
-        rows.append(
-            {
-                "season": player_row["season"],
-                "#": player_row["#"],
-                "Player": player_row["Player"],
-                "Pos": player_row["Pos"],
-                "Team": player_row["Team"],
-                "GP": player_row["GP"],
-                "WAR": player_row["WAR"],
-                "AVG": format_war(average_for_columns(player_row, WAR_WEEK_COLUMNS)),
-                "stdev": format_war(stddev_for_columns(player_row, WAR_WEEK_COLUMNS)),
-                "improvement_score": format_war(
-                    improvement_score_for_columns(player_row, WAR_WEEK_COLUMNS)
-                ),
-            }
-        )
-    return add_consistency_scores(rows)
-
-
-def write_output(rows: List[dict]) -> None:
-    points_fieldnames = [
-        "season",
-        "#",
-        "Player",
-        "Pos",
-        "Team",
-        "GP",
-        *WEEK_COLUMNS,
-        "AVG",
-        "TTL",
-    ]
-    war_fieldnames = [
-        "season",
-        "#",
-        "Player",
-        "Pos",
-        "Team",
-        "GP",
-        *WAR_WEEK_COLUMNS,
-        "WAR",
-    ]
-    points_consistency_fieldnames = [
-        "season",
-        "#",
-        "Player",
-        "Pos",
-        "Team",
-        "GP",
-        "TTL",
-        "AVG",
-        "stdev",
-        "improvement_score",
-        "consistency_score",
-    ]
-    war_consistency_fieldnames = [
-        "season",
-        "#",
-        "Player",
-        "Pos",
-        "Team",
-        "GP",
-        "WAR",
-        "AVG",
-        "stdev",
-        "improvement_score",
-        "consistency_score",
-    ]
-
-    points_rows = [build_points_row(row) for row in rows]
-    war_rows = [build_war_row(row) for row in rows]
-    points_consistency_rows = build_points_consistency_rows(rows)
-    war_consistency_rows = build_war_consistency_rows(rows)
-
-    with POINTS_OUTPUT_FILE.open("w", newline="", encoding="utf-8") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=points_fieldnames)
-        writer.writeheader()
-        writer.writerows(points_rows)
-
-    with WAR_OUTPUT_FILE.open("w", newline="", encoding="utf-8") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=war_fieldnames)
-        writer.writeheader()
-        writer.writerows(war_rows)
-
-    with POINTS_CONSISTENCY_OUTPUT_FILE.open("w", newline="", encoding="utf-8") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=points_consistency_fieldnames)
-        writer.writeheader()
-        writer.writerows(points_consistency_rows)
-
-    with WAR_CONSISTENCY_OUTPUT_FILE.open("w", newline="", encoding="utf-8") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=war_consistency_fieldnames)
-        writer.writeheader()
-        writer.writerows(war_consistency_rows)
-
-
-def main() -> None:
-    rows = build_output_rows()
-    write_output(rows)
-    print(f"Wrote {len(rows)} player rows to {POINTS_OUTPUT_FILE}")
-    print(f"Wrote {len(rows)} player rows to {WAR_OUTPUT_FILE}")
-    print(f"Wrote {len(rows)} player rows to {POINTS_CONSISTENCY_OUTPUT_FILE}")
-    print(f"Wrote {len(rows)} player rows to {WAR_CONSISTENCY_OUTPUT_FILE}")
-
-
-if __name__ == "__main__":
-    main()
+        row["WAR"] = format_war(sum(weekly_wars))

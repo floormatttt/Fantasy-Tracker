@@ -49,14 +49,10 @@ export default function BySeason({ seasons, seasonData, loading, error }) {
     setCurrentPage(1);
   };
 
-  // Auto-select 2025-26 when available, otherwise pick first season
+  // Auto-select the most recent season (e.g. "2026-27" sorts after "2025-26")
   useEffect(() => {
-    if (seasons && seasons.length > 0) {
-      if (seasons.includes('2025-26')) {
-        setSelectedSeason('2025-26');
-      } else if (!selectedSeason) {
-        setSelectedSeason(seasons[0]);
-      }
+    if (seasons && seasons.length > 0 && !selectedSeason) {
+      setSelectedSeason([...seasons].sort().at(-1));
     }
     // only run when seasons list changes
     // eslint-disable-next-line react-hooks/exhaustive-deps

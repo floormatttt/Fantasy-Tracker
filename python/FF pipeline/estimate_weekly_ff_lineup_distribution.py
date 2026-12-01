@@ -1,83 +1,71 @@
 #!/usr/bin/env python3
 """
-Estimate weekly lineup score distributions using Monte Carlo sampling.
+Estimate weekly lineup score distributions for one league config using Monte
+Carlo sampling.
 
-Eligibility is based on player_points_above_cutoff.csv, while lineup scores are
-calculated from the original weekly fantasy-point CSVs in Past FF Data.
+Eligibility is based on points-above-cutoff rows (in memory, for the same
+config), while lineup scores use the original weekly fantasy points.
+
+Draw order matches the original script for configs with a fixed QB count, so
+the default config reproduces the original summary for the same seed.
 """
 
 from __future__ import annotations
 
-import argparse
-import csv
 import random
 import statistics
 from math import comb
-from pathlib import Path
+from typing import Dict, List
 
-from build_ff_points_above_cutoff import (
-    build_weekly_cutoffs_for_season,
-    load_rows as load_source_rows,
-    position_from_name,
-    season_from_name,
-)
-from build_weekly_ff_lineups import INPUT_FILE, POSITION_RULES, SKILL_PATTERNS, parse_float
+from build_ff_points_above_cutoff import POSITIONS, WEEK_COLUMNS, parse_points, replacement_lineup_score
+from build_weekly_ff_lineups import POSITION_RULES, parse_float
+from league_config import LeagueConfig
 
 
-ROOT_DIR = Path(__file__).resolve().parents[2]
-DATA_DIR = ROOT_DIR / "Past FF Data"
-OUTPUT_FILE = ROOT_DIR / "Past FF Data" / "weekly_lineup_distribution_summary.csv"
-WEEK_COLUMNS = [str(week) for week in range(1, 19)]
+SUMMARY_FIELDNAMES = [
+    "season",
+    "week",
+    "eligible_qb",
+    "eligible_rb",
+    "eligible_wr",
+    "eligible_te",
+    "samples",
+    "mean",
+    "stdev",
+    "min",
+    "p05",
+    "p10",
+    "p25",
+    "p50",
+    "p75",
+    "p90",
+    "p95",
+    "max",
+    "score_ge_100_rate",
+    "replacement_score",
+    "replacement_percentile",
+    "replacement_win_rate",
+]
+
+ActualPoints = Dict[tuple[str, str, str, str], Dict[str, float]]
 
 
-def load_rows() -> list[dict]:
-    with INPUT_FILE.open(newline="", encoding="utf-8-sig") as csv_file:
-        return list(csv.DictReader(csv_file))
+def build_actual_points(season_rows_by_position: Dict[str, Dict[str, List[dict]]]) -> ActualPoints:
+    actual_points: ActualPoints = {}
 
-
-def load_actual_points() -> dict[tuple[str, str, str, str], dict[str, float]]:
-    actual_points: dict[tuple[str, str, str, str], dict[str, float]] = {}
-
-    for file_path in sorted(DATA_DIR.glob("20*.csv")):
-        stem = file_path.stem
-        season = stem[:4]
-        position = stem[4:].upper()
-        if position not in {"QB", "RB", "WR", "TE"}:
-            continue
-
-        with file_path.open(newline="", encoding="utf-8-sig") as csv_file:
-            for row in csv.DictReader(csv_file):
+    for season in sorted(season_rows_by_position):
+        for position, rows in sorted(season_rows_by_position[season].items()):
+            for row in rows:
                 player = (row.get("Player") or "").strip()
                 team = (row.get("Team") or "").strip()
-                if not player:
-                    continue
-
-                key = (season, player, team, position)
                 weekly_points = {}
                 for week in WEEK_COLUMNS:
-                    value = parse_float(row.get(week))
+                    value = parse_points(row.get(week))
                     if value is not None:
                         weekly_points[week] = value
-                actual_points[key] = weekly_points
+                actual_points[(season, player, team, position)] = weekly_points
 
     return actual_points
-
-
-def load_weekly_cutoffs() -> dict[str, dict[str, dict[str, float | None]]]:
-    season_rows_by_position: dict[str, dict[str, list[dict]]] = {}
-
-    for file_path in sorted(DATA_DIR.glob("20*.csv")):
-        position = position_from_name(file_path)
-        if position not in {"QB", "RB", "WR", "TE"}:
-            continue
-
-        season = season_from_name(file_path)
-        season_rows_by_position.setdefault(season, {})[position] = load_source_rows(file_path)
-
-    return {
-        season: build_weekly_cutoffs_for_season(rows_by_position)
-        for season, rows_by_position in season_rows_by_position.items()
-    }
 
 
 def is_eligible(row: dict, week: str) -> bool:
@@ -99,45 +87,62 @@ def is_eligible(row: dict, week: str) -> bool:
     return meets_average_rule or meets_week_rule
 
 
-def eligible_players_by_position(rows: list[dict], season: str, week: str) -> dict[str, list[dict]]:
-    grouped = {"QB": [], "RB": [], "WR": [], "TE": []}
-    for row in rows:
-        if row["season"] != season:
-            continue
+def eligible_players_by_position(season_rows: list[dict], week: str) -> dict[str, list[dict]]:
+    grouped = {position: [] for position in POSITIONS}
+    for row in season_rows:
         if is_eligible(row, week):
             grouped[row["Pos"]].append(row)
     return grouped
 
 
-def pattern_weights(grouped: dict[str, list[dict]]) -> tuple[list[tuple[int, int, int]], list[int]]:
+def pattern_weights(
+    grouped: dict[str, list[dict]],
+    config: LeagueConfig,
+    weighted_positions: List[str],
+) -> tuple[list[tuple[int, ...]], list[int]]:
+    """
+    Feasible (QB, RB, WR, TE) patterns, each weighted by how many distinct
+    lineups it yields. Positions whose count never varies are left out of the
+    weight; they scale every pattern equally.
+    """
     patterns = []
     weights = []
-    rb_count = len(grouped["RB"])
-    wr_count = len(grouped["WR"])
-    te_count = len(grouped["TE"])
+    available = [len(grouped[position]) for position in POSITIONS]
 
-    for rb_needed, wr_needed, te_needed in SKILL_PATTERNS:
-        if rb_count < rb_needed or wr_count < wr_needed or te_count < te_needed:
+    for pattern in config.lineup_patterns():
+        if any(have < need for have, need in zip(available, pattern)):
             continue
-        patterns.append((rb_needed, wr_needed, te_needed))
-        weights.append(
-            comb(rb_count, rb_needed)
-            * comb(wr_count, wr_needed)
-            * comb(te_count, te_needed)
-        )
+        weight = 1
+        for position, have, need in zip(POSITIONS, available, pattern):
+            if position in weighted_positions:
+                weight *= comb(have, need)
+        patterns.append(pattern)
+        weights.append(weight)
 
     return patterns, weights
+
+
+def draw_players(rng: random.Random, players: list[dict], count: int) -> list[dict]:
+    if count == 0:
+        return []
+    return rng.sample(players, count)
 
 
 def sample_lineup_score(
     rng: random.Random,
     grouped: dict[str, list[dict]],
     week: str,
-    patterns: list[tuple[int, int, int]],
+    patterns: list[tuple[int, ...]],
     weights: list[int],
-    actual_points: dict[tuple[str, str, str, str], dict[str, float]],
+    fixed_qb: int | None,
+    actual_points: ActualPoints,
 ) -> float:
-    qb = rng.choice(grouped["QB"])
+    # A fixed QB count is drawn before the pattern, as the original script did.
+    qbs = None
+    if fixed_qb == 1:
+        qbs = [rng.choice(grouped["QB"])]
+    elif fixed_qb is not None:
+        qbs = draw_players(rng, grouped["QB"], fixed_qb)
 
     total_weight = sum(weights)
     draw = rng.randrange(total_weight)
@@ -149,20 +154,19 @@ def sample_lineup_score(
             selected_pattern = pattern
             break
 
-    rb_needed, wr_needed, te_needed = selected_pattern
-    rb_group = rng.sample(grouped["RB"], rb_needed)
-    wr_group = rng.sample(grouped["WR"], wr_needed)
-    te_group = rng.sample(grouped["TE"], te_needed)
+    qb_needed, rb_needed, wr_needed, te_needed = selected_pattern
+    if qbs is None:
+        qbs = draw_players(rng, grouped["QB"], qb_needed)
+    players = [
+        *qbs,
+        *draw_players(rng, grouped["RB"], rb_needed),
+        *draw_players(rng, grouped["WR"], wr_needed),
+        *draw_players(rng, grouped["TE"], te_needed),
+    ]
 
-    players = [qb, *rb_group, *wr_group, *te_group]
     total = 0.0
     for player in players:
-        key = (
-            player["season"],
-            player["Player"],
-            player["Team"],
-            player["Pos"],
-        )
+        key = (player["season"], player["Player"], player["Team"], player["Pos"])
         total += actual_points.get(key, {}).get(week, 0.0)
     return total
 
@@ -209,39 +213,37 @@ def percentile_rank(scores: list[float], target: float) -> float:
 
 
 def estimate_week(
-    rows: list[dict],
-    actual_points: dict[tuple[str, str, str, str], dict[str, float]],
-    weekly_cutoffs: dict[str, dict[str, dict[str, float | None]]],
+    season_rows: list[dict],
+    actual_points: ActualPoints,
+    season_cutoffs: dict[str, dict[str, float | None]],
+    config: LeagueConfig,
     season: str,
     week: str,
     samples: int,
     seed: int,
 ) -> dict[str, str] | None:
-    grouped = eligible_players_by_position(rows, season, week)
-    if len(grouped["QB"]) < 1 or len(grouped["RB"]) < 2 or len(grouped["WR"]) < 2 or len(grouped["TE"]) < 1:
+    grouped = eligible_players_by_position(season_rows, week)
+    if any(len(grouped[position]) < need for position, need in config.starters):
         return None
 
-    patterns, weights = pattern_weights(grouped)
+    qb_counts = {pattern[0] for pattern in config.lineup_patterns()}
+    fixed_qb = next(iter(qb_counts)) if len(qb_counts) == 1 else None
+    weighted_positions = [position for position in POSITIONS if position != "QB" or fixed_qb is None]
+
+    patterns, weights = pattern_weights(grouped, config, weighted_positions)
     if not patterns:
         return None
 
     rng = random.Random((seed * 10_000) + (int(season) * 100) + int(week))
     scores = [
-        sample_lineup_score(rng, grouped, week, patterns, weights, actual_points)
+        sample_lineup_score(rng, grouped, week, patterns, weights, fixed_qb, actual_points)
         for _ in range(samples)
     ]
-    season_cutoffs = weekly_cutoffs.get(season, {})
-    qb_cutoff = season_cutoffs.get("QB", {}).get(week)
-    flex_cutoff = season_cutoffs.get("RB", {}).get(week)
-    replacement_score = None
+
+    replacement_score = replacement_lineup_score(season_cutoffs, config, week)
     replacement_percentile = None
-    replacement_win_rate = None
-    if qb_cutoff is not None and flex_cutoff is not None:
-        # A full replacement lineup is 1 QB plus 7 skill-position starters
-        # valued at that week's replacement-level skill cutoff.
-        replacement_score = qb_cutoff + (7 * flex_cutoff)
+    if replacement_score is not None:
         replacement_percentile = percentile_rank(scores, replacement_score)
-        replacement_win_rate = replacement_percentile
 
     summary = summarize_scores(scores)
     summary.update(
@@ -254,82 +256,37 @@ def estimate_week(
             "eligible_te": str(len(grouped["TE"])),
             "replacement_score": "" if replacement_score is None else f"{replacement_score:.3f}",
             "replacement_percentile": "" if replacement_percentile is None else f"{replacement_percentile:.4f}",
-            "replacement_win_rate": "" if replacement_win_rate is None else f"{replacement_win_rate:.4f}",
+            "replacement_win_rate": "" if replacement_percentile is None else f"{replacement_percentile:.4f}",
         }
     )
     return summary
 
 
-def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--season", help="Only estimate one season")
-    parser.add_argument("--week", help="Only estimate one week (1-18)")
-    parser.add_argument("--samples", type=int, default=20000, help="Monte Carlo samples per week")
-    parser.add_argument("--seed", type=int, default=7, help="Random seed")
-    return parser.parse_args()
+def estimate_distribution(
+    points_rows: list[dict],
+    actual_points: ActualPoints,
+    cutoffs_by_season: dict[str, dict[str, dict[str, float | None]]],
+    config: LeagueConfig,
+    samples: int = 20_000,
+    seed: int = 7,
+) -> list[dict[str, str]]:
+    rows_by_season: dict[str, list[dict]] = {}
+    for row in points_rows:
+        rows_by_season.setdefault(row["season"], []).append(row)
 
-
-def main() -> None:
-    args = parse_args()
-    rows = load_rows()
-    actual_points = load_actual_points()
-    weekly_cutoffs = load_weekly_cutoffs()
-    seasons = [args.season] if args.season else sorted({row["season"] for row in rows})
-    weeks = [str(int(args.week))] if args.week else WEEK_COLUMNS
-
-    output_rows = []
-    for season in seasons:
-        for week in weeks:
+    summaries = []
+    for season in sorted(rows_by_season):
+        for week in WEEK_COLUMNS:
             summary = estimate_week(
-                rows,
+                rows_by_season[season],
                 actual_points,
-                weekly_cutoffs,
+                cutoffs_by_season.get(season, {}),
+                config,
                 season,
                 week,
-                args.samples,
-                args.seed,
+                samples,
+                seed,
             )
-            if summary is None:
-                print(f"Skipping {season} week {week}: not enough eligible players")
-                continue
-            output_rows.append(summary)
-            print(
-                f"{season} week {week}: mean={summary['mean']} p50={summary['p50']} "
-                f"p90={summary['p90']} samples={summary['samples']}"
-            )
-
-    fieldnames = [
-        "season",
-        "week",
-        "eligible_qb",
-        "eligible_rb",
-        "eligible_wr",
-        "eligible_te",
-        "samples",
-        "mean",
-        "stdev",
-        "min",
-        "p05",
-        "p10",
-        "p25",
-        "p50",
-        "p75",
-        "p90",
-        "p95",
-        "max",
-        "score_ge_100_rate",
-        "replacement_score",
-        "replacement_percentile",
-        "replacement_win_rate",
-    ]
-
-    with OUTPUT_FILE.open("w", newline="", encoding="utf-8") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=fieldnames)
-        writer.writeheader()
-        writer.writerows(output_rows)
-
-    print(f"Wrote {len(output_rows)} summaries to {OUTPUT_FILE}")
-
-
-if __name__ == "__main__":
-    main()
+            if summary is not None:
+                summaries.append(summary)
+    return summaries
