@@ -1,6 +1,6 @@
 """
 Fetch FantasyPros weekly leaders directly from fantasypros.com and write them
-out in the same format as Past FF Data/{season}{POS}.csv.
+out in the same format as Past FF Data/{season}{POS}.csv (full PPR scoring).
 
 NOTE: without an authenticated session cookie, FantasyPros truncates the
 leaders table to a small teaser (top ~8 players) instead of the full roster.
@@ -19,7 +19,10 @@ MAX_WEEKS = 18
 
 
 def fetch_rows(position: str, year: int, cookie: str | None) -> list[dict]:
-    url = f"https://www.fantasypros.com/nfl/reports/leaders/{position}.php?year={year}"
+    # Full PPR to match the repo's history; plain {pos}.php is a lower-scoring
+    # default. QBs have no ppr- page (receptions don't affect them).
+    page = position if position == "qb" else f"ppr-{position}"
+    url = f"https://www.fantasypros.com/nfl/reports/leaders/{page}.php?year={year}"
     headers = {"User-Agent": "Mozilla/5.0"}
     if cookie:
         headers["Cookie"] = cookie
