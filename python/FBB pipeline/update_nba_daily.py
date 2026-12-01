@@ -5,6 +5,8 @@ refresh the frontend JSON assets. Intended to be run daily for the active season
 """
 
 import csv
+import os
+from datetime import date
 from pathlib import Path
 
 import build_nba_json
@@ -20,9 +22,21 @@ from nbatracker import (
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT_DIR / "Past FBB Data"
-TARGET_SEASON = "2025-26"
+
+
+def current_nba_season(today: date | None = None) -> str:
+    """NBA seasons start in October: Oct 2026 - Sep 2027 is "2026-27"."""
+    today = today or date.today()
+    start = today.year if today.month >= 10 else today.year - 1
+    return f"{start}-{(start + 1) % 100:02d}"
+
+
+# Override with NBA_SEASON=2025-26 to refresh a specific season.
+TARGET_SEASON = os.environ.get("NBA_SEASON") or current_nba_season()
 FULL_HEADERS = [
     "Player",
+    "PLAYER_ID",
+    "Team",
     "Season",
     "GP",
     "PTS",
@@ -76,6 +90,8 @@ def rebuild_full_csv() -> Path:
                     writer.writerow(
                         {
                             "Player": row["Player"],
+                            "PLAYER_ID": row.get("PLAYER_ID", ""),
+                            "Team": row.get("Team", ""),
                             "Season": season,
                             "GP": row["GP"],
                             "PTS": row["PTS"],

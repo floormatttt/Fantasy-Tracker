@@ -81,6 +81,8 @@ def build_fantasy_dict(data):
     for row in players:
         name = row[headers_list.index("PLAYER")]
         result[name] = {
+            "PLAYER_ID": row[headers_list.index("PLAYER_ID")] if "PLAYER_ID" in headers_list else "",
+            "Team":     row[headers_list.index("TEAM")] if "TEAM" in headers_list else "",
             "GP":       row[headers_list.index("GP")],
             "PTS":      row[headers_list.index("PTS")],
             "REB":      row[headers_list.index("REB")],
@@ -159,6 +161,8 @@ def save_combined_csv(fantasy_dict, big_games_dict, season, output_dir="."):
 
         rows.append([
             name,
+            f.get("PLAYER_ID", ""),
+            f.get("Team", ""),
             f.get("GP",   ""),
             f.get("PTS",  ""),
             f.get("REB",  ""),
@@ -176,13 +180,13 @@ def save_combined_csv(fantasy_dict, big_games_dict, season, output_dir="."):
         ])
 
     # Sort by Fantasy Points Per Game descending
-    rows.sort(key=lambda x: x[14] if x[14] != "" else 0, reverse=True)
+    rows.sort(key=lambda x: x[16] if x[16] != "" else 0, reverse=True)
 
     output_path = Path(output_dir) / f"nba_stats_{season}.csv"
     with open(output_path, "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow([
-            "Player", "GP", "PTS", "REB", "AST", "STL", "BLK", "FG3M", "TOV",
+            "Player", "PLAYER_ID", "Team", "GP", "PTS", "REB", "AST", "STL", "BLK", "FG3M", "TOV",
             "40-Point Games", "50-Point Games", "Double Doubles", "Triple Doubles",
             "Total Fantasy Points", "Fantasy Points Per Game"
         ])

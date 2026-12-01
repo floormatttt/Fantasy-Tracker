@@ -1,6 +1,7 @@
 [
   {
     "Player": "Dwight Howard",
+    "PLAYER_ID": "2730",
     "Team": "ORL",
     "GP": "78",
     "PTS": "1784",
@@ -15,11 +16,11 @@
     "Double Doubles": "66",
     "Triple Doubles": "0",
     "Total Fantasy Points": "2472.0",
-    "Fantasy Points Per Game": "31.69",
-    "PLAYER_ID": "2730"
+    "Fantasy Points Per Game": "31.69"
   },
   {
     "Player": "LeBron James",
+    "PLAYER_ID": "2544",
     "Team": "MIA",
     "GP": "79",
     "PTS": "2111",
@@ -34,11 +35,11 @@
     "Double Doubles": "31",
     "Triple Doubles": "4",
     "Total Fantasy Points": "2353.5",
-    "Fantasy Points Per Game": "29.79",
-    "PLAYER_ID": "2544"
+    "Fantasy Points Per Game": "29.79"
   },
   {
     "Player": "Kevin Love",
+    "PLAYER_ID": "201567",
     "Team": "MIN",
     "GP": "73",
     "PTS": "1476",
@@ -53,11 +54,11 @@
     "Double Doubles": "64",
     "Triple Doubles": "0",
     "Total Fantasy Points": "2134.0",
-    "Fantasy Points Per Game": "29.23",
-    "PLAYER_ID": "201567"
+    "Fantasy Points Per Game": "29.23"
   },
   {
     "Player": "Blake Griffin",
+    "PLAYER_ID": "201933",
     "Team": "LAC",
     "GP": "82",
     "PTS": "1845",
@@ -72,11 +73,11 @@
     "Double Doubles": "63",
     "Triple Doubles": "2",
     "Total Fantasy Points": "2289.0",
-    "Fantasy Points Per Game": "27.91",
-    "PLAYER_ID": "201933"
+    "Fantasy Points Per Game": "27.91"
   },
   {
     "Player": "Dwyane Wade",
+    "PLAYER_ID": "2548",
     "Team": "MIA",
     "GP": "76",
     "PTS": "1941",
@@ -91,11 +92,11 @@
     "Double Doubles": "10",
     "Triple Doubles": "1",
     "Total Fantasy Points": "2008.0",
-    "Fantasy Points Per Game": "26.42",
-    "PLAYER_ID": "2548"
+    "Fantasy Points Per Game": "26.42"
   },
   {
     "Player": "Amar'e Stoudemire",
+    "PLAYER_ID": "2405",
     "Team": "NYK",
     "GP": "78",
     "PTS": "1971",
@@ -110,11 +111,11 @@
     "Double Doubles": "26",
     "Triple Doubles": "0",
     "Total Fantasy Points": "2049.5",
-    "Fantasy Points Per Game": "26.28",
-    "PLAYER_ID": "2405"
+    "Fantasy Points Per Game": "26.28"
   },
   {
     "Player": "Pau Gasol",
+    "PLAYER_ID": "2200",
     "Team": "LAL",
     "GP": "82",
     "PTS": "1541",
@@ -129,11 +130,11 @@
     "Double Doubles": "43",
     "Triple Doubles": "1",
     "Total Fantasy Points": "2139.0",
-    "Fantasy Points Per Game": "26.09",
-    "PLAYER_ID": "2200"
+    "Fantasy Points Per Game": "26.09"
   },
   {
     "Player": "Kevin Durant",
+    "PLAYER_ID": "201142",
     "Team": "OKC",
     "GP": "78",
     "PTS": "2161",
@@ -148,11 +149,11 @@
     "Double Doubles": "14",
     "Triple Doubles": "0",
     "Total Fantasy Points": "2029.0",
-    "Fantasy Points Per Game": "26.01",
-    "PLAYER_ID": "201142"
+    "Fantasy Points Per Game": "26.01"
   },
   {
     "Player": "Zach Randolph",
+    "PLAYER_ID": "2216",
     "Team": "MEM",
     "GP": "75",
     "PTS": "1504",
@@ -167,11 +168,11 @@
     "Double Doubles": "53",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1911.0",
-    "Fantasy Points Per Game": "25.48",
-    "PLAYER_ID": "2216"
+    "Fantasy Points Per Game": "25.48"
   },
   {
     "Player": "Derrick Rose",
+    "PLAYER_ID": "201565",
     "Team": "CHI",
     "GP": "81",
     "PTS": "2026",
@@ -186,11 +187,11 @@
     "Double Doubles": "23",
     "Triple Doubles": "1",
     "Total Fantasy Points": "2051.0",
-    "Fantasy Points Per Game": "25.32",
-    "PLAYER_ID": "201565"
+    "Fantasy Points Per Game": "25.32"
   },
   {
     "Player": "Chris Paul",
+    "PLAYER_ID": "101108",
     "Team": "NOH",
     "GP": "80",
     "PTS": "1268",
@@ -205,11 +206,11 @@
     "Double Doubles": "32",
     "Triple Doubles": "0",
     "Total Fantasy Points": "2019.5",
-    "Fantasy Points Per Game": "25.24",
-    "PLAYER_ID": "101108"
+    "Fantasy Points Per Game": "25.24"
   },
   {
     "Player": "Russell Westbrook",
+    "PLAYER_ID": "201566",
     "Team": "OKC",
     "GP": "82",
     "PTS": "1793",
@@ -224,11 +225,11 @@
     "Double Doubles": "31",
     "Triple Doubles": "3",
     "Total Fantasy Points": "2054.5",
-    "Fantasy Points Per Game": "25.05",
-    "PLAYER_ID": "201566"
+    "Fantasy Points Per Game": "25.05"
   },
   {
     "Player": "Deron Williams",
+    "PLAYER_ID": "101114",
     "Team": "NJN",
     "GP": "65",
     "PTS": "1309",
@@ -243,11 +244,11 @@
     "Double Doubles": "34",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1626.0",
-    "Fantasy Points Per Game": "25.02",
-    "PLAYER_ID": "101114"
+    "Fantasy Points Per Game": "25.02"
   },
   {
     "Player": "Al Jefferson",
+    "PLAYER_ID": "2744",
     "Team": "UTA",
     "GP": "82",
     "PTS": "1528",
@@ -262,11 +263,11 @@
     "Double Doubles": "37",
     "Triple Doubles": "0",
     "Total Fantasy Points": "2037.0",
-    "Fantasy Points Per Game": "24.84",
-    "PLAYER_ID": "2744"
+    "Fantasy Points Per Game": "24.84"
   },
   {
     "Player": "LaMarcus Aldridge",
+    "PLAYER_ID": "200746",
     "Team": "POR",
     "GP": "81",
     "PTS": "1769",
@@ -281,11 +282,11 @@
     "Double Doubles": "36",
     "Triple Doubles": "0",
     "Total Fantasy Points": "2002.5",
-    "Fantasy Points Per Game": "24.72",
-    "PLAYER_ID": "200746"
+    "Fantasy Points Per Game": "24.72"
   },
   {
     "Player": "Andrew Bogut",
+    "PLAYER_ID": "101106",
     "Team": "MIL",
     "GP": "65",
     "PTS": "830",
@@ -300,11 +301,11 @@
     "Double Doubles": "24",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1595.0",
-    "Fantasy Points Per Game": "24.54",
-    "PLAYER_ID": "101106"
+    "Fantasy Points Per Game": "24.54"
   },
   {
     "Player": "Carmelo Anthony",
+    "PLAYER_ID": "2546",
     "Team": "NYK",
     "GP": "77",
     "PTS": "1970",
@@ -319,11 +320,11 @@
     "Double Doubles": "18",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1859.5",
-    "Fantasy Points Per Game": "24.15",
-    "PLAYER_ID": "2546"
+    "Fantasy Points Per Game": "24.15"
   },
   {
     "Player": "Josh Smith",
+    "PLAYER_ID": "2746",
     "Team": "ATL",
     "GP": "77",
     "PTS": "1274",
@@ -338,11 +339,11 @@
     "Double Doubles": "31",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1848.5",
-    "Fantasy Points Per Game": "24.01",
-    "PLAYER_ID": "2746"
+    "Fantasy Points Per Game": "24.01"
   },
   {
     "Player": "Monta Ellis",
+    "PLAYER_ID": "101145",
     "Team": "GSW",
     "GP": "80",
     "PTS": "1929",
@@ -357,11 +358,11 @@
     "Double Doubles": "10",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1908.0",
-    "Fantasy Points Per Game": "23.85",
-    "PLAYER_ID": "101145"
+    "Fantasy Points Per Game": "23.85"
   },
   {
     "Player": "Kobe Bryant",
+    "PLAYER_ID": "977",
     "Team": "LAL",
     "GP": "82",
     "PTS": "2078",
@@ -376,11 +377,11 @@
     "Double Doubles": "9",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1896.5",
-    "Fantasy Points Per Game": "23.13",
-    "PLAYER_ID": "977"
+    "Fantasy Points Per Game": "23.13"
   },
   {
     "Player": "Al Horford",
+    "PLAYER_ID": "201143",
     "Team": "ATL",
     "GP": "77",
     "PTS": "1178",
@@ -395,11 +396,11 @@
     "Double Doubles": "36",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1769.0",
-    "Fantasy Points Per Game": "22.97",
-    "PLAYER_ID": "201143"
+    "Fantasy Points Per Game": "22.97"
   },
   {
     "Player": "Rajon Rondo",
+    "PLAYER_ID": "200765",
     "Team": "BOS",
     "GP": "68",
     "PTS": "721",
@@ -414,11 +415,11 @@
     "Double Doubles": "31",
     "Triple Doubles": "3",
     "Total Fantasy Points": "1553.5",
-    "Fantasy Points Per Game": "22.85",
-    "PLAYER_ID": "200765"
+    "Fantasy Points Per Game": "22.85"
   },
   {
     "Player": "Rudy Gay",
+    "PLAYER_ID": "200752",
     "Team": "MEM",
     "GP": "54",
     "PTS": "1069",
@@ -433,11 +434,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1219.0",
-    "Fantasy Points Per Game": "22.57",
-    "PLAYER_ID": "200752"
+    "Fantasy Points Per Game": "22.57"
   },
   {
     "Player": "John Wall",
+    "PLAYER_ID": "202322",
     "Team": "WAS",
     "GP": "69",
     "PTS": "1131",
@@ -452,11 +453,11 @@
     "Double Doubles": "26",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1552.5",
-    "Fantasy Points Per Game": "22.5",
-    "PLAYER_ID": "202322"
+    "Fantasy Points Per Game": "22.5"
   },
   {
     "Player": "Dirk Nowitzki",
+    "PLAYER_ID": "1717",
     "Team": "DAL",
     "GP": "73",
     "PTS": "1681",
@@ -471,11 +472,11 @@
     "Double Doubles": "16",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1626.5",
-    "Fantasy Points Per Game": "22.28",
-    "PLAYER_ID": "1717"
+    "Fantasy Points Per Game": "22.28"
   },
   {
     "Player": "David Lee",
+    "PLAYER_ID": "101135",
     "Team": "GSW",
     "GP": "73",
     "PTS": "1203",
@@ -490,11 +491,11 @@
     "Double Doubles": "37",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1626.0",
-    "Fantasy Points Per Game": "22.27",
-    "PLAYER_ID": "101135"
+    "Fantasy Points Per Game": "22.27"
   },
   {
     "Player": "Tim Duncan",
+    "PLAYER_ID": "1495",
     "Team": "SAS",
     "GP": "76",
     "PTS": "1022",
@@ -509,11 +510,11 @@
     "Double Doubles": "27",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1691.0",
-    "Fantasy Points Per Game": "22.25",
-    "PLAYER_ID": "1495"
+    "Fantasy Points Per Game": "22.25"
   },
   {
     "Player": "Joakim Noah",
+    "PLAYER_ID": "201149",
     "Team": "CHI",
     "GP": "48",
     "PTS": "561",
@@ -528,11 +529,11 @@
     "Double Doubles": "21",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1056.5",
-    "Fantasy Points Per Game": "22.01",
-    "PLAYER_ID": "201149"
+    "Fantasy Points Per Game": "22.01"
   },
   {
     "Player": "Andre Iguodala",
+    "PLAYER_ID": "2738",
     "Team": "PHI",
     "GP": "67",
     "PTS": "945",
@@ -547,11 +548,11 @@
     "Double Doubles": "11",
     "Triple Doubles": "3",
     "Total Fantasy Points": "1469.0",
-    "Fantasy Points Per Game": "21.93",
-    "PLAYER_ID": "2738"
+    "Fantasy Points Per Game": "21.93"
   },
   {
     "Player": "Kevin Garnett",
+    "PLAYER_ID": "708",
     "Team": "BOS",
     "GP": "71",
     "PTS": "1056",
@@ -566,11 +567,11 @@
     "Double Doubles": "28",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1547.5",
-    "Fantasy Points Per Game": "21.8",
-    "PLAYER_ID": "708"
+    "Fantasy Points Per Game": "21.8"
   },
   {
     "Player": "Paul Millsap",
+    "PLAYER_ID": "200794",
     "Team": "UTA",
     "GP": "76",
     "PTS": "1315",
@@ -585,11 +586,11 @@
     "Double Doubles": "19",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1647.0",
-    "Fantasy Points Per Game": "21.67",
-    "PLAYER_ID": "200794"
+    "Fantasy Points Per Game": "21.67"
   },
   {
     "Player": "Gerald Wallace",
+    "PLAYER_ID": "2222",
     "Team": "POR",
     "GP": "71",
     "PTS": "1113",
@@ -604,11 +605,11 @@
     "Double Doubles": "18",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1532.5",
-    "Fantasy Points Per Game": "21.58",
-    "PLAYER_ID": "2222"
+    "Fantasy Points Per Game": "21.58"
   },
   {
     "Player": "Raymond Felton",
+    "PLAYER_ID": "101109",
     "Team": "DEN",
     "GP": "75",
     "PTS": "1164",
@@ -623,11 +624,11 @@
     "Double Doubles": "27",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1614.0",
-    "Fantasy Points Per Game": "21.52",
-    "PLAYER_ID": "101109"
+    "Fantasy Points Per Game": "21.52"
   },
   {
     "Player": "Elton Brand",
+    "PLAYER_ID": "1882",
     "Team": "PHI",
     "GP": "81",
     "PTS": "1217",
@@ -642,11 +643,11 @@
     "Double Doubles": "24",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1723.5",
-    "Fantasy Points Per Game": "21.28",
-    "PLAYER_ID": "1882"
+    "Fantasy Points Per Game": "21.28"
   },
   {
     "Player": "David West",
+    "PLAYER_ID": "2561",
     "Team": "NOH",
     "GP": "70",
     "PTS": "1322",
@@ -661,11 +662,11 @@
     "Double Doubles": "16",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1487.0",
-    "Fantasy Points Per Game": "21.24",
-    "PLAYER_ID": "2561"
+    "Fantasy Points Per Game": "21.24"
   },
   {
     "Player": "Steve Nash",
+    "PLAYER_ID": "959",
     "Team": "PHX",
     "GP": "75",
     "PTS": "1106",
@@ -680,11 +681,11 @@
     "Double Doubles": "41",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1588.5",
-    "Fantasy Points Per Game": "21.18",
-    "PLAYER_ID": "959"
+    "Fantasy Points Per Game": "21.18"
   },
   {
     "Player": "Andray Blatche",
+    "PLAYER_ID": "101154",
     "Team": "WAS",
     "GP": "64",
     "PTS": "1076",
@@ -699,11 +700,11 @@
     "Double Doubles": "17",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1353.0",
-    "Fantasy Points Per Game": "21.14",
-    "PLAYER_ID": "101154"
+    "Fantasy Points Per Game": "21.14"
   },
   {
     "Player": "Chris Bosh",
+    "PLAYER_ID": "2547",
     "Team": "MIA",
     "GP": "77",
     "PTS": "1438",
@@ -718,11 +719,11 @@
     "Double Doubles": "28",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1613.0",
-    "Fantasy Points Per Game": "20.95",
-    "PLAYER_ID": "2547"
+    "Fantasy Points Per Game": "20.95"
   },
   {
     "Player": "Carlos Boozer",
+    "PLAYER_ID": "2430",
     "Team": "CHI",
     "GP": "59",
     "PTS": "1033",
@@ -737,11 +738,11 @@
     "Double Doubles": "30",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1233.5",
-    "Fantasy Points Per Game": "20.91",
-    "PLAYER_ID": "2430"
+    "Fantasy Points Per Game": "20.91"
   },
   {
     "Player": "Dorell Wright",
+    "PLAYER_ID": "2748",
     "Team": "GSW",
     "GP": "82",
     "PTS": "1344",
@@ -756,11 +757,11 @@
     "Double Doubles": "7",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1690.0",
-    "Fantasy Points Per Game": "20.61",
-    "PLAYER_ID": "2748"
+    "Fantasy Points Per Game": "20.61"
   },
   {
     "Player": "Lamar Odom",
+    "PLAYER_ID": "1885",
     "Team": "LAL",
     "GP": "82",
     "PTS": "1180",
@@ -775,11 +776,11 @@
     "Double Doubles": "28",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1688.0",
-    "Fantasy Points Per Game": "20.59",
-    "PLAYER_ID": "1885"
+    "Fantasy Points Per Game": "20.59"
   },
   {
     "Player": "Tyreke Evans",
+    "PLAYER_ID": "201936",
     "Team": "SAC",
     "GP": "57",
     "PTS": "1012",
@@ -794,11 +795,11 @@
     "Double Doubles": "6",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1173.5",
-    "Fantasy Points Per Game": "20.59",
-    "PLAYER_ID": "201936"
+    "Fantasy Points Per Game": "20.59"
   },
   {
     "Player": "Luis Scola",
+    "PLAYER_ID": "2449",
     "Team": "HOU",
     "GP": "74",
     "PTS": "1352",
@@ -813,11 +814,11 @@
     "Double Doubles": "19",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1523.0",
-    "Fantasy Points Per Game": "20.58",
-    "PLAYER_ID": "2449"
+    "Fantasy Points Per Game": "20.58"
   },
   {
     "Player": "Stephen Curry",
+    "PLAYER_ID": "201939",
     "Team": "GSW",
     "GP": "74",
     "PTS": "1373",
@@ -832,11 +833,11 @@
     "Double Doubles": "5",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1517.0",
-    "Fantasy Points Per Game": "20.5",
-    "PLAYER_ID": "201939"
+    "Fantasy Points Per Game": "20.5"
   },
   {
     "Player": "Danny Granger",
+    "PLAYER_ID": "101122",
     "Team": "IND",
     "GP": "79",
     "PTS": "1622",
@@ -851,11 +852,11 @@
     "Double Doubles": "5",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1618.5",
-    "Fantasy Points Per Game": "20.49",
-    "PLAYER_ID": "101122"
+    "Fantasy Points Per Game": "20.49"
   },
   {
     "Player": "Paul Pierce",
+    "PLAYER_ID": "1718",
     "Team": "BOS",
     "GP": "80",
     "PTS": "1511",
@@ -870,11 +871,11 @@
     "Double Doubles": "7",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1601.0",
-    "Fantasy Points Per Game": "20.01",
-    "PLAYER_ID": "1718"
+    "Fantasy Points Per Game": "20.01"
   },
   {
     "Player": "Andrew Bynum",
+    "PLAYER_ID": "101115",
     "Team": "LAL",
     "GP": "54",
     "PTS": "612",
@@ -889,11 +890,11 @@
     "Double Doubles": "17",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1080.0",
-    "Fantasy Points Per Game": "20.0",
-    "PLAYER_ID": "101115"
+    "Fantasy Points Per Game": "20.0"
   },
   {
     "Player": "Eric Gordon",
+    "PLAYER_ID": "201569",
     "Team": "LAC",
     "GP": "56",
     "PTS": "1247",
@@ -908,11 +909,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1112.5",
-    "Fantasy Points Per Game": "19.87",
-    "PLAYER_ID": "201569"
+    "Fantasy Points Per Game": "19.87"
   },
   {
     "Player": "Manu Ginobili",
+    "PLAYER_ID": "1938",
     "Team": "SAS",
     "GP": "80",
     "PTS": "1393",
@@ -927,11 +928,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1589.5",
-    "Fantasy Points Per Game": "19.87",
-    "PLAYER_ID": "1938"
+    "Fantasy Points Per Game": "19.87"
   },
   {
     "Player": "Antawn Jamison",
+    "PLAYER_ID": "1712",
     "Team": "CLE",
     "GP": "56",
     "PTS": "1010",
@@ -946,11 +947,11 @@
     "Double Doubles": "10",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1111.5",
-    "Fantasy Points Per Game": "19.85",
-    "PLAYER_ID": "1712"
+    "Fantasy Points Per Game": "19.85"
   },
   {
     "Player": "Kyle Lowry",
+    "PLAYER_ID": "200768",
     "Team": "HOU",
     "GP": "75",
     "PTS": "1011",
@@ -965,11 +966,11 @@
     "Double Doubles": "10",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1483.0",
-    "Fantasy Points Per Game": "19.77",
-    "PLAYER_ID": "200768"
+    "Fantasy Points Per Game": "19.77"
   },
   {
     "Player": "Brook Lopez",
+    "PLAYER_ID": "201572",
     "Team": "NJN",
     "GP": "82",
     "PTS": "1673",
@@ -984,11 +985,11 @@
     "Double Doubles": "9",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1620.5",
-    "Fantasy Points Per Game": "19.76",
-    "PLAYER_ID": "201572"
+    "Fantasy Points Per Game": "19.76"
   },
   {
     "Player": "Nene",
+    "PLAYER_ID": "2403",
     "Team": "DEN",
     "GP": "75",
     "PTS": "1091",
@@ -1003,11 +1004,11 @@
     "Double Doubles": "14",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1460.0",
-    "Fantasy Points Per Game": "19.47",
-    "PLAYER_ID": "2403"
+    "Fantasy Points Per Game": "19.47"
   },
   {
     "Player": "Jason Kidd",
+    "PLAYER_ID": "467",
     "Team": "DAL",
     "GP": "80",
     "PTS": "630",
@@ -1022,11 +1023,11 @@
     "Double Doubles": "9",
     "Triple Doubles": "2",
     "Total Fantasy Points": "1547.5",
-    "Fantasy Points Per Game": "19.34",
-    "PLAYER_ID": "467"
+    "Fantasy Points Per Game": "19.34"
   },
   {
     "Player": "Luol Deng",
+    "PLAYER_ID": "2736",
     "Team": "CHI",
     "GP": "82",
     "PTS": "1430",
@@ -1041,11 +1042,11 @@
     "Double Doubles": "8",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1583.5",
-    "Fantasy Points Per Game": "19.31",
-    "PLAYER_ID": "2736"
+    "Fantasy Points Per Game": "19.31"
   },
   {
     "Player": "Jrue Holiday",
+    "PLAYER_ID": "201950",
     "Team": "PHI",
     "GP": "82",
     "PTS": "1145",
@@ -1060,11 +1061,11 @@
     "Double Doubles": "15",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1573.0",
-    "Fantasy Points Per Game": "19.18",
-    "PLAYER_ID": "201950"
+    "Fantasy Points Per Game": "19.18"
   },
   {
     "Player": "DeMarcus Cousins",
+    "PLAYER_ID": "202326",
     "Team": "SAC",
     "GP": "81",
     "PTS": "1143",
@@ -1079,11 +1080,11 @@
     "Double Doubles": "26",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1540.0",
-    "Fantasy Points Per Game": "19.01",
-    "PLAYER_ID": "202326"
+    "Fantasy Points Per Game": "19.01"
   },
   {
     "Player": "Marc Gasol",
+    "PLAYER_ID": "201188",
     "Team": "MEM",
     "GP": "81",
     "PTS": "951",
@@ -1098,11 +1099,11 @@
     "Double Doubles": "14",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1534.0",
-    "Fantasy Points Per Game": "18.94",
-    "PLAYER_ID": "201188"
+    "Fantasy Points Per Game": "18.94"
   },
   {
     "Player": "Brandon Jennings",
+    "PLAYER_ID": "201943",
     "Team": "MIL",
     "GP": "63",
     "PTS": "1019",
@@ -1117,11 +1118,11 @@
     "Double Doubles": "6",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1191.5",
-    "Fantasy Points Per Game": "18.91",
-    "PLAYER_ID": "201943"
+    "Fantasy Points Per Game": "18.91"
   },
   {
     "Player": "Anderson Varejao",
+    "PLAYER_ID": "2760",
     "Team": "CLE",
     "GP": "31",
     "PTS": "282",
@@ -1136,11 +1137,11 @@
     "Double Doubles": "7",
     "Triple Doubles": "0",
     "Total Fantasy Points": "584.0",
-    "Fantasy Points Per Game": "18.84",
-    "PLAYER_ID": "2760"
+    "Fantasy Points Per Game": "18.84"
   },
   {
     "Player": "Mike Conley",
+    "PLAYER_ID": "201144",
     "Team": "MEM",
     "GP": "81",
     "PTS": "1107",
@@ -1155,11 +1156,11 @@
     "Double Doubles": "7",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1523.5",
-    "Fantasy Points Per Game": "18.81",
-    "PLAYER_ID": "201144"
+    "Fantasy Points Per Game": "18.81"
   },
   {
     "Player": "Kevin Martin",
+    "PLAYER_ID": "2755",
     "Team": "HOU",
     "GP": "80",
     "PTS": "1876",
@@ -1174,11 +1175,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1490.0",
-    "Fantasy Points Per Game": "18.62",
-    "PLAYER_ID": "2755"
+    "Fantasy Points Per Game": "18.62"
   },
   {
     "Player": "Kris Humphries",
+    "PLAYER_ID": "2743",
     "Team": "NJN",
     "GP": "74",
     "PTS": "741",
@@ -1193,11 +1194,11 @@
     "Double Doubles": "29",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1377.5",
-    "Fantasy Points Per Game": "18.61",
-    "PLAYER_ID": "2743"
+    "Fantasy Points Per Game": "18.61"
   },
   {
     "Player": "Emeka Okafor",
+    "PLAYER_ID": "2731",
     "Team": "NOH",
     "GP": "72",
     "PTS": "745",
@@ -1212,11 +1213,11 @@
     "Double Doubles": "23",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1336.5",
-    "Fantasy Points Per Game": "18.56",
-    "PLAYER_ID": "2731"
+    "Fantasy Points Per Game": "18.56"
   },
   {
     "Player": "Tony Parker",
+    "PLAYER_ID": "2225",
     "Team": "SAS",
     "GP": "78",
     "PTS": "1368",
@@ -1231,11 +1232,11 @@
     "Double Doubles": "9",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1442.5",
-    "Fantasy Points Per Game": "18.49",
-    "PLAYER_ID": "2225"
+    "Fantasy Points Per Game": "18.49"
   },
   {
     "Player": "JaVale McGee",
+    "PLAYER_ID": "201580",
     "Team": "WAS",
     "GP": "79",
     "PTS": "798",
@@ -1250,11 +1251,11 @@
     "Double Doubles": "21",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1460.0",
-    "Fantasy Points Per Game": "18.48",
-    "PLAYER_ID": "201580"
+    "Fantasy Points Per Game": "18.48"
   },
   {
     "Player": "Stephen Jackson",
+    "PLAYER_ID": "1536",
     "Team": "CHA",
     "GP": "67",
     "PTS": "1240",
@@ -1269,11 +1270,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1237.5",
-    "Fantasy Points Per Game": "18.47",
-    "PLAYER_ID": "1536"
+    "Fantasy Points Per Game": "18.47"
   },
   {
     "Player": "Andrea Bargnani",
+    "PLAYER_ID": "200745",
     "Team": "TOR",
     "GP": "66",
     "PTS": "1414",
@@ -1288,11 +1289,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1218.5",
-    "Fantasy Points Per Game": "18.46",
-    "PLAYER_ID": "200745"
+    "Fantasy Points Per Game": "18.46"
   },
   {
     "Player": "Wilson Chandler",
+    "PLAYER_ID": "201163",
     "Team": "DEN",
     "GP": "72",
     "PTS": "1100",
@@ -1307,11 +1308,11 @@
     "Double Doubles": "6",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1320.0",
-    "Fantasy Points Per Game": "18.33",
-    "PLAYER_ID": "201163"
+    "Fantasy Points Per Game": "18.33"
   },
   {
     "Player": "Marcus Camby",
+    "PLAYER_ID": "948",
     "Team": "POR",
     "GP": "59",
     "PTS": "277",
@@ -1326,11 +1327,11 @@
     "Double Doubles": "8",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1075.5",
-    "Fantasy Points Per Game": "18.23",
-    "PLAYER_ID": "948"
+    "Fantasy Points Per Game": "18.23"
   },
   {
     "Player": "Roy Hibbert",
+    "PLAYER_ID": "201579",
     "Team": "IND",
     "GP": "81",
     "PTS": "1025",
@@ -1345,11 +1346,11 @@
     "Double Doubles": "21",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1474.5",
-    "Fantasy Points Per Game": "18.2",
-    "PLAYER_ID": "201579"
+    "Fantasy Points Per Game": "18.2"
   },
   {
     "Player": "Michael Beasley",
+    "PLAYER_ID": "201563",
     "Team": "MIN",
     "GP": "73",
     "PTS": "1401",
@@ -1364,11 +1365,11 @@
     "Double Doubles": "8",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1323.5",
-    "Fantasy Points Per Game": "18.13",
-    "PLAYER_ID": "201563"
+    "Fantasy Points Per Game": "18.13"
   },
   {
     "Player": "Joe Johnson",
+    "PLAYER_ID": "2207",
     "Team": "ATL",
     "GP": "72",
     "PTS": "1312",
@@ -1383,11 +1384,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1293.5",
-    "Fantasy Points Per Game": "17.97",
-    "PLAYER_ID": "2207"
+    "Fantasy Points Per Game": "17.97"
   },
   {
     "Player": "Baron Davis",
+    "PLAYER_ID": "1884",
     "Team": "CLE",
     "GP": "58",
     "PTS": "760",
@@ -1402,11 +1403,11 @@
     "Double Doubles": "7",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1040.5",
-    "Fantasy Points Per Game": "17.94",
-    "PLAYER_ID": "1884"
+    "Fantasy Points Per Game": "17.94"
   },
   {
     "Player": "Andre Miller",
+    "PLAYER_ID": "1889",
     "Team": "POR",
     "GP": "81",
     "PTS": "1029",
@@ -1421,11 +1422,11 @@
     "Double Doubles": "11",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1450.5",
-    "Fantasy Points Per Game": "17.91",
-    "PLAYER_ID": "1889"
+    "Fantasy Points Per Game": "17.91"
   },
   {
     "Player": "Jose Calderon",
+    "PLAYER_ID": "101181",
     "Team": "TOR",
     "GP": "68",
     "PTS": "669",
@@ -1440,11 +1441,11 @@
     "Double Doubles": "12",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1210.0",
-    "Fantasy Points Per Game": "17.79",
-    "PLAYER_ID": "101181"
+    "Fantasy Points Per Game": "17.79"
   },
   {
     "Player": "Channing Frye",
+    "PLAYER_ID": "101112",
     "Team": "PHX",
     "GP": "77",
     "PTS": "976",
@@ -1459,11 +1460,11 @@
     "Double Doubles": "8",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1367.5",
-    "Fantasy Points Per Game": "17.76",
-    "PLAYER_ID": "101112"
+    "Fantasy Points Per Game": "17.76"
   },
   {
     "Player": "Serge Ibaka",
+    "PLAYER_ID": "201586",
     "Team": "OKC",
     "GP": "82",
     "PTS": "808",
@@ -1478,11 +1479,11 @@
     "Double Doubles": "12",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1447.0",
-    "Fantasy Points Per Game": "17.65",
-    "PLAYER_ID": "201586"
+    "Fantasy Points Per Game": "17.65"
   },
   {
     "Player": "JJ Hickson",
+    "PLAYER_ID": "201581",
     "Team": "CLE",
     "GP": "80",
     "PTS": "1105",
@@ -1497,11 +1498,11 @@
     "Double Doubles": "28",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1397.5",
-    "Fantasy Points Per Game": "17.47",
-    "PLAYER_ID": "201581"
+    "Fantasy Points Per Game": "17.47"
   },
   {
     "Player": "Chauncey Billups",
+    "PLAYER_ID": "1497",
     "Team": "NYK",
     "GP": "72",
     "PTS": "1208",
@@ -1516,11 +1517,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1249.0",
-    "Fantasy Points Per Game": "17.35",
-    "PLAYER_ID": "1497"
+    "Fantasy Points Per Game": "17.35"
   },
   {
     "Player": "Andrei Kirilenko",
+    "PLAYER_ID": "1905",
     "Team": "UTA",
     "GP": "64",
     "PTS": "750",
@@ -1535,11 +1536,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1109.0",
-    "Fantasy Points Per Game": "17.33",
-    "PLAYER_ID": "1905"
+    "Fantasy Points Per Game": "17.33"
   },
   {
     "Player": "Chuck Hayes",
+    "PLAYER_ID": "101236",
     "Team": "HOU",
     "GP": "74",
     "PTS": "582",
@@ -1554,11 +1555,11 @@
     "Double Doubles": "11",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1275.0",
-    "Fantasy Points Per Game": "17.23",
-    "PLAYER_ID": "101236"
+    "Fantasy Points Per Game": "17.23"
   },
   {
     "Player": "Chris Kaman",
+    "PLAYER_ID": "2549",
     "Team": "LAC",
     "GP": "32",
     "PTS": "397",
@@ -1573,11 +1574,11 @@
     "Double Doubles": "6",
     "Triple Doubles": "0",
     "Total Fantasy Points": "545.5",
-    "Fantasy Points Per Game": "17.05",
-    "PLAYER_ID": "2549"
+    "Fantasy Points Per Game": "17.05"
   },
   {
     "Player": "Tyson Chandler",
+    "PLAYER_ID": "2199",
     "Team": "DAL",
     "GP": "74",
     "PTS": "748",
@@ -1592,11 +1593,11 @@
     "Double Doubles": "18",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1260.0",
-    "Fantasy Points Per Game": "17.03",
-    "PLAYER_ID": "2199"
+    "Fantasy Points Per Game": "17.03"
   },
   {
     "Player": "Devin Harris",
+    "PLAYER_ID": "2734",
     "Team": "UTA",
     "GP": "71",
     "PTS": "1079",
@@ -1611,11 +1612,11 @@
     "Double Doubles": "9",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1196.5",
-    "Fantasy Points Per Game": "16.85",
-    "PLAYER_ID": "2734"
+    "Fantasy Points Per Game": "16.85"
   },
   {
     "Player": "Rodney Stuckey",
+    "PLAYER_ID": "201155",
     "Team": "DET",
     "GP": "70",
     "PTS": "1082",
@@ -1630,11 +1631,11 @@
     "Double Doubles": "7",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1155.0",
-    "Fantasy Points Per Game": "16.5",
-    "PLAYER_ID": "201155"
+    "Fantasy Points Per Game": "16.5"
   },
   {
     "Player": "Danilo Gallinari",
+    "PLAYER_ID": "201568",
     "Team": "DEN",
     "GP": "62",
     "PTS": "970",
@@ -1649,11 +1650,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1020.5",
-    "Fantasy Points Per Game": "16.46",
-    "PLAYER_ID": "201568"
+    "Fantasy Points Per Game": "16.46"
   },
   {
     "Player": "Jason Richardson",
+    "PLAYER_ID": "2202",
     "Team": "ORL",
     "GP": "80",
     "PTS": "1249",
@@ -1668,11 +1669,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1315.0",
-    "Fantasy Points Per Game": "16.44",
-    "PLAYER_ID": "2202"
+    "Fantasy Points Per Game": "16.44"
   },
   {
     "Player": "Beno Udrih",
+    "PLAYER_ID": "2757",
     "Team": "SAC",
     "GP": "79",
     "PTS": "1086",
@@ -1687,11 +1688,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1295.5",
-    "Fantasy Points Per Game": "16.4",
-    "PLAYER_ID": "2757"
+    "Fantasy Points Per Game": "16.4"
   },
   {
     "Player": "Marcin Gortat",
+    "PLAYER_ID": "101162",
     "Team": "PHX",
     "GP": "80",
     "PTS": "817",
@@ -1706,11 +1707,11 @@
     "Double Doubles": "24",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1307.0",
-    "Fantasy Points Per Game": "16.34",
-    "PLAYER_ID": "101162"
+    "Fantasy Points Per Game": "16.34"
   },
   {
     "Player": "Ray Allen",
+    "PLAYER_ID": "951",
     "Team": "BOS",
     "GP": "80",
     "PTS": "1321",
@@ -1725,11 +1726,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1306.5",
-    "Fantasy Points Per Game": "16.33",
-    "PLAYER_ID": "951"
+    "Fantasy Points Per Game": "16.33"
   },
   {
     "Player": "Mo Williams",
+    "PLAYER_ID": "2590",
     "Team": "LAC",
     "GP": "58",
     "PTS": "812",
@@ -1744,11 +1745,11 @@
     "Double Doubles": "12",
     "Triple Doubles": "0",
     "Total Fantasy Points": "945.5",
-    "Fantasy Points Per Game": "16.3",
-    "PLAYER_ID": "2590"
+    "Fantasy Points Per Game": "16.3"
   },
   {
     "Player": "D.J. Augustin",
+    "PLAYER_ID": "201571",
     "Team": "CHA",
     "GP": "82",
     "PTS": "1178",
@@ -1763,11 +1764,11 @@
     "Double Doubles": "7",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1333.5",
-    "Fantasy Points Per Game": "16.26",
-    "PLAYER_ID": "201571"
+    "Fantasy Points Per Game": "16.26"
   },
   {
     "Player": "Boris Diaw",
+    "PLAYER_ID": "2564",
     "Team": "CHA",
     "GP": "82",
     "PTS": "924",
@@ -1782,11 +1783,11 @@
     "Double Doubles": "5",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1333.0",
-    "Fantasy Points Per Game": "16.26",
-    "PLAYER_ID": "2564"
+    "Fantasy Points Per Game": "16.26"
   },
   {
     "Player": "Greg Monroe",
+    "PLAYER_ID": "202328",
     "Team": "DET",
     "GP": "80",
     "PTS": "751",
@@ -1801,11 +1802,11 @@
     "Double Doubles": "21",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1297.5",
-    "Fantasy Points Per Game": "16.22",
-    "PLAYER_ID": "202328"
+    "Fantasy Points Per Game": "16.22"
   },
   {
     "Player": "Trevor Ariza",
+    "PLAYER_ID": "2772",
     "Team": "NOH",
     "GP": "75",
     "PTS": "826",
@@ -1820,11 +1821,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1211.0",
-    "Fantasy Points Per Game": "16.15",
-    "PLAYER_ID": "2772"
+    "Fantasy Points Per Game": "16.15"
   },
   {
     "Player": "Reggie Evans",
+    "PLAYER_ID": "2501",
     "Team": "TOR",
     "GP": "30",
     "PTS": "132",
@@ -1839,11 +1840,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "482.0",
-    "Fantasy Points Per Game": "16.07",
-    "PLAYER_ID": "2501"
+    "Fantasy Points Per Game": "16.07"
   },
   {
     "Player": "Shawn Marion",
+    "PLAYER_ID": "1890",
     "Team": "DAL",
     "GP": "80",
     "PTS": "999",
@@ -1858,11 +1859,11 @@
     "Double Doubles": "12",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1281.0",
-    "Fantasy Points Per Game": "16.01",
-    "PLAYER_ID": "1890"
+    "Fantasy Points Per Game": "16.01"
   },
   {
     "Player": "Hedo Turkoglu",
+    "PLAYER_ID": "2045",
     "Team": "ORL",
     "GP": "81",
     "PTS": "877",
@@ -1877,11 +1878,11 @@
     "Double Doubles": "6",
     "Triple Doubles": "1",
     "Total Fantasy Points": "1289.0",
-    "Fantasy Points Per Game": "15.91",
-    "PLAYER_ID": "2045"
+    "Fantasy Points Per Game": "15.91"
   },
   {
     "Player": "Jameer Nelson",
+    "PLAYER_ID": "2749",
     "Team": "ORL",
     "GP": "76",
     "PTS": "997",
@@ -1896,11 +1897,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1206.0",
-    "Fantasy Points Per Game": "15.87",
-    "PLAYER_ID": "2749"
+    "Fantasy Points Per Game": "15.87"
   },
   {
     "Player": "John Salmons",
+    "PLAYER_ID": "2422",
     "Team": "MIL",
     "GP": "73",
     "PTS": "1024",
@@ -1915,11 +1916,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1135.5",
-    "Fantasy Points Per Game": "15.55",
-    "PLAYER_ID": "2422"
+    "Fantasy Points Per Game": "15.55"
   },
   {
     "Player": "Carlos Delfino",
+    "PLAYER_ID": "2568",
     "Team": "MIL",
     "GP": "49",
     "PTS": "565",
@@ -1934,11 +1935,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "760.0",
-    "Fantasy Points Per Game": "15.51",
-    "PLAYER_ID": "2568"
+    "Fantasy Points Per Game": "15.51"
   },
   {
     "Player": "Samuel Dalembert",
+    "PLAYER_ID": "2223",
     "Team": "SAC",
     "GP": "80",
     "PTS": "644",
@@ -1953,11 +1954,11 @@
     "Double Doubles": "16",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1234.0",
-    "Fantasy Points Per Game": "15.43",
-    "PLAYER_ID": "2223"
+    "Fantasy Points Per Game": "15.43"
   },
   {
     "Player": "Amir Johnson",
+    "PLAYER_ID": "101161",
     "Team": "TOR",
     "GP": "72",
     "PTS": "688",
@@ -1972,11 +1973,11 @@
     "Double Doubles": "11",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1110.0",
-    "Fantasy Points Per Game": "15.42",
-    "PLAYER_ID": "101161"
+    "Fantasy Points Per Game": "15.42"
   },
   {
     "Player": "DeMar DeRozan",
+    "PLAYER_ID": "201942",
     "Team": "TOR",
     "GP": "82",
     "PTS": "1410",
@@ -1991,11 +1992,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1259.5",
-    "Fantasy Points Per Game": "15.36",
-    "PLAYER_ID": "201942"
+    "Fantasy Points Per Game": "15.36"
   },
   {
     "Player": "Luke Ridnour",
+    "PLAYER_ID": "2557",
     "Team": "MIN",
     "GP": "71",
     "PTS": "840",
@@ -2010,11 +2011,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1086.5",
-    "Fantasy Points Per Game": "15.3",
-    "PLAYER_ID": "2557"
+    "Fantasy Points Per Game": "15.3"
   },
   {
     "Player": "Jason Terry",
+    "PLAYER_ID": "1891",
     "Team": "DAL",
     "GP": "82",
     "PTS": "1293",
@@ -2029,11 +2030,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1243.0",
-    "Fantasy Points Per Game": "15.16",
-    "PLAYER_ID": "1891"
+    "Fantasy Points Per Game": "15.16"
   },
   {
     "Player": "Drew Gooden",
+    "PLAYER_ID": "2400",
     "Team": "MIL",
     "GP": "35",
     "PTS": "396",
@@ -2048,11 +2049,11 @@
     "Double Doubles": "10",
     "Triple Doubles": "1",
     "Total Fantasy Points": "528.5",
-    "Fantasy Points Per Game": "15.1",
-    "PLAYER_ID": "2400"
+    "Fantasy Points Per Game": "15.1"
   },
   {
     "Player": "Wesley Matthews",
+    "PLAYER_ID": "202083",
     "Team": "POR",
     "GP": "82",
     "PTS": "1300",
@@ -2067,11 +2068,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1234.0",
-    "Fantasy Points Per Game": "15.05",
-    "PLAYER_ID": "202083"
+    "Fantasy Points Per Game": "15.05"
   },
   {
     "Player": "Tayshaun Prince",
+    "PLAYER_ID": "2419",
     "Team": "DET",
     "GP": "78",
     "PTS": "1098",
@@ -2086,11 +2087,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1174.0",
-    "Fantasy Points Per Game": "15.05",
-    "PLAYER_ID": "2419"
+    "Fantasy Points Per Game": "15.05"
   },
   {
     "Player": "Nicolas Batum",
+    "PLAYER_ID": "201587",
     "Team": "POR",
     "GP": "80",
     "PTS": "990",
@@ -2105,11 +2106,11 @@
     "Double Doubles": "6",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1195.0",
-    "Fantasy Points Per Game": "14.94",
-    "PLAYER_ID": "201587"
+    "Fantasy Points Per Game": "14.94"
   },
   {
     "Player": "Darren Collison",
+    "PLAYER_ID": "201954",
     "Team": "IND",
     "GP": "79",
     "PTS": "1039",
@@ -2124,11 +2125,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1180.0",
-    "Fantasy Points Per Game": "14.94",
-    "PLAYER_ID": "201954"
+    "Fantasy Points Per Game": "14.94"
   },
   {
     "Player": "Kenyon Martin",
+    "PLAYER_ID": "2030",
     "Team": "DEN",
     "GP": "48",
     "PTS": "414",
@@ -2143,11 +2144,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "714.0",
-    "Fantasy Points Per Game": "14.88",
-    "PLAYER_ID": "2030"
+    "Fantasy Points Per Game": "14.88"
   },
   {
     "Player": "Landry Fields",
+    "PLAYER_ID": "202361",
     "Team": "NYK",
     "GP": "82",
     "PTS": "797",
@@ -2162,11 +2163,11 @@
     "Double Doubles": "11",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1215.5",
-    "Fantasy Points Per Game": "14.82",
-    "PLAYER_ID": "202361"
+    "Fantasy Points Per Game": "14.82"
   },
   {
     "Player": "Rashard Lewis",
+    "PLAYER_ID": "1740",
     "Team": "WAS",
     "GP": "57",
     "PTS": "668",
@@ -2181,11 +2182,11 @@
     "Double Doubles": "6",
     "Triple Doubles": "0",
     "Total Fantasy Points": "842.5",
-    "Fantasy Points Per Game": "14.78",
-    "PLAYER_ID": "1740"
+    "Fantasy Points Per Game": "14.78"
   },
   {
     "Player": "Vince Carter",
+    "PLAYER_ID": "1713",
     "Team": "PHX",
     "GP": "73",
     "PTS": "1022",
@@ -2200,11 +2201,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1076.0",
-    "Fantasy Points Per Game": "14.74",
-    "PLAYER_ID": "1713"
+    "Fantasy Points Per Game": "14.74"
   },
   {
     "Player": "JR Smith",
+    "PLAYER_ID": "2747",
     "Team": "DEN",
     "GP": "79",
     "PTS": "969",
@@ -2219,11 +2220,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1161.5",
-    "Fantasy Points Per Game": "14.7",
-    "PLAYER_ID": "2747"
+    "Fantasy Points Per Game": "14.7"
   },
   {
     "Player": "DeAndre Jordan",
+    "PLAYER_ID": "201599",
     "Team": "LAC",
     "GP": "80",
     "PTS": "566",
@@ -2238,11 +2239,11 @@
     "Double Doubles": "8",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1173.0",
-    "Fantasy Points Per Game": "14.66",
-    "PLAYER_ID": "201599"
+    "Fantasy Points Per Game": "14.66"
   },
   {
     "Player": "Darko Milicic",
+    "PLAYER_ID": "2545",
     "Team": "MIN",
     "GP": "69",
     "PTS": "606",
@@ -2257,11 +2258,11 @@
     "Double Doubles": "5",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1009.0",
-    "Fantasy Points Per Game": "14.62",
-    "PLAYER_ID": "2545"
+    "Fantasy Points Per Game": "14.62"
   },
   {
     "Player": "Ramon Sessions",
+    "PLAYER_ID": "201196",
     "Team": "CLE",
     "GP": "81",
     "PTS": "1075",
@@ -2276,11 +2277,11 @@
     "Double Doubles": "7",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1178.0",
-    "Fantasy Points Per Game": "14.54",
-    "PLAYER_ID": "201196"
+    "Fantasy Points Per Game": "14.54"
   },
   {
     "Player": "Caron Butler",
+    "PLAYER_ID": "2406",
     "Team": "DAL",
     "GP": "29",
     "PTS": "436",
@@ -2295,11 +2296,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "420.0",
-    "Fantasy Points Per Game": "14.48",
-    "PLAYER_ID": "2406"
+    "Fantasy Points Per Game": "14.48"
   },
   {
     "Player": "Tyrus Thomas",
+    "PLAYER_ID": "200748",
     "Team": "CHA",
     "GP": "41",
     "PTS": "419",
@@ -2314,11 +2315,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "593.5",
-    "Fantasy Points Per Game": "14.48",
-    "PLAYER_ID": "200748"
+    "Fantasy Points Per Game": "14.48"
   },
   {
     "Player": "Grant Hill",
+    "PLAYER_ID": "255",
     "Team": "PHX",
     "GP": "80",
     "PTS": "1056",
@@ -2333,11 +2334,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1156.5",
-    "Fantasy Points Per Game": "14.46",
-    "PLAYER_ID": "255"
+    "Fantasy Points Per Game": "14.46"
   },
   {
     "Player": "Jeff Green",
+    "PLAYER_ID": "201145",
     "Team": "BOS",
     "GP": "75",
     "PTS": "998",
@@ -2352,11 +2353,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1084.0",
-    "Fantasy Points Per Game": "14.45",
-    "PLAYER_ID": "201145"
+    "Fantasy Points Per Game": "14.45"
   },
   {
     "Player": "Thaddeus Young",
+    "PLAYER_ID": "201152",
     "Team": "PHI",
     "GP": "82",
     "PTS": "1045",
@@ -2371,11 +2372,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1176.5",
-    "Fantasy Points Per Game": "14.35",
-    "PLAYER_ID": "201152"
+    "Fantasy Points Per Game": "14.35"
   },
   {
     "Player": "Ed Davis",
+    "PLAYER_ID": "202334",
     "Team": "TOR",
     "GP": "65",
     "PTS": "501",
@@ -2390,11 +2391,11 @@
     "Double Doubles": "13",
     "Triple Doubles": "0",
     "Total Fantasy Points": "929.5",
-    "Fantasy Points Per Game": "14.3",
-    "PLAYER_ID": "202334"
+    "Fantasy Points Per Game": "14.3"
   },
   {
     "Player": "DeJuan Blair",
+    "PLAYER_ID": "201971",
     "Team": "SAS",
     "GP": "81",
     "PTS": "674",
@@ -2409,11 +2410,11 @@
     "Double Doubles": "17",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1157.0",
-    "Fantasy Points Per Game": "14.28",
-    "PLAYER_ID": "201971"
+    "Fantasy Points Per Game": "14.28"
   },
   {
     "Player": "Glen Davis",
+    "PLAYER_ID": "201175",
     "Team": "BOS",
     "GP": "78",
     "PTS": "915",
@@ -2428,11 +2429,11 @@
     "Double Doubles": "5",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1111.5",
-    "Fantasy Points Per Game": "14.25",
-    "PLAYER_ID": "201175"
+    "Fantasy Points Per Game": "14.25"
   },
   {
     "Player": "Ryan Anderson",
+    "PLAYER_ID": "201583",
     "Team": "ORL",
     "GP": "64",
     "PTS": "681",
@@ -2447,11 +2448,11 @@
     "Double Doubles": "6",
     "Triple Doubles": "0",
     "Total Fantasy Points": "907.5",
-    "Fantasy Points Per Game": "14.18",
-    "PLAYER_ID": "201583"
+    "Fantasy Points Per Game": "14.18"
   },
   {
     "Player": "Ty Lawson",
+    "PLAYER_ID": "201951",
     "Team": "DEN",
     "GP": "80",
     "PTS": "933",
@@ -2466,11 +2467,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1122.0",
-    "Fantasy Points Per Game": "14.03",
-    "PLAYER_ID": "201951"
+    "Fantasy Points Per Game": "14.03"
   },
   {
     "Player": "Arron Afflalo",
+    "PLAYER_ID": "201167",
     "Team": "DEN",
     "GP": "69",
     "PTS": "867",
@@ -2485,11 +2486,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "967.0",
-    "Fantasy Points Per Game": "14.01",
-    "PLAYER_ID": "201167"
+    "Fantasy Points Per Game": "14.01"
   },
   {
     "Player": "Nick Young",
+    "PLAYER_ID": "201156",
     "Team": "WAS",
     "GP": "64",
     "PTS": "1115",
@@ -2504,11 +2505,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "894.0",
-    "Fantasy Points Per Game": "13.97",
-    "PLAYER_ID": "201156"
+    "Fantasy Points Per Game": "13.97"
   },
   {
     "Player": "Shane Battier",
+    "PLAYER_ID": "2203",
     "Team": "MEM",
     "GP": "82",
     "PTS": "624",
@@ -2523,11 +2524,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1145.0",
-    "Fantasy Points Per Game": "13.96",
-    "PLAYER_ID": "2203"
+    "Fantasy Points Per Game": "13.96"
   },
   {
     "Player": "Mike Dunleavy",
+    "PLAYER_ID": "2399",
     "Team": "IND",
     "GP": "61",
     "PTS": "682",
@@ -2542,11 +2543,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "845.0",
-    "Fantasy Points Per Game": "13.85",
-    "PLAYER_ID": "2399"
+    "Fantasy Points Per Game": "13.85"
   },
   {
     "Player": "CJ Miles",
+    "PLAYER_ID": "101139",
     "Team": "UTA",
     "GP": "78",
     "PTS": "1000",
@@ -2561,11 +2562,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1076.5",
-    "Fantasy Points Per Game": "13.8",
-    "PLAYER_ID": "101139"
+    "Fantasy Points Per Game": "13.8"
   },
   {
     "Player": "Ersan Ilyasova",
+    "PLAYER_ID": "101141",
     "Team": "MIL",
     "GP": "60",
     "PTS": "571",
@@ -2580,11 +2581,11 @@
     "Double Doubles": "8",
     "Triple Doubles": "0",
     "Total Fantasy Points": "819.5",
-    "Fantasy Points Per Game": "13.66",
-    "PLAYER_ID": "101141"
+    "Fantasy Points Per Game": "13.66"
   },
   {
     "Player": "James Harden",
+    "PLAYER_ID": "201935",
     "Team": "OKC",
     "GP": "82",
     "PTS": "998",
@@ -2599,11 +2600,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1112.5",
-    "Fantasy Points Per Game": "13.57",
-    "PLAYER_ID": "201935"
+    "Fantasy Points Per Game": "13.57"
   },
   {
     "Player": "Toney Douglas",
+    "PLAYER_ID": "201962",
     "Team": "NYK",
     "GP": "81",
     "PTS": "856",
@@ -2618,11 +2619,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1087.5",
-    "Fantasy Points Per Game": "13.43",
-    "PLAYER_ID": "201962"
+    "Fantasy Points Per Game": "13.43"
   },
   {
     "Player": "Udonis Haslem",
+    "PLAYER_ID": "2617",
     "Team": "MIA",
     "GP": "13",
     "PTS": "104",
@@ -2637,11 +2638,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "174.0",
-    "Fantasy Points Per Game": "13.38",
-    "PLAYER_ID": "2617"
+    "Fantasy Points Per Game": "13.38"
   },
   {
     "Player": "Andris Biedrins",
+    "PLAYER_ID": "2740",
     "Team": "GSW",
     "GP": "59",
     "PTS": "294",
@@ -2656,11 +2657,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "787.0",
-    "Fantasy Points Per Game": "13.34",
-    "PLAYER_ID": "2740"
+    "Fantasy Points Per Game": "13.34"
   },
   {
     "Player": "Daniel Gibson",
+    "PLAYER_ID": "200789",
     "Team": "CLE",
     "GP": "67",
     "PTS": "780",
@@ -2675,11 +2676,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "885.0",
-    "Fantasy Points Per Game": "13.21",
-    "PLAYER_ID": "200789"
+    "Fantasy Points Per Game": "13.21"
   },
   {
     "Player": "Marcus Thornton",
+    "PLAYER_ID": "201977",
     "Team": "SAC",
     "GP": "73",
     "PTS": "933",
@@ -2694,11 +2695,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "959.5",
-    "Fantasy Points Per Game": "13.14",
-    "PLAYER_ID": "201977"
+    "Fantasy Points Per Game": "13.14"
   },
   {
     "Player": "Lou Williams",
+    "PLAYER_ID": "101150",
     "Team": "PHI",
     "GP": "75",
     "PTS": "1027",
@@ -2713,11 +2714,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "984.5",
-    "Fantasy Points Per Game": "13.13",
-    "PLAYER_ID": "101150"
+    "Fantasy Points Per Game": "13.13"
   },
   {
     "Player": "Yao Ming",
+    "PLAYER_ID": "2397",
     "Team": "HOU",
     "GP": "5",
     "PTS": "51",
@@ -2732,11 +2733,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "65.5",
-    "Fantasy Points Per Game": "13.1",
-    "PLAYER_ID": "2397"
+    "Fantasy Points Per Game": "13.1"
   },
   {
     "Player": "Kirk Hinrich",
+    "PLAYER_ID": "2550",
     "Team": "ATL",
     "GP": "72",
     "PTS": "737",
@@ -2751,11 +2752,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "942.0",
-    "Fantasy Points Per Game": "13.08",
-    "PLAYER_ID": "2550"
+    "Fantasy Points Per Game": "13.08"
   },
   {
     "Player": "Jordan Farmar",
+    "PLAYER_ID": "200770",
     "Team": "NJN",
     "GP": "73",
     "PTS": "701",
@@ -2770,11 +2771,11 @@
     "Double Doubles": "8",
     "Triple Doubles": "0",
     "Total Fantasy Points": "951.0",
-    "Fantasy Points Per Game": "13.03",
-    "PLAYER_ID": "200770"
+    "Fantasy Points Per Game": "13.03"
   },
   {
     "Player": "Metta World Peace",
+    "PLAYER_ID": "1897",
     "Team": "LAL",
     "GP": "82",
     "PTS": "697",
@@ -2789,11 +2790,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1062.0",
-    "Fantasy Points Per Game": "12.95",
-    "PLAYER_ID": "1897"
+    "Fantasy Points Per Game": "12.95"
   },
   {
     "Player": "Richard Hamilton",
+    "PLAYER_ID": "1888",
     "Team": "DET",
     "GP": "55",
     "PTS": "777",
@@ -2808,11 +2809,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "711.0",
-    "Fantasy Points Per Game": "12.93",
-    "PLAYER_ID": "1888"
+    "Fantasy Points Per Game": "12.93"
   },
   {
     "Player": "Gilbert Arenas",
+    "PLAYER_ID": "2240",
     "Team": "ORL",
     "GP": "70",
     "PTS": "755",
@@ -2827,11 +2828,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "905.0",
-    "Fantasy Points Per Game": "12.93",
-    "PLAYER_ID": "2240"
+    "Fantasy Points Per Game": "12.93"
   },
   {
     "Player": "Josh McRoberts",
+    "PLAYER_ID": "201177",
     "Team": "IND",
     "GP": "72",
     "PTS": "533",
@@ -2846,11 +2847,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "928.0",
-    "Fantasy Points Per Game": "12.89",
-    "PLAYER_ID": "201177"
+    "Fantasy Points Per Game": "12.89"
   },
   {
     "Player": "Taj Gibson",
+    "PLAYER_ID": "201959",
     "Team": "CHI",
     "GP": "80",
     "PTS": "569",
@@ -2865,11 +2866,11 @@
     "Double Doubles": "6",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1026.0",
-    "Fantasy Points Per Game": "12.82",
-    "PLAYER_ID": "201959"
+    "Fantasy Points Per Game": "12.82"
   },
   {
     "Player": "Jared Dudley",
+    "PLAYER_ID": "201162",
     "Team": "PHX",
     "GP": "82",
     "PTS": "867",
@@ -2884,11 +2885,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "1051.0",
-    "Fantasy Points Per Game": "12.82",
-    "PLAYER_ID": "201162"
+    "Fantasy Points Per Game": "12.82"
   },
   {
     "Player": "Brandon Bass",
+    "PLAYER_ID": "101138",
     "Team": "ORL",
     "GP": "76",
     "PTS": "854",
@@ -2903,11 +2904,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "972.0",
-    "Fantasy Points Per Game": "12.79",
-    "PLAYER_ID": "101138"
+    "Fantasy Points Per Game": "12.79"
   },
   {
     "Player": "Brandon Roy",
+    "PLAYER_ID": "200750",
     "Team": "POR",
     "GP": "47",
     "PTS": "573",
@@ -2922,11 +2923,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "599.5",
-    "Fantasy Points Per Game": "12.76",
-    "PLAYER_ID": "200750"
+    "Fantasy Points Per Game": "12.76"
   },
   {
     "Player": "Jamal Crawford",
+    "PLAYER_ID": "2037",
     "Team": "ATL",
     "GP": "76",
     "PTS": "1077",
@@ -2941,11 +2942,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "966.0",
-    "Fantasy Points Per Game": "12.71",
-    "PLAYER_ID": "2037"
+    "Fantasy Points Per Game": "12.71"
   },
   {
     "Player": "Tracy McGrady",
+    "PLAYER_ID": "1503",
     "Team": "DET",
     "GP": "72",
     "PTS": "574",
@@ -2960,11 +2961,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "906.0",
-    "Fantasy Points Per Game": "12.58",
-    "PLAYER_ID": "1503"
+    "Fantasy Points Per Game": "12.58"
   },
   {
     "Player": "Marvin Williams",
+    "PLAYER_ID": "101107",
     "Team": "ATL",
     "GP": "65",
     "PTS": "676",
@@ -2979,11 +2980,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "812.5",
-    "Fantasy Points Per Game": "12.5",
-    "PLAYER_ID": "101107"
+    "Fantasy Points Per Game": "12.5"
   },
   {
     "Player": "Kwame Brown",
+    "PLAYER_ID": "2198",
     "Team": "CHA",
     "GP": "66",
     "PTS": "524",
@@ -2998,11 +2999,11 @@
     "Double Doubles": "8",
     "Triple Doubles": "0",
     "Total Fantasy Points": "824.0",
-    "Fantasy Points Per Game": "12.48",
-    "PLAYER_ID": "2198"
+    "Fantasy Points Per Game": "12.48"
   },
   {
     "Player": "George Hill",
+    "PLAYER_ID": "201588",
     "Team": "SAS",
     "GP": "76",
     "PTS": "884",
@@ -3017,11 +3018,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "947.5",
-    "Fantasy Points Per Game": "12.47",
-    "PLAYER_ID": "201588"
+    "Fantasy Points Per Game": "12.47"
   },
   {
     "Player": "Ben Wallace",
+    "PLAYER_ID": "1112",
     "Team": "DET",
     "GP": "54",
     "PTS": "154",
@@ -3036,11 +3037,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "672.5",
-    "Fantasy Points Per Game": "12.45",
-    "PLAYER_ID": "1112"
+    "Fantasy Points Per Game": "12.45"
   },
   {
     "Player": "Kendrick Perkins",
+    "PLAYER_ID": "2570",
     "Team": "OKC",
     "GP": "29",
     "PTS": "174",
@@ -3055,11 +3056,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "360.0",
-    "Fantasy Points Per Game": "12.41",
-    "PLAYER_ID": "2570"
+    "Fantasy Points Per Game": "12.41"
   },
   {
     "Player": "Jason Thompson",
+    "PLAYER_ID": "201574",
     "Team": "SAC",
     "GP": "75",
     "PTS": "663",
@@ -3074,11 +3075,11 @@
     "Double Doubles": "9",
     "Triple Doubles": "0",
     "Total Fantasy Points": "927.5",
-    "Fantasy Points Per Game": "12.37",
-    "PLAYER_ID": "201574"
+    "Fantasy Points Per Game": "12.37"
   },
   {
     "Player": "Charlie Villanueva",
+    "PLAYER_ID": "101111",
     "Team": "DET",
     "GP": "76",
     "PTS": "840",
@@ -3093,11 +3094,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "931.5",
-    "Fantasy Points Per Game": "12.26",
-    "PLAYER_ID": "101111"
+    "Fantasy Points Per Game": "12.26"
   },
   {
     "Player": "Spencer Hawes",
+    "PLAYER_ID": "201150",
     "Team": "PHI",
     "GP": "81",
     "PTS": "584",
@@ -3112,11 +3113,11 @@
     "Double Doubles": "7",
     "Triple Doubles": "0",
     "Total Fantasy Points": "992.5",
-    "Fantasy Points Per Game": "12.25",
-    "PLAYER_ID": "201150"
+    "Fantasy Points Per Game": "12.25"
   },
   {
     "Player": "Tony Allen",
+    "PLAYER_ID": "2754",
     "Team": "MEM",
     "GP": "72",
     "PTS": "643",
@@ -3131,11 +3132,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "881.5",
-    "Fantasy Points Per Game": "12.24",
-    "PLAYER_ID": "2754"
+    "Fantasy Points Per Game": "12.24"
   },
   {
     "Player": "O.J. Mayo",
+    "PLAYER_ID": "201564",
     "Team": "MEM",
     "GP": "71",
     "PTS": "803",
@@ -3150,11 +3151,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "863.5",
-    "Fantasy Points Per Game": "12.16",
-    "PLAYER_ID": "201564"
+    "Fantasy Points Per Game": "12.16"
   },
   {
     "Player": "Richard Jefferson",
+    "PLAYER_ID": "2210",
     "Team": "SAS",
     "GP": "81",
     "PTS": "891",
@@ -3169,11 +3170,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "982.0",
-    "Fantasy Points Per Game": "12.12",
-    "PLAYER_ID": "2210"
+    "Fantasy Points Per Game": "12.12"
   },
   {
     "Player": "Carl Landry",
+    "PLAYER_ID": "201171",
     "Team": "NOH",
     "GP": "76",
     "PTS": "903",
@@ -3188,11 +3189,11 @@
     "Double Doubles": "8",
     "Triple Doubles": "0",
     "Total Fantasy Points": "904.5",
-    "Fantasy Points Per Game": "11.9",
-    "PLAYER_ID": "201171"
+    "Fantasy Points Per Game": "11.9"
   },
   {
     "Player": "Al Harrington",
+    "PLAYER_ID": "1733",
     "Team": "DEN",
     "GP": "73",
     "PTS": "765",
@@ -3207,11 +3208,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "867.0",
-    "Fantasy Points Per Game": "11.88",
-    "PLAYER_ID": "1733"
+    "Fantasy Points Per Game": "11.88"
   },
   {
     "Player": "Anthony Parker",
+    "PLAYER_ID": "1515",
     "Team": "CLE",
     "GP": "72",
     "PTS": "600",
@@ -3226,11 +3227,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "853.0",
-    "Fantasy Points Per Game": "11.85",
-    "PLAYER_ID": "1515"
+    "Fantasy Points Per Game": "11.85"
   },
   {
     "Player": "Shaquille O'Neal",
+    "PLAYER_ID": "406",
     "Team": "BOS",
     "GP": "37",
     "PTS": "341",
@@ -3245,11 +3246,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "437.5",
-    "Fantasy Points Per Game": "11.82",
-    "PLAYER_ID": "406"
+    "Fantasy Points Per Game": "11.82"
   },
   {
     "Player": "Tyler Hansbrough",
+    "PLAYER_ID": "201946",
     "Team": "IND",
     "GP": "70",
     "PTS": "767",
@@ -3264,11 +3265,11 @@
     "Double Doubles": "7",
     "Triple Doubles": "0",
     "Total Fantasy Points": "825.5",
-    "Fantasy Points Per Game": "11.79",
-    "PLAYER_ID": "201946"
+    "Fantasy Points Per Game": "11.79"
   },
   {
     "Player": "James Johnson",
+    "PLAYER_ID": "201949",
     "Team": "TOR",
     "GP": "38",
     "PTS": "271",
@@ -3283,11 +3284,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "446.5",
-    "Fantasy Points Per Game": "11.75",
-    "PLAYER_ID": "201949"
+    "Fantasy Points Per Game": "11.75"
   },
   {
     "Player": "Francisco Garcia",
+    "PLAYER_ID": "101128",
     "Team": "SAC",
     "GP": "58",
     "PTS": "560",
@@ -3302,11 +3303,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "680.5",
-    "Fantasy Points Per Game": "11.73",
-    "PLAYER_ID": "101128"
+    "Fantasy Points Per Game": "11.73"
   },
   {
     "Player": "Wesley Johnson",
+    "PLAYER_ID": "202325",
     "Team": "MIN",
     "GP": "79",
     "PTS": "709",
@@ -3321,11 +3322,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "923.0",
-    "Fantasy Points Per Game": "11.68",
-    "PLAYER_ID": "202325"
+    "Fantasy Points Per Game": "11.68"
   },
   {
     "Player": "Anthony Morrow",
+    "PLAYER_ID": "201627",
     "Team": "NJN",
     "GP": "58",
     "PTS": "764",
@@ -3340,11 +3341,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "675.0",
-    "Fantasy Points Per Game": "11.64",
-    "PLAYER_ID": "201627"
+    "Fantasy Points Per Game": "11.64"
   },
   {
     "Player": "Jordan Crawford",
+    "PLAYER_ID": "202348",
     "Team": "WAS",
     "GP": "42",
     "PTS": "490",
@@ -3359,11 +3360,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "1",
     "Total Fantasy Points": "488.5",
-    "Fantasy Points Per Game": "11.63",
-    "PLAYER_ID": "202348"
+    "Fantasy Points Per Game": "11.63"
   },
   {
     "Player": "Leandro Barbosa",
+    "PLAYER_ID": "2571",
     "Team": "TOR",
     "GP": "58",
     "PTS": "769",
@@ -3378,11 +3379,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "666.5",
-    "Fantasy Points Per Game": "11.49",
-    "PLAYER_ID": "2571"
+    "Fantasy Points Per Game": "11.49"
   },
   {
     "Player": "Linas Kleiza",
+    "PLAYER_ID": "101132",
     "Team": "TOR",
     "GP": "39",
     "PTS": "436",
@@ -3397,11 +3398,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "445.5",
-    "Fantasy Points Per Game": "11.42",
-    "PLAYER_ID": "101132"
+    "Fantasy Points Per Game": "11.42"
   },
   {
     "Player": "Chase Budinger",
+    "PLAYER_ID": "201978",
     "Team": "HOU",
     "GP": "78",
     "PTS": "765",
@@ -3416,11 +3417,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "886.0",
-    "Fantasy Points Per Game": "11.36",
-    "PLAYER_ID": "201978"
+    "Fantasy Points Per Game": "11.36"
   },
   {
     "Player": "Omri Casspi",
+    "PLAYER_ID": "201956",
     "Team": "SAC",
     "GP": "71",
     "PTS": "610",
@@ -3435,11 +3436,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "802.0",
-    "Fantasy Points Per Game": "11.3",
-    "PLAYER_ID": "201956"
+    "Fantasy Points Per Game": "11.3"
   },
   {
     "Player": "Darrell Arthur",
+    "PLAYER_ID": "201589",
     "Team": "MEM",
     "GP": "80",
     "PTS": "729",
@@ -3454,11 +3455,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "903.5",
-    "Fantasy Points Per Game": "11.29",
-    "PLAYER_ID": "201589"
+    "Fantasy Points Per Game": "11.29"
   },
   {
     "Player": "Thabo Sefolosha",
+    "PLAYER_ID": "200757",
     "Team": "OKC",
     "GP": "79",
     "PTS": "401",
@@ -3473,11 +3474,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "888.5",
-    "Fantasy Points Per Game": "11.25",
-    "PLAYER_ID": "200757"
+    "Fantasy Points Per Game": "11.25"
   },
   {
     "Player": "Mike Bibby",
+    "PLAYER_ID": "1710",
     "Team": "MIA",
     "GP": "80",
     "PTS": "688",
@@ -3492,11 +3493,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "897.5",
-    "Fantasy Points Per Game": "11.22",
-    "PLAYER_ID": "1710"
+    "Fantasy Points Per Game": "11.22"
   },
   {
     "Player": "Luc Mbah a Moute",
+    "PLAYER_ID": "201601",
     "Team": "MIL",
     "GP": "79",
     "PTS": "529",
@@ -3511,11 +3512,11 @@
     "Double Doubles": "8",
     "Triple Doubles": "0",
     "Total Fantasy Points": "883.5",
-    "Fantasy Points Per Game": "11.18",
-    "PLAYER_ID": "201601"
+    "Fantasy Points Per Game": "11.18"
   },
   {
     "Player": "Chris Andersen",
+    "PLAYER_ID": "2365",
     "Team": "DEN",
     "GP": "45",
     "PTS": "250",
@@ -3530,11 +3531,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "503.0",
-    "Fantasy Points Per Game": "11.18",
-    "PLAYER_ID": "2365"
+    "Fantasy Points Per Game": "11.18"
   },
   {
     "Player": "Rudy Fernandez",
+    "PLAYER_ID": "201164",
     "Team": "POR",
     "GP": "78",
     "PTS": "668",
@@ -3549,11 +3550,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "871.0",
-    "Fantasy Points Per Game": "11.17",
-    "PLAYER_ID": "201164"
+    "Fantasy Points Per Game": "11.17"
   },
   {
     "Player": "Sasha Vujacic",
+    "PLAYER_ID": "2756",
     "Team": "NJN",
     "GP": "67",
     "PTS": "656",
@@ -3568,11 +3569,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "747.5",
-    "Fantasy Points Per Game": "11.16",
-    "PLAYER_ID": "2756"
+    "Fantasy Points Per Game": "11.16"
   },
   {
     "Player": "Kurt Thomas",
+    "PLAYER_ID": "703",
     "Team": "CHI",
     "GP": "52",
     "PTS": "211",
@@ -3587,11 +3588,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "573.0",
-    "Fantasy Points Per Game": "11.02",
-    "PLAYER_ID": "703"
+    "Fantasy Points Per Game": "11.02"
   },
   {
     "Player": "Travis Outlaw",
+    "PLAYER_ID": "2566",
     "Team": "NJN",
     "GP": "82",
     "PTS": "756",
@@ -3606,11 +3607,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "894.0",
-    "Fantasy Points Per Game": "10.9",
-    "PLAYER_ID": "2566"
+    "Fantasy Points Per Game": "10.9"
   },
   {
     "Player": "Aaron Brooks",
+    "PLAYER_ID": "201166",
     "Team": "PHX",
     "GP": "59",
     "PTS": "634",
@@ -3625,11 +3626,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "640.0",
-    "Fantasy Points Per Game": "10.85",
-    "PLAYER_ID": "201166"
+    "Fantasy Points Per Game": "10.85"
   },
   {
     "Player": "Gerald Henderson",
+    "PLAYER_ID": "201945",
     "Team": "CHA",
     "GP": "68",
     "PTS": "653",
@@ -3644,11 +3645,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "738.0",
-    "Fantasy Points Per Game": "10.85",
-    "PLAYER_ID": "201945"
+    "Fantasy Points Per Game": "10.85"
   },
   {
     "Player": "Shawne Williams",
+    "PLAYER_ID": "200761",
     "Team": "NYK",
     "GP": "64",
     "PTS": "454",
@@ -3663,11 +3664,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "690.5",
-    "Fantasy Points Per Game": "10.79",
-    "PLAYER_ID": "200761"
+    "Fantasy Points Per Game": "10.79"
   },
   {
     "Player": "Derrick Favors",
+    "PLAYER_ID": "202324",
     "Team": "UTA",
     "GP": "78",
     "PTS": "533",
@@ -3682,11 +3683,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "838.5",
-    "Fantasy Points Per Game": "10.75",
-    "PLAYER_ID": "202324"
+    "Fantasy Points Per Game": "10.75"
   },
   {
     "Player": "Josh Howard",
+    "PLAYER_ID": "2572",
     "Team": "WAS",
     "GP": "18",
     "PTS": "152",
@@ -3701,11 +3702,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "193.5",
-    "Fantasy Points Per Game": "10.75",
-    "PLAYER_ID": "2572"
+    "Fantasy Points Per Game": "10.75"
   },
   {
     "Player": "Paul George",
+    "PLAYER_ID": "202331",
     "Team": "IND",
     "GP": "61",
     "PTS": "476",
@@ -3720,11 +3721,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "653.5",
-    "Fantasy Points Per Game": "10.71",
-    "PLAYER_ID": "202331"
+    "Fantasy Points Per Game": "10.71"
   },
   {
     "Player": "Brandon Rush",
+    "PLAYER_ID": "201575",
     "Team": "IND",
     "GP": "67",
     "PTS": "607",
@@ -3739,11 +3740,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "712.0",
-    "Fantasy Points Per Game": "10.63",
-    "PLAYER_ID": "201575"
+    "Fantasy Points Per Game": "10.63"
   },
   {
     "Player": "Ronnie Brewer",
+    "PLAYER_ID": "200758",
     "Team": "CHI",
     "GP": "81",
     "PTS": "503",
@@ -3758,11 +3759,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "857.5",
-    "Fantasy Points Per Game": "10.59",
-    "PLAYER_ID": "200758"
+    "Fantasy Points Per Game": "10.59"
   },
   {
     "Player": "Ben Gordon",
+    "PLAYER_ID": "2732",
     "Team": "DET",
     "GP": "82",
     "PTS": "921",
@@ -3777,11 +3778,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "867.0",
-    "Fantasy Points Per Game": "10.57",
-    "PLAYER_ID": "2732"
+    "Fantasy Points Per Game": "10.57"
   },
   {
     "Player": "Matt Barnes",
+    "PLAYER_ID": "2440",
     "Team": "LAL",
     "GP": "53",
     "PTS": "356",
@@ -3796,11 +3797,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "560.0",
-    "Fantasy Points Per Game": "10.57",
-    "PLAYER_ID": "2440"
+    "Fantasy Points Per Game": "10.57"
   },
   {
     "Player": "Jodie Meeks",
+    "PLAYER_ID": "201975",
     "Team": "PHI",
     "GP": "74",
     "PTS": "774",
@@ -3815,11 +3816,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "779.0",
-    "Fantasy Points Per Game": "10.53",
-    "PLAYER_ID": "201975"
+    "Fantasy Points Per Game": "10.53"
   },
   {
     "Player": "Anthony Tolliver",
+    "PLAYER_ID": "201229",
     "Team": "MIN",
     "GP": "65",
     "PTS": "434",
@@ -3834,11 +3835,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "683.5",
-    "Fantasy Points Per Game": "10.52",
-    "PLAYER_ID": "201229"
+    "Fantasy Points Per Game": "10.52"
   },
   {
     "Player": "Jerryd Bayless",
+    "PLAYER_ID": "201573",
     "Team": "TOR",
     "GP": "71",
     "PTS": "651",
@@ -3853,11 +3854,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "742.0",
-    "Fantasy Points Per Game": "10.45",
-    "PLAYER_ID": "201573"
+    "Fantasy Points Per Game": "10.45"
   },
   {
     "Player": "Randy Foye",
+    "PLAYER_ID": "200751",
     "Team": "LAC",
     "GP": "63",
     "PTS": "616",
@@ -3872,11 +3873,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "657.5",
-    "Fantasy Points Per Game": "10.44",
-    "PLAYER_ID": "200751"
+    "Fantasy Points Per Game": "10.44"
   },
   {
     "Player": "Austin Daye",
+    "PLAYER_ID": "201948",
     "Team": "DET",
     "GP": "72",
     "PTS": "537",
@@ -3891,11 +3892,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "752.0",
-    "Fantasy Points Per Game": "10.44",
-    "PLAYER_ID": "201948"
+    "Fantasy Points Per Game": "10.44"
   },
   {
     "Player": "Eric Bledsoe",
+    "PLAYER_ID": "202339",
     "Team": "LAC",
     "GP": "81",
     "PTS": "543",
@@ -3910,11 +3911,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "842.5",
-    "Fantasy Points Per Game": "10.4",
-    "PLAYER_ID": "202339"
+    "Fantasy Points Per Game": "10.4"
   },
   {
     "Player": "Brad Miller",
+    "PLAYER_ID": "1802",
     "Team": "HOU",
     "GP": "60",
     "PTS": "382",
@@ -3929,11 +3930,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "623.0",
-    "Fantasy Points Per Game": "10.38",
-    "PLAYER_ID": "1802"
+    "Fantasy Points Per Game": "10.38"
   },
   {
     "Player": "Antonio McDyess",
+    "PLAYER_ID": "686",
     "Team": "SAS",
     "GP": "73",
     "PTS": "390",
@@ -3948,11 +3949,11 @@
     "Double Doubles": "5",
     "Triple Doubles": "0",
     "Total Fantasy Points": "757.0",
-    "Fantasy Points Per Game": "10.37",
-    "PLAYER_ID": "686"
+    "Fantasy Points Per Game": "10.37"
   },
   {
     "Player": "Evan Turner",
+    "PLAYER_ID": "202323",
     "Team": "PHI",
     "GP": "78",
     "PTS": "565",
@@ -3967,11 +3968,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "802.5",
-    "Fantasy Points Per Game": "10.29",
-    "PLAYER_ID": "202323"
+    "Fantasy Points Per Game": "10.29"
   },
   {
     "Player": "Jeff Foster",
+    "PLAYER_ID": "1902",
     "Team": "IND",
     "GP": "56",
     "PTS": "187",
@@ -3986,11 +3987,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "573.5",
-    "Fantasy Points Per Game": "10.24",
-    "PLAYER_ID": "1902"
+    "Fantasy Points Per Game": "10.24"
   },
   {
     "Player": "Martell Webster",
+    "PLAYER_ID": "101110",
     "Team": "MIN",
     "GP": "46",
     "PTS": "453",
@@ -4005,11 +4006,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "470.0",
-    "Fantasy Points Per Game": "10.22",
-    "PLAYER_ID": "101110"
+    "Fantasy Points Per Game": "10.22"
   },
   {
     "Player": "Ryan Gomes",
+    "PLAYER_ID": "101155",
     "Team": "LAC",
     "GP": "76",
     "PTS": "547",
@@ -4024,11 +4025,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "775.5",
-    "Fantasy Points Per Game": "10.2",
-    "PLAYER_ID": "101155"
+    "Fantasy Points Per Game": "10.2"
   },
   {
     "Player": "Nazr Mohammed",
+    "PLAYER_ID": "1737",
     "Team": "OKC",
     "GP": "75",
     "PTS": "535",
@@ -4043,11 +4044,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "763.5",
-    "Fantasy Points Per Game": "10.18",
-    "PLAYER_ID": "1737"
+    "Fantasy Points Per Game": "10.18"
   },
   {
     "Player": "J.J. Barea",
+    "PLAYER_ID": "200826",
     "Team": "DAL",
     "GP": "81",
     "PTS": "769",
@@ -4062,11 +4063,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "822.5",
-    "Fantasy Points Per Game": "10.15",
-    "PLAYER_ID": "200826"
+    "Fantasy Points Per Game": "10.15"
   },
   {
     "Player": "Chris Wilcox",
+    "PLAYER_ID": "2404",
     "Team": "DET",
     "GP": "57",
     "PTS": "424",
@@ -4081,11 +4082,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "578.0",
-    "Fantasy Points Per Game": "10.14",
-    "PLAYER_ID": "2404"
+    "Fantasy Points Per Game": "10.14"
   },
   {
     "Player": "Corey Brewer",
+    "PLAYER_ID": "201147",
     "Team": "DAL",
     "GP": "69",
     "PTS": "552",
@@ -4100,11 +4101,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "700.0",
-    "Fantasy Points Per Game": "10.14",
-    "PLAYER_ID": "201147"
+    "Fantasy Points Per Game": "10.14"
   },
   {
     "Player": "Derek Fisher",
+    "PLAYER_ID": "965",
     "Team": "LAL",
     "GP": "82",
     "PTS": "558",
@@ -4119,11 +4120,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "830.5",
-    "Fantasy Points Per Game": "10.13",
-    "PLAYER_ID": "965"
+    "Fantasy Points Per Game": "10.13"
   },
   {
     "Player": "Matt Bonner",
+    "PLAYER_ID": "2588",
     "Team": "SAS",
     "GP": "66",
     "PTS": "481",
@@ -4138,11 +4139,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "660.0",
-    "Fantasy Points Per Game": "10.0",
-    "PLAYER_ID": "2588"
+    "Fantasy Points Per Game": "10.0"
   },
   {
     "Player": "Corey Maggette",
+    "PLAYER_ID": "1894",
     "Team": "MIL",
     "GP": "67",
     "PTS": "805",
@@ -4157,11 +4158,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "667.5",
-    "Fantasy Points Per Game": "9.96",
-    "PLAYER_ID": "1894"
+    "Fantasy Points Per Game": "9.96"
   },
   {
     "Player": "Raja Bell",
+    "PLAYER_ID": "1952",
     "Team": "UTA",
     "GP": "68",
     "PTS": "541",
@@ -4176,11 +4177,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "675.5",
-    "Fantasy Points Per Game": "9.93",
-    "PLAYER_ID": "1952"
+    "Fantasy Points Per Game": "9.93"
   },
   {
     "Player": "Nenad Krstic",
+    "PLAYER_ID": "2420",
     "Team": "BOS",
     "GP": "71",
     "PTS": "575",
@@ -4195,11 +4196,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "698.5",
-    "Fantasy Points Per Game": "9.84",
-    "PLAYER_ID": "2420"
+    "Fantasy Points Per Game": "9.84"
   },
   {
     "Player": "Jarrett Jack",
+    "PLAYER_ID": "101127",
     "Team": "NOH",
     "GP": "83",
     "PTS": "735",
@@ -4214,11 +4215,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "809.0",
-    "Fantasy Points Per Game": "9.75",
-    "PLAYER_ID": "101127"
+    "Fantasy Points Per Game": "9.75"
   },
   {
     "Player": "Anthony Randolph",
+    "PLAYER_ID": "201576",
     "Team": "MIN",
     "GP": "40",
     "PTS": "305",
@@ -4233,11 +4234,11 @@
     "Double Doubles": "5",
     "Triple Doubles": "0",
     "Total Fantasy Points": "390.0",
-    "Fantasy Points Per Game": "9.75",
-    "PLAYER_ID": "201576"
+    "Fantasy Points Per Game": "9.75"
   },
   {
     "Player": "JJ Redick",
+    "PLAYER_ID": "200755",
     "Team": "ORL",
     "GP": "59",
     "PTS": "593",
@@ -4252,11 +4253,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "566.0",
-    "Fantasy Points Per Game": "9.59",
-    "PLAYER_ID": "200755"
+    "Fantasy Points Per Game": "9.59"
   },
   {
     "Player": "Reggie Williams",
+    "PLAYER_ID": "202130",
     "Team": "GSW",
     "GP": "80",
     "PTS": "738",
@@ -4271,11 +4272,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "762.0",
-    "Fantasy Points Per Game": "9.53",
-    "PLAYER_ID": "202130"
+    "Fantasy Points Per Game": "9.53"
   },
   {
     "Player": "Brendan Haywood",
+    "PLAYER_ID": "2217",
     "Team": "DAL",
     "GP": "72",
     "PTS": "320",
@@ -4290,11 +4291,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "686.0",
-    "Fantasy Points Per Game": "9.53",
-    "PLAYER_ID": "2217"
+    "Fantasy Points Per Game": "9.53"
   },
   {
     "Player": "Ronny Turiaf",
+    "PLAYER_ID": "101142",
     "Team": "NYK",
     "GP": "64",
     "PTS": "267",
@@ -4309,11 +4310,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "609.5",
-    "Fantasy Points Per Game": "9.52",
-    "PLAYER_ID": "101142"
+    "Fantasy Points Per Game": "9.52"
   },
   {
     "Player": "Mario Chalmers",
+    "PLAYER_ID": "201596",
     "Team": "MIA",
     "GP": "70",
     "PTS": "447",
@@ -4328,11 +4329,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "663.0",
-    "Fantasy Points Per Game": "9.47",
-    "PLAYER_ID": "201596"
+    "Fantasy Points Per Game": "9.47"
   },
   {
     "Player": "Courtney Lee",
+    "PLAYER_ID": "201584",
     "Team": "HOU",
     "GP": "81",
     "PTS": "672",
@@ -4347,11 +4348,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "764.5",
-    "Fantasy Points Per Game": "9.44",
-    "PLAYER_ID": "201584"
+    "Fantasy Points Per Game": "9.44"
   },
   {
     "Player": "Patrick Patterson",
+    "PLAYER_ID": "202335",
     "Team": "HOU",
     "GP": "52",
     "PTS": "328",
@@ -4366,11 +4367,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "486.0",
-    "Fantasy Points Per Game": "9.35",
-    "PLAYER_ID": "202335"
+    "Fantasy Points Per Game": "9.35"
   },
   {
     "Player": "Marco Belinelli",
+    "PLAYER_ID": "201158",
     "Team": "NOH",
     "GP": "80",
     "PTS": "836",
@@ -4385,11 +4386,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "739.0",
-    "Fantasy Points Per Game": "9.24",
-    "PLAYER_ID": "201158"
+    "Fantasy Points Per Game": "9.24"
   },
   {
     "Player": "Goran Dragic",
+    "PLAYER_ID": "201609",
     "Team": "HOU",
     "GP": "70",
     "PTS": "523",
@@ -4404,11 +4405,11 @@
     "Double Doubles": "5",
     "Triple Doubles": "1",
     "Total Fantasy Points": "645.5",
-    "Fantasy Points Per Game": "9.22",
-    "PLAYER_ID": "201609"
+    "Fantasy Points Per Game": "9.22"
   },
   {
     "Player": "Mike Miller",
+    "PLAYER_ID": "2034",
     "Team": "MIA",
     "GP": "41",
     "PTS": "228",
@@ -4423,11 +4424,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "376.5",
-    "Fantasy Points Per Game": "9.18",
-    "PLAYER_ID": "2034"
+    "Fantasy Points Per Game": "9.18"
   },
   {
     "Player": "Gary Neal",
+    "PLAYER_ID": "202390",
     "Team": "SAS",
     "GP": "80",
     "PTS": "783",
@@ -4442,11 +4443,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "732.0",
-    "Fantasy Points Per Game": "9.15",
-    "PLAYER_ID": "202390"
+    "Fantasy Points Per Game": "9.15"
   },
   {
     "Player": "Rodrigue Beaubois",
+    "PLAYER_ID": "201958",
     "Team": "DAL",
     "GP": "28",
     "PTS": "236",
@@ -4461,11 +4462,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "255.5",
-    "Fantasy Points Per Game": "9.12",
-    "PLAYER_ID": "201958"
+    "Fantasy Points Per Game": "9.12"
   },
   {
     "Player": "Othyus Jeffers",
+    "PLAYER_ID": "201785",
     "Team": "WAS",
     "GP": "17",
     "PTS": "93",
@@ -4480,11 +4481,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "155.0",
-    "Fantasy Points Per Game": "9.12",
-    "PLAYER_ID": "201785"
+    "Fantasy Points Per Game": "9.12"
   },
   {
     "Player": "Christian Eyenga",
+    "PLAYER_ID": "201963",
     "Team": "CLE",
     "GP": "44",
     "PTS": "303",
@@ -4499,11 +4500,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "399.0",
-    "Fantasy Points Per Game": "9.07",
-    "PLAYER_ID": "201963"
+    "Fantasy Points Per Game": "9.07"
   },
   {
     "Player": "Dante Cunningham",
+    "PLAYER_ID": "201967",
     "Team": "CHA",
     "GP": "78",
     "PTS": "482",
@@ -4518,11 +4519,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "707.5",
-    "Fantasy Points Per Game": "9.07",
-    "PLAYER_ID": "201967"
+    "Fantasy Points Per Game": "9.07"
   },
   {
     "Player": "Nick Collison",
+    "PLAYER_ID": "2555",
     "Team": "OKC",
     "GP": "71",
     "PTS": "329",
@@ -4537,11 +4538,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "641.5",
-    "Fantasy Points Per Game": "9.04",
-    "PLAYER_ID": "2555"
+    "Fantasy Points Per Game": "9.04"
   },
   {
     "Player": "Samardo Samuels",
+    "PLAYER_ID": "202396",
     "Team": "CLE",
     "GP": "37",
     "PTS": "288",
@@ -4556,11 +4557,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "334.0",
-    "Fantasy Points Per Game": "9.03",
-    "PLAYER_ID": "202396"
+    "Fantasy Points Per Game": "9.03"
   },
   {
     "Player": "Shannon Brown",
+    "PLAYER_ID": "200769",
     "Team": "LAL",
     "GP": "82",
     "PTS": "712",
@@ -4575,11 +4576,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "737.0",
-    "Fantasy Points Per Game": "8.99",
-    "PLAYER_ID": "200769"
+    "Fantasy Points Per Game": "8.99"
   },
   {
     "Player": "Will Bynum",
+    "PLAYER_ID": "101198",
     "Team": "DET",
     "GP": "61",
     "PTS": "482",
@@ -4594,11 +4595,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "547.0",
-    "Fantasy Points Per Game": "8.97",
-    "PLAYER_ID": "101198"
+    "Fantasy Points Per Game": "8.97"
   },
   {
     "Player": "Keyon Dooling",
+    "PLAYER_ID": "2039",
     "Team": "MIL",
     "GP": "80",
     "PTS": "571",
@@ -4613,11 +4614,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "713.0",
-    "Fantasy Points Per Game": "8.91",
-    "PLAYER_ID": "2039"
+    "Fantasy Points Per Game": "8.91"
   },
   {
     "Player": "Sonny Weems",
+    "PLAYER_ID": "201603",
     "Team": "TOR",
     "GP": "59",
     "PTS": "545",
@@ -4632,11 +4633,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "524.0",
-    "Fantasy Points Per Game": "8.88",
-    "PLAYER_ID": "201603"
+    "Fantasy Points Per Game": "8.88"
   },
   {
     "Player": "Kyle Korver",
+    "PLAYER_ID": "2594",
     "Team": "CHI",
     "GP": "82",
     "PTS": "681",
@@ -4651,11 +4652,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "724.5",
-    "Fantasy Points Per Game": "8.84",
-    "PLAYER_ID": "2594"
+    "Fantasy Points Per Game": "8.84"
   },
   {
     "Player": "Hakim Warrick",
+    "PLAYER_ID": "101124",
     "Team": "PHX",
     "GP": "80",
     "PTS": "669",
@@ -4670,11 +4671,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "706.0",
-    "Fantasy Points Per Game": "8.82",
-    "PLAYER_ID": "101124"
+    "Fantasy Points Per Game": "8.82"
   },
   {
     "Player": "T.J. Ford",
+    "PLAYER_ID": "2551",
     "Team": "IND",
     "GP": "41",
     "PTS": "223",
@@ -4689,11 +4690,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "359.5",
-    "Fantasy Points Per Game": "8.77",
-    "PLAYER_ID": "2551"
+    "Fantasy Points Per Game": "8.77"
   },
   {
     "Player": "Trevor Booker",
+    "PLAYER_ID": "202344",
     "Team": "WAS",
     "GP": "65",
     "PTS": "346",
@@ -4708,11 +4709,11 @@
     "Double Doubles": "5",
     "Triple Doubles": "0",
     "Total Fantasy Points": "568.0",
-    "Fantasy Points Per Game": "8.74",
-    "PLAYER_ID": "202344"
+    "Fantasy Points Per Game": "8.74"
   },
   {
     "Player": "Ekpe Udoh",
+    "PLAYER_ID": "202327",
     "Team": "GSW",
     "GP": "58",
     "PTS": "236",
@@ -4727,11 +4728,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "507.0",
-    "Fantasy Points Per Game": "8.74",
-    "PLAYER_ID": "202327"
+    "Fantasy Points Per Game": "8.74"
   },
   {
     "Player": "Peja Stojakovic",
+    "PLAYER_ID": "978",
     "Team": "DAL",
     "GP": "33",
     "PTS": "280",
@@ -4746,11 +4747,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "285.5",
-    "Fantasy Points Per Game": "8.65",
-    "PLAYER_ID": "978"
+    "Fantasy Points Per Game": "8.65"
   },
   {
     "Player": "Earl Watson",
+    "PLAYER_ID": "2248",
     "Team": "UTA",
     "GP": "80",
     "PTS": "343",
@@ -4765,11 +4766,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "690.5",
-    "Fantasy Points Per Game": "8.63",
-    "PLAYER_ID": "2248"
+    "Fantasy Points Per Game": "8.63"
   },
   {
     "Player": "Sam Young",
+    "PLAYER_ID": "201970",
     "Team": "MEM",
     "GP": "78",
     "PTS": "572",
@@ -4784,11 +4785,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "673.5",
-    "Fantasy Points Per Game": "8.63",
-    "PLAYER_ID": "201970"
+    "Fantasy Points Per Game": "8.63"
   },
   {
     "Player": "Vladimir Radmanovic",
+    "PLAYER_ID": "2209",
     "Team": "GSW",
     "GP": "74",
     "PTS": "374",
@@ -4803,11 +4804,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "632.0",
-    "Fantasy Points Per Game": "8.54",
-    "PLAYER_ID": "2209"
+    "Fantasy Points Per Game": "8.54"
   },
   {
     "Player": "Delonte West",
+    "PLAYER_ID": "2753",
     "Team": "BOS",
     "GP": "24",
     "PTS": "135",
@@ -4822,11 +4823,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "204.5",
-    "Fantasy Points Per Game": "8.52",
-    "PLAYER_ID": "2753"
+    "Fantasy Points Per Game": "8.52"
   },
   {
     "Player": "Jordan Hill",
+    "PLAYER_ID": "201941",
     "Team": "HOU",
     "GP": "72",
     "PTS": "406",
@@ -4841,11 +4842,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "610.0",
-    "Fantasy Points Per Game": "8.47",
-    "PLAYER_ID": "201941"
+    "Fantasy Points Per Game": "8.47"
   },
   {
     "Player": "Shaun Livingston",
+    "PLAYER_ID": "2733",
     "Team": "CHA",
     "GP": "73",
     "PTS": "479",
@@ -4860,11 +4861,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "617.0",
-    "Fantasy Points Per Game": "8.45",
-    "PLAYER_ID": "2733"
+    "Fantasy Points Per Game": "8.45"
   },
   {
     "Player": "Jermaine O'Neal",
+    "PLAYER_ID": "979",
     "Team": "BOS",
     "GP": "24",
     "PTS": "129",
@@ -4879,11 +4880,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "202.5",
-    "Fantasy Points Per Game": "8.44",
-    "PLAYER_ID": "979"
+    "Fantasy Points Per Game": "8.44"
   },
   {
     "Player": "Zydrunas Ilgauskas",
+    "PLAYER_ID": "980",
     "Team": "MIA",
     "GP": "72",
     "PTS": "360",
@@ -4898,11 +4899,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "606.0",
-    "Fantasy Points Per Game": "8.42",
-    "PLAYER_ID": "980"
+    "Fantasy Points Per Game": "8.42"
   },
   {
     "Player": "Shelden Williams",
+    "PLAYER_ID": "200749",
     "Team": "NYK",
     "GP": "59",
     "PTS": "264",
@@ -4917,11 +4918,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "492.0",
-    "Fantasy Points Per Game": "8.34",
-    "PLAYER_ID": "200749"
+    "Fantasy Points Per Game": "8.34"
   },
   {
     "Player": "Yi Jianlian",
+    "PLAYER_ID": "201146",
     "Team": "WAS",
     "GP": "63",
     "PTS": "355",
@@ -4936,11 +4937,11 @@
     "Double Doubles": "3",
     "Triple Doubles": "0",
     "Total Fantasy Points": "522.0",
-    "Fantasy Points Per Game": "8.29",
-    "PLAYER_ID": "201146"
+    "Fantasy Points Per Game": "8.29"
   },
   {
     "Player": "Sebastian Telfair",
+    "PLAYER_ID": "2742",
     "Team": "MIN",
     "GP": "37",
     "PTS": "266",
@@ -4955,11 +4956,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "304.0",
-    "Fantasy Points Per Game": "8.22",
-    "PLAYER_ID": "2742"
+    "Fantasy Points Per Game": "8.22"
   },
   {
     "Player": "Mickael Pietrus",
+    "PLAYER_ID": "2554",
     "Team": "PHX",
     "GP": "57",
     "PTS": "410",
@@ -4974,11 +4975,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "467.5",
-    "Fantasy Points Per Game": "8.2",
-    "PLAYER_ID": "2554"
+    "Fantasy Points Per Game": "8.2"
   },
   {
     "Player": "Willie Green",
+    "PLAYER_ID": "2584",
     "Team": "NOH",
     "GP": "77",
     "PTS": "672",
@@ -4993,11 +4994,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "629.0",
-    "Fantasy Points Per Game": "8.17",
-    "PLAYER_ID": "2584"
+    "Fantasy Points Per Game": "8.17"
   },
   {
     "Player": "Marquis Daniels",
+    "PLAYER_ID": "2605",
     "Team": "BOS",
     "GP": "49",
     "PTS": "271",
@@ -5012,11 +5013,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "398.5",
-    "Fantasy Points Per Game": "8.13",
-    "PLAYER_ID": "2605"
+    "Fantasy Points Per Game": "8.13"
   },
   {
     "Player": "Alonzo Gee",
+    "PLAYER_ID": "202087",
     "Team": "CLE",
     "GP": "56",
     "PTS": "331",
@@ -5031,11 +5032,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "455.0",
-    "Fantasy Points Per Game": "8.12",
-    "PLAYER_ID": "202087"
+    "Fantasy Points Per Game": "8.12"
   },
   {
     "Player": "Lou Amundson",
+    "PLAYER_ID": "200811",
     "Team": "GSW",
     "GP": "46",
     "PTS": "200",
@@ -5050,11 +5051,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "372.0",
-    "Fantasy Points Per Game": "8.09",
-    "PLAYER_ID": "200811"
+    "Fantasy Points Per Game": "8.09"
   },
   {
     "Player": "Chris Douglas-Roberts",
+    "PLAYER_ID": "201604",
     "Team": "MIL",
     "GP": "44",
     "PTS": "323",
@@ -5069,11 +5070,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "356.0",
-    "Fantasy Points Per Game": "8.09",
-    "PLAYER_ID": "201604"
+    "Fantasy Points Per Game": "8.09"
   },
   {
     "Player": "Al Thornton",
+    "PLAYER_ID": "201154",
     "Team": "GSW",
     "GP": "71",
     "PTS": "524",
@@ -5088,11 +5089,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "569.0",
-    "Fantasy Points Per Game": "8.01",
-    "PLAYER_ID": "201154"
+    "Fantasy Points Per Game": "8.01"
   },
   {
     "Player": "Al-Farouq Aminu",
+    "PLAYER_ID": "202329",
     "Team": "LAC",
     "GP": "81",
     "PTS": "457",
@@ -5107,11 +5108,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "643.0",
-    "Fantasy Points Per Game": "7.94",
-    "PLAYER_ID": "202329"
+    "Fantasy Points Per Game": "7.94"
   },
   {
     "Player": "Larry Sanders",
+    "PLAYER_ID": "202336",
     "Team": "MIL",
     "GP": "60",
     "PTS": "260",
@@ -5126,11 +5127,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "475.0",
-    "Fantasy Points Per Game": "7.92",
-    "PLAYER_ID": "202336"
+    "Fantasy Points Per Game": "7.92"
   },
   {
     "Player": "Jamario Moon",
+    "PLAYER_ID": "200081",
     "Team": "LAC",
     "GP": "59",
     "PTS": "255",
@@ -5145,11 +5146,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "463.5",
-    "Fantasy Points Per Game": "7.86",
-    "PLAYER_ID": "200081"
+    "Fantasy Points Per Game": "7.86"
   },
   {
     "Player": "Earl Boykins",
+    "PLAYER_ID": "1863",
     "Team": "MIL",
     "GP": "57",
     "PTS": "408",
@@ -5164,11 +5165,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "443.5",
-    "Fantasy Points Per Game": "7.78",
-    "PLAYER_ID": "1863"
+    "Fantasy Points Per Game": "7.78"
   },
   {
     "Player": "Robin Lopez",
+    "PLAYER_ID": "201577",
     "Team": "PHX",
     "GP": "67",
     "PTS": "432",
@@ -5183,11 +5184,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "520.0",
-    "Fantasy Points Per Game": "7.76",
-    "PLAYER_ID": "201577"
+    "Fantasy Points Per Game": "7.76"
   },
   {
     "Player": "Zaza Pachulia",
+    "PLAYER_ID": "2585",
     "Team": "ATL",
     "GP": "79",
     "PTS": "349",
@@ -5202,11 +5203,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "612.5",
-    "Fantasy Points Per Game": "7.75",
-    "PLAYER_ID": "2585"
+    "Fantasy Points Per Game": "7.75"
   },
   {
     "Player": "Manny Harris",
+    "PLAYER_ID": "202412",
     "Team": "CLE",
     "GP": "54",
     "PTS": "321",
@@ -5221,11 +5222,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "416.5",
-    "Fantasy Points Per Game": "7.71",
-    "PLAYER_ID": "202412"
+    "Fantasy Points Per Game": "7.71"
   },
   {
     "Player": "Joey Dorsey",
+    "PLAYER_ID": "201595",
     "Team": "TOR",
     "GP": "43",
     "PTS": "135",
@@ -5240,11 +5241,11 @@
     "Double Doubles": "4",
     "Triple Doubles": "0",
     "Total Fantasy Points": "331.5",
-    "Fantasy Points Per Game": "7.71",
-    "PLAYER_ID": "201595"
+    "Fantasy Points Per Game": "7.71"
   },
   {
     "Player": "DJ White",
+    "PLAYER_ID": "201591",
     "Team": "CHA",
     "GP": "47",
     "PTS": "268",
@@ -5259,11 +5260,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "361.0",
-    "Fantasy Points Per Game": "7.68",
-    "PLAYER_ID": "201591"
+    "Fantasy Points Per Game": "7.68"
   },
   {
     "Player": "Damion James",
+    "PLAYER_ID": "202345",
     "Team": "NJN",
     "GP": "25",
     "PTS": "110",
@@ -5278,11 +5279,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "191.0",
-    "Fantasy Points Per Game": "7.64",
-    "PLAYER_ID": "202345"
+    "Fantasy Points Per Game": "7.64"
   },
   {
     "Player": "Andres Nocioni",
+    "PLAYER_ID": "2804",
     "Team": "PHI",
     "GP": "54",
     "PTS": "327",
@@ -5297,11 +5298,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "411.5",
-    "Fantasy Points Per Game": "7.62",
-    "PLAYER_ID": "2804"
+    "Fantasy Points Per Game": "7.62"
   },
   {
     "Player": "James Posey",
+    "PLAYER_ID": "1899",
     "Team": "IND",
     "GP": "49",
     "PTS": "240",
@@ -5316,11 +5317,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "370.5",
-    "Fantasy Points Per Game": "7.56",
-    "PLAYER_ID": "1899"
+    "Fantasy Points Per Game": "7.56"
   },
   {
     "Player": "Dominic McGuire",
+    "PLAYER_ID": "201187",
     "Team": "CHA",
     "GP": "52",
     "PTS": "174",
@@ -5335,11 +5336,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "391.0",
-    "Fantasy Points Per Game": "7.52",
-    "PLAYER_ID": "201187"
+    "Fantasy Points Per Game": "7.52"
   },
   {
     "Player": "AJ Price",
+    "PLAYER_ID": "201985",
     "Team": "IND",
     "GP": "50",
     "PTS": "323",
@@ -5354,11 +5355,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "372.0",
-    "Fantasy Points Per Game": "7.44",
-    "PLAYER_ID": "201985"
+    "Fantasy Points Per Game": "7.44"
   },
   {
     "Player": "Josh Childress",
+    "PLAYER_ID": "2735",
     "Team": "PHX",
     "GP": "54",
     "PTS": "272",
@@ -5373,11 +5374,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "401.5",
-    "Fantasy Points Per Game": "7.44",
-    "PLAYER_ID": "2735"
+    "Fantasy Points Per Game": "7.44"
   },
   {
     "Player": "Mario West",
+    "PLAYER_ID": "201238",
     "Team": "NJN",
     "GP": "6",
     "PTS": "22",
@@ -5392,11 +5393,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "44.5",
-    "Fantasy Points Per Game": "7.42",
-    "PLAYER_ID": "201238"
+    "Fantasy Points Per Game": "7.42"
   },
   {
     "Player": "Nate Robinson",
+    "PLAYER_ID": "101126",
     "Team": "OKC",
     "GP": "59",
     "PTS": "401",
@@ -5411,11 +5412,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "433.0",
-    "Fantasy Points Per Game": "7.34",
-    "PLAYER_ID": "101126"
+    "Fantasy Points Per Game": "7.34"
   },
   {
     "Player": "Eddie House",
+    "PLAYER_ID": "2067",
     "Team": "MIA",
     "GP": "56",
     "PTS": "362",
@@ -5430,11 +5431,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "410.0",
-    "Fantasy Points Per Game": "7.32",
-    "PLAYER_ID": "2067"
+    "Fantasy Points Per Game": "7.32"
   },
   {
     "Player": "Jeff Teague",
+    "PLAYER_ID": "201952",
     "Team": "ATL",
     "GP": "70",
     "PTS": "361",
@@ -5449,11 +5450,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "505.5",
-    "Fantasy Points Per Game": "7.22",
-    "PLAYER_ID": "201952"
+    "Fantasy Points Per Game": "7.22"
   },
   {
     "Player": "Maurice Evans",
+    "PLAYER_ID": "2230",
     "Team": "WAS",
     "GP": "73",
     "PTS": "461",
@@ -5468,11 +5469,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "522.0",
-    "Fantasy Points Per Game": "7.15",
-    "PLAYER_ID": "2230"
+    "Fantasy Points Per Game": "7.15"
   },
   {
     "Player": "Joel Anthony",
+    "PLAYER_ID": "201202",
     "Team": "MIA",
     "GP": "75",
     "PTS": "153",
@@ -5487,11 +5488,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "536.5",
-    "Fantasy Points Per Game": "7.15",
-    "PLAYER_ID": "201202"
+    "Fantasy Points Per Game": "7.15"
   },
   {
     "Player": "Tiago Splitter",
+    "PLAYER_ID": "201168",
     "Team": "SAS",
     "GP": "60",
     "PTS": "278",
@@ -5506,11 +5507,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "427.0",
-    "Fantasy Points Per Game": "7.12",
-    "PLAYER_ID": "201168"
+    "Fantasy Points Per Game": "7.12"
   },
   {
     "Player": "James Jones",
+    "PLAYER_ID": "2592",
     "Team": "MIA",
     "GP": "81",
     "PTS": "475",
@@ -5525,11 +5526,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "577.0",
-    "Fantasy Points Per Game": "7.12",
-    "PLAYER_ID": "2592"
+    "Fantasy Points Per Game": "7.12"
   },
   {
     "Player": "Mehmet Okur",
+    "PLAYER_ID": "2246",
     "Team": "UTA",
     "GP": "13",
     "PTS": "64",
@@ -5544,11 +5545,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "92.5",
-    "Fantasy Points Per Game": "7.12",
-    "PLAYER_ID": "2246"
+    "Fantasy Points Per Game": "7.12"
   },
   {
     "Player": "Jonny Flynn",
+    "PLAYER_ID": "201938",
     "Team": "MIN",
     "GP": "53",
     "PTS": "279",
@@ -5563,11 +5564,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "375.0",
-    "Fantasy Points Per Game": "7.08",
-    "PLAYER_ID": "201938"
+    "Fantasy Points Per Game": "7.08"
   },
   {
     "Player": "Erick Dampier",
+    "PLAYER_ID": "956",
     "Team": "MIA",
     "GP": "51",
     "PTS": "128",
@@ -5582,11 +5583,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "354.0",
-    "Fantasy Points Per Game": "6.94",
-    "PLAYER_ID": "956"
+    "Fantasy Points Per Game": "6.94"
   },
   {
     "Player": "Luther Head",
+    "PLAYER_ID": "101129",
     "Team": "SAC",
     "GP": "36",
     "PTS": "200",
@@ -5601,11 +5602,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "248.5",
-    "Fantasy Points Per Game": "6.9",
-    "PLAYER_ID": "101129"
+    "Fantasy Points Per Game": "6.9"
   },
   {
     "Player": "C.J. Watson",
+    "PLAYER_ID": "201228",
     "Team": "CHI",
     "GP": "82",
     "PTS": "405",
@@ -5620,11 +5621,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "563.5",
-    "Fantasy Points Per Game": "6.87",
-    "PLAYER_ID": "201228"
+    "Fantasy Points Per Game": "6.87"
   },
   {
     "Player": "Donte Greene",
+    "PLAYER_ID": "201590",
     "Team": "SAC",
     "GP": "69",
     "PTS": "400",
@@ -5639,11 +5640,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "470.5",
-    "Fantasy Points Per Game": "6.82",
-    "PLAYER_ID": "201590"
+    "Fantasy Points Per Game": "6.82"
   },
   {
     "Player": "Quentin Richardson",
+    "PLAYER_ID": "2047",
     "Team": "ORL",
     "GP": "57",
     "PTS": "249",
@@ -5658,11 +5659,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "388.5",
-    "Fantasy Points Per Game": "6.82",
-    "PLAYER_ID": "2047"
+    "Fantasy Points Per Game": "6.82"
   },
   {
     "Player": "Eric Maynor",
+    "PLAYER_ID": "201953",
     "Team": "OKC",
     "GP": "82",
     "PTS": "348",
@@ -5677,11 +5678,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "556.5",
-    "Fantasy Points Per Game": "6.79",
-    "PLAYER_ID": "201953"
+    "Fantasy Points Per Game": "6.79"
   },
   {
     "Player": "Steve Blake",
+    "PLAYER_ID": "2581",
     "Team": "LAL",
     "GP": "79",
     "PTS": "319",
@@ -5696,11 +5697,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "535.0",
-    "Fantasy Points Per Game": "6.77",
-    "PLAYER_ID": "2581"
+    "Fantasy Points Per Game": "6.77"
   },
   {
     "Player": "Wayne Ellington",
+    "PLAYER_ID": "201961",
     "Team": "MIN",
     "GP": "62",
     "PTS": "410",
@@ -5715,11 +5716,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "418.0",
-    "Fantasy Points Per Game": "6.74",
-    "PLAYER_ID": "201961"
+    "Fantasy Points Per Game": "6.74"
   },
   {
     "Player": "Kyle Weaver",
+    "PLAYER_ID": "201602",
     "Team": "UTA",
     "GP": "5",
     "PTS": "28",
@@ -5734,11 +5735,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "33.5",
-    "Fantasy Points Per Game": "6.7",
-    "PLAYER_ID": "201602"
+    "Fantasy Points Per Game": "6.7"
   },
   {
     "Player": "Marreese Speights",
+    "PLAYER_ID": "201578",
     "Team": "PHI",
     "GP": "64",
     "PTS": "344",
@@ -5753,11 +5754,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "426.5",
-    "Fantasy Points Per Game": "6.66",
-    "PLAYER_ID": "201578"
+    "Fantasy Points Per Game": "6.66"
   },
   {
     "Player": "Luke Harangody",
+    "PLAYER_ID": "202376",
     "Team": "CLE",
     "GP": "49",
     "PTS": "193",
@@ -5772,11 +5773,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "326.5",
-    "Fantasy Points Per Game": "6.66",
-    "PLAYER_ID": "202376"
+    "Fantasy Points Per Game": "6.66"
   },
   {
     "Player": "Julian Wright",
+    "PLAYER_ID": "201153",
     "Team": "TOR",
     "GP": "52",
     "PTS": "188",
@@ -5791,11 +5792,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "346.0",
-    "Fantasy Points Per Game": "6.65",
-    "PLAYER_ID": "201153"
+    "Fantasy Points Per Game": "6.65"
   },
   {
     "Player": "Omer Asik",
+    "PLAYER_ID": "201600",
     "Team": "CHI",
     "GP": "82",
     "PTS": "229",
@@ -5810,11 +5811,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "541.5",
-    "Fantasy Points Per Game": "6.6",
-    "PLAYER_ID": "201600"
+    "Fantasy Points Per Game": "6.6"
   },
   {
     "Player": "Earl Barron",
+    "PLAYER_ID": "2853",
     "Team": "POR",
     "GP": "21",
     "PTS": "79",
@@ -5829,11 +5830,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "138.5",
-    "Fantasy Points Per Game": "6.6",
-    "PLAYER_ID": "2853"
+    "Fantasy Points Per Game": "6.6"
   },
   {
     "Player": "Ryan Hollins",
+    "PLAYER_ID": "200797",
     "Team": "CLE",
     "GP": "70",
     "PTS": "373",
@@ -5848,11 +5849,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "459.5",
-    "Fantasy Points Per Game": "6.56",
-    "PLAYER_ID": "200797"
+    "Fantasy Points Per Game": "6.56"
   },
   {
     "Player": "Jason Smith",
+    "PLAYER_ID": "201160",
     "Team": "NOH",
     "GP": "77",
     "PTS": "331",
@@ -5867,11 +5868,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "505.5",
-    "Fantasy Points Per Game": "6.56",
-    "PLAYER_ID": "201160"
+    "Fantasy Points Per Game": "6.56"
   },
   {
     "Player": "Aaron Gray",
+    "PLAYER_ID": "201189",
     "Team": "NOH",
     "GP": "41",
     "PTS": "129",
@@ -5886,11 +5887,11 @@
     "Double Doubles": "2",
     "Triple Doubles": "0",
     "Total Fantasy Points": "267.5",
-    "Fantasy Points Per Game": "6.52",
-    "PLAYER_ID": "201189"
+    "Fantasy Points Per Game": "6.52"
   },
   {
     "Player": "Semih Erden",
+    "PLAYER_ID": "201623",
     "Team": "CLE",
     "GP": "41",
     "PTS": "163",
@@ -5905,11 +5906,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "263.5",
-    "Fantasy Points Per Game": "6.43",
-    "PLAYER_ID": "201623"
+    "Fantasy Points Per Game": "6.43"
   },
   {
     "Player": "Keith Bogans",
+    "PLAYER_ID": "2586",
     "Team": "CHI",
     "GP": "82",
     "PTS": "359",
@@ -5924,11 +5925,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "526.5",
-    "Fantasy Points Per Game": "6.42",
-    "PLAYER_ID": "2586"
+    "Fantasy Points Per Game": "6.42"
   },
   {
     "Player": "Nikola Pekovic",
+    "PLAYER_ID": "201593",
     "Team": "MIN",
     "GP": "65",
     "PTS": "359",
@@ -5943,11 +5944,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "415.5",
-    "Fantasy Points Per Game": "6.39",
-    "PLAYER_ID": "201593"
+    "Fantasy Points Per Game": "6.39"
   },
   {
     "Player": "Gordon Hayward",
+    "PLAYER_ID": "202330",
     "Team": "UTA",
     "GP": "72",
     "PTS": "388",
@@ -5962,11 +5963,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "459.5",
-    "Fantasy Points Per Game": "6.38",
-    "PLAYER_ID": "202330"
+    "Fantasy Points Per Game": "6.38"
   },
   {
     "Player": "Jared Jeffries",
+    "PLAYER_ID": "2407",
     "Team": "NYK",
     "GP": "42",
     "PTS": "74",
@@ -5981,11 +5982,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "265.0",
-    "Fantasy Points Per Game": "6.31",
-    "PLAYER_ID": "2407"
+    "Fantasy Points Per Game": "6.31"
   },
   {
     "Player": "Anthony Carter",
+    "PLAYER_ID": "1853",
     "Team": "NYK",
     "GP": "33",
     "PTS": "110",
@@ -6000,11 +6001,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "208.0",
-    "Fantasy Points Per Game": "6.3",
-    "PLAYER_ID": "1853"
+    "Fantasy Points Per Game": "6.3"
   },
   {
     "Player": "Solomon Jones",
+    "PLAYER_ID": "200780",
     "Team": "IND",
     "GP": "39",
     "PTS": "139",
@@ -6019,11 +6020,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "245.5",
-    "Fantasy Points Per Game": "6.29",
-    "PLAYER_ID": "200780"
+    "Fantasy Points Per Game": "6.29"
   },
   {
     "Player": "Johan Petro",
+    "PLAYER_ID": "101130",
     "Team": "NJN",
     "GP": "77",
     "PTS": "273",
@@ -6038,11 +6039,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "482.5",
-    "Fantasy Points Per Game": "6.27",
-    "PLAYER_ID": "101130"
+    "Fantasy Points Per Game": "6.27"
   },
   {
     "Player": "Dan Gadzuric",
+    "PLAYER_ID": "2429",
     "Team": "NJN",
     "GP": "42",
     "PTS": "118",
@@ -6057,11 +6058,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "263.0",
-    "Fantasy Points Per Game": "6.26",
-    "PLAYER_ID": "2429"
+    "Fantasy Points Per Game": "6.26"
   },
   {
     "Player": "Jeremy Lin",
+    "PLAYER_ID": "202391",
     "Team": "GSW",
     "GP": "29",
     "PTS": "76",
@@ -6076,11 +6077,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "180.5",
-    "Fantasy Points Per Game": "6.22",
-    "PLAYER_ID": "202391"
+    "Fantasy Points Per Game": "6.22"
   },
   {
     "Player": "Jason Maxiell",
+    "PLAYER_ID": "101131",
     "Team": "DET",
     "GP": "57",
     "PTS": "237",
@@ -6095,11 +6096,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "354.5",
-    "Fantasy Points Per Game": "6.22",
-    "PLAYER_ID": "101131"
+    "Fantasy Points Per Game": "6.22"
   },
   {
     "Player": "Terrence Williams",
+    "PLAYER_ID": "201944",
     "Team": "HOU",
     "GP": "21",
     "PTS": "106",
@@ -6114,11 +6115,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "130.0",
-    "Fantasy Points Per Game": "6.19",
-    "PLAYER_ID": "201944"
+    "Fantasy Points Per Game": "6.19"
   },
   {
     "Player": "Zabian Dowdell",
+    "PLAYER_ID": "202220",
     "Team": "PHX",
     "GP": "24",
     "PTS": "121",
@@ -6133,11 +6134,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "148.0",
-    "Fantasy Points Per Game": "6.17",
-    "PLAYER_ID": "202220"
+    "Fantasy Points Per Game": "6.17"
   },
   {
     "Player": "Brian Cook",
+    "PLAYER_ID": "2567",
     "Team": "LAC",
     "GP": "40",
     "PTS": "193",
@@ -6152,11 +6153,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "246.5",
-    "Fantasy Points Per Game": "6.16",
-    "PLAYER_ID": "2567"
+    "Fantasy Points Per Game": "6.16"
   },
   {
     "Player": "Sundiata Gaines",
+    "PLAYER_ID": "202178",
     "Team": "NJN",
     "GP": "24",
     "PTS": "111",
@@ -6171,11 +6172,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "147.0",
-    "Fantasy Points Per Game": "6.12",
-    "PLAYER_ID": "202178"
+    "Fantasy Points Per Game": "6.12"
   },
   {
     "Player": "Alexis Ajinca",
+    "PLAYER_ID": "201582",
     "Team": "TOR",
     "GP": "34",
     "PTS": "143",
@@ -6190,11 +6191,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "207.5",
-    "Fantasy Points Per Game": "6.1",
-    "PLAYER_ID": "201582"
+    "Fantasy Points Per Game": "6.1"
   },
   {
     "Player": "Craig Smith",
+    "PLAYER_ID": "200783",
     "Team": "LAC",
     "GP": "48",
     "PTS": "258",
@@ -6209,11 +6210,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "290.0",
-    "Fantasy Points Per Game": "6.04",
-    "PLAYER_ID": "200783"
+    "Fantasy Points Per Game": "6.04"
   },
   {
     "Player": "Pooh Jeter",
+    "PLAYER_ID": "200817",
     "Team": "SAC",
     "GP": "62",
     "PTS": "255",
@@ -6228,11 +6229,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "373.5",
-    "Fantasy Points Per Game": "6.02",
-    "PLAYER_ID": "200817"
+    "Fantasy Points Per Game": "6.02"
   },
   {
     "Player": "Jermaine Taylor",
+    "PLAYER_ID": "201966",
     "Team": "SAC",
     "GP": "34",
     "PTS": "223",
@@ -6247,11 +6248,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "204.5",
-    "Fantasy Points Per Game": "6.01",
-    "PLAYER_ID": "201966"
+    "Fantasy Points Per Game": "6.01"
   },
   {
     "Player": "Dahntay Jones",
+    "PLAYER_ID": "2563",
     "Team": "IND",
     "GP": "45",
     "PTS": "283",
@@ -6266,11 +6267,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "269.5",
-    "Fantasy Points Per Game": "5.99",
-    "PLAYER_ID": "2563"
+    "Fantasy Points Per Game": "5.99"
   },
   {
     "Player": "Carlos Arroyo",
+    "PLAYER_ID": "2306",
     "Team": "BOS",
     "GP": "64",
     "PTS": "310",
@@ -6285,11 +6286,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "382.5",
-    "Fantasy Points Per Game": "5.98",
-    "PLAYER_ID": "2306"
+    "Fantasy Points Per Game": "5.98"
   },
   {
     "Player": "Daequan Cook",
+    "PLAYER_ID": "201161",
     "Team": "OKC",
     "GP": "43",
     "PTS": "239",
@@ -6304,11 +6305,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "257.0",
-    "Fantasy Points Per Game": "5.98",
-    "PLAYER_ID": "201161"
+    "Fantasy Points Per Game": "5.98"
   },
   {
     "Player": "Troy Murphy",
+    "PLAYER_ID": "2211",
     "Team": "BOS",
     "GP": "35",
     "PTS": "109",
@@ -6323,11 +6324,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "209.0",
-    "Fantasy Points Per Game": "5.97",
-    "PLAYER_ID": "2211"
+    "Fantasy Points Per Game": "5.97"
   },
   {
     "Player": "DeShawn Stevenson",
+    "PLAYER_ID": "2052",
     "Team": "DAL",
     "GP": "72",
     "PTS": "383",
@@ -6342,11 +6343,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "429.5",
-    "Fantasy Points Per Game": "5.97",
-    "PLAYER_ID": "2052"
+    "Fantasy Points Per Game": "5.97"
   },
   {
     "Player": "Ike Diogu",
+    "PLAYER_ID": "101113",
     "Team": "LAC",
     "GP": "36",
     "PTS": "207",
@@ -6361,11 +6362,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "211.5",
-    "Fantasy Points Per Game": "5.88",
-    "PLAYER_ID": "101113"
+    "Fantasy Points Per Game": "5.88"
   },
   {
     "Player": "Timofey Mozgov",
+    "PLAYER_ID": "202389",
     "Team": "DEN",
     "GP": "45",
     "PTS": "163",
@@ -6380,11 +6381,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "263.5",
-    "Fantasy Points Per Game": "5.86",
-    "PLAYER_ID": "202389"
+    "Fantasy Points Per Game": "5.86"
   },
   {
     "Player": "Brandan Wright",
+    "PLAYER_ID": "201148",
     "Team": "NJN",
     "GP": "37",
     "PTS": "141",
@@ -6399,11 +6400,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "214.5",
-    "Fantasy Points Per Game": "5.8",
-    "PLAYER_ID": "201148"
+    "Fantasy Points Per Game": "5.8"
   },
   {
     "Player": "Henry Walker",
+    "PLAYER_ID": "201611",
     "Team": "NYK",
     "GP": "61",
     "PTS": "298",
@@ -6418,11 +6419,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "351.5",
-    "Fantasy Points Per Game": "5.76",
-    "PLAYER_ID": "201611"
+    "Fantasy Points Per Game": "5.76"
   },
   {
     "Player": "Larry Owens",
+    "PLAYER_ID": "202082",
     "Team": "WAS",
     "GP": "12",
     "PTS": "40",
@@ -6437,11 +6438,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "69.0",
-    "Fantasy Points Per Game": "5.75",
-    "PLAYER_ID": "202082"
+    "Fantasy Points Per Game": "5.75"
   },
   {
     "Player": "Joel Przybilla",
+    "PLAYER_ID": "2038",
     "Team": "CHA",
     "GP": "36",
     "PTS": "64",
@@ -6456,11 +6457,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "201.0",
-    "Fantasy Points Per Game": "5.58",
-    "PLAYER_ID": "2038"
+    "Fantasy Points Per Game": "5.58"
   },
   {
     "Player": "Gary Forbes",
+    "PLAYER_ID": "201814",
     "Team": "DEN",
     "GP": "63",
     "PTS": "326",
@@ -6475,11 +6476,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "349.5",
-    "Fantasy Points Per Game": "5.55",
-    "PLAYER_ID": "201814"
+    "Fantasy Points Per Game": "5.55"
   },
   {
     "Player": "Rasual Butler",
+    "PLAYER_ID": "2446",
     "Team": "CHI",
     "GP": "47",
     "PTS": "222",
@@ -6494,11 +6495,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "260.0",
-    "Fantasy Points Per Game": "5.53",
-    "PLAYER_ID": "2446"
+    "Fantasy Points Per Game": "5.53"
   },
   {
     "Player": "Patty Mills",
+    "PLAYER_ID": "201988",
     "Team": "POR",
     "GP": "64",
     "PTS": "353",
@@ -6513,11 +6514,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "354.0",
-    "Fantasy Points Per Game": "5.53",
-    "PLAYER_ID": "201988"
+    "Fantasy Points Per Game": "5.53"
   },
   {
     "Player": "Rodney Carney",
+    "PLAYER_ID": "200760",
     "Team": "MEM",
     "GP": "27",
     "PTS": "127",
@@ -6532,11 +6533,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "149.0",
-    "Fantasy Points Per Game": "5.52",
-    "PLAYER_ID": "200760"
+    "Fantasy Points Per Game": "5.52"
   },
   {
     "Player": "Leon Powe",
+    "PLAYER_ID": "200796",
     "Team": "MEM",
     "GP": "30",
     "PTS": "158",
@@ -6551,11 +6552,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "165.0",
-    "Fantasy Points Per Game": "5.5",
-    "PLAYER_ID": "200796"
+    "Fantasy Points Per Game": "5.5"
   },
   {
     "Player": "Acie Law",
+    "PLAYER_ID": "201151",
     "Team": "GSW",
     "GP": "51",
     "PTS": "215",
@@ -6570,11 +6571,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "278.5",
-    "Fantasy Points Per Game": "5.46",
-    "PLAYER_ID": "201151"
+    "Fantasy Points Per Game": "5.46"
   },
   {
     "Player": "Ben Uzoh",
+    "PLAYER_ID": "202386",
     "Team": "NJN",
     "GP": "42",
     "PTS": "158",
@@ -6589,11 +6590,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "227.5",
-    "Fantasy Points Per Game": "5.42",
-    "PLAYER_ID": "202386"
+    "Fantasy Points Per Game": "5.42"
   },
   {
     "Player": "Jeremy Evans",
+    "PLAYER_ID": "202379",
     "Team": "UTA",
     "GP": "49",
     "PTS": "178",
@@ -6608,11 +6609,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "259.0",
-    "Fantasy Points Per Game": "5.29",
-    "PLAYER_ID": "202379"
+    "Fantasy Points Per Game": "5.29"
   },
   {
     "Player": "Joey Graham",
+    "PLAYER_ID": "101121",
     "Team": "CLE",
     "GP": "39",
     "PTS": "202",
@@ -6627,11 +6628,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "205.5",
-    "Fantasy Points Per Game": "5.27",
-    "PLAYER_ID": "101121"
+    "Fantasy Points Per Game": "5.27"
   },
   {
     "Player": "Jawad Williams",
+    "PLAYER_ID": "101214",
     "Team": "CLE",
     "GP": "26",
     "PTS": "104",
@@ -6646,11 +6647,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "136.5",
-    "Fantasy Points Per Game": "5.25",
-    "PLAYER_ID": "101214"
+    "Fantasy Points Per Game": "5.25"
   },
   {
     "Player": "Danny Green",
+    "PLAYER_ID": "201980",
     "Team": "SAS",
     "GP": "8",
     "PTS": "41",
@@ -6665,11 +6666,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "42.0",
-    "Fantasy Points Per Game": "5.25",
-    "PLAYER_ID": "201980"
+    "Fantasy Points Per Game": "5.25"
   },
   {
     "Player": "DeSagana Diop",
+    "PLAYER_ID": "2205",
     "Team": "CHA",
     "GP": "16",
     "PTS": "20",
@@ -6684,11 +6685,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "84.0",
-    "Fantasy Points Per Game": "5.25",
-    "PLAYER_ID": "2205"
+    "Fantasy Points Per Game": "5.25"
   },
   {
     "Player": "Damien Wilkins",
+    "PLAYER_ID": "2863",
     "Team": "ATL",
     "GP": "52",
     "PTS": "180",
@@ -6703,11 +6704,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "273.0",
-    "Fantasy Points Per Game": "5.25",
-    "PLAYER_ID": "2863"
+    "Fantasy Points Per Game": "5.25"
   },
   {
     "Player": "Derrick Brown",
+    "PLAYER_ID": "201974",
     "Team": "NYK",
     "GP": "49",
     "PTS": "185",
@@ -6722,11 +6723,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "252.0",
-    "Fantasy Points Per Game": "5.14",
-    "PLAYER_ID": "201974"
+    "Fantasy Points Per Game": "5.14"
   },
   {
     "Player": "Earl Clark",
+    "PLAYER_ID": "201947",
     "Team": "ORL",
     "GP": "42",
     "PTS": "163",
@@ -6741,11 +6742,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "215.5",
-    "Fantasy Points Per Game": "5.13",
-    "PLAYER_ID": "201947"
+    "Fantasy Points Per Game": "5.13"
   },
   {
     "Player": "Kosta Koufos",
+    "PLAYER_ID": "201585",
     "Team": "DEN",
     "GP": "50",
     "PTS": "160",
@@ -6760,11 +6761,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "256.0",
-    "Fantasy Points Per Game": "5.12",
-    "PLAYER_ID": "201585"
+    "Fantasy Points Per Game": "5.12"
   },
   {
     "Player": "Tony Battie",
+    "PLAYER_ID": "1499",
     "Team": "PHI",
     "GP": "38",
     "PTS": "100",
@@ -6779,11 +6780,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "190.0",
-    "Fantasy Points Per Game": "5.0",
-    "PLAYER_ID": "1499"
+    "Fantasy Points Per Game": "5.0"
   },
   {
     "Player": "Kevin Seraphin",
+    "PLAYER_ID": "202338",
     "Team": "WAS",
     "GP": "58",
     "PTS": "154",
@@ -6798,11 +6799,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "287.0",
-    "Fantasy Points Per Game": "4.95",
-    "PLAYER_ID": "202338"
+    "Fantasy Points Per Game": "4.95"
   },
   {
     "Player": "Jamaal Magloire",
+    "PLAYER_ID": "2048",
     "Team": "MIA",
     "GP": "18",
     "PTS": "35",
@@ -6817,11 +6818,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "88.5",
-    "Fantasy Points Per Game": "4.92",
-    "PLAYER_ID": "2048"
+    "Fantasy Points Per Game": "4.92"
   },
   {
     "Player": "Greivis Vasquez",
+    "PLAYER_ID": "202349",
     "Team": "MEM",
     "GP": "70",
     "PTS": "249",
@@ -6836,11 +6837,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "343.0",
-    "Fantasy Points Per Game": "4.9",
-    "PLAYER_ID": "202349"
+    "Fantasy Points Per Game": "4.9"
   },
   {
     "Player": "Lazar Hayward",
+    "PLAYER_ID": "202351",
     "Team": "MIN",
     "GP": "42",
     "PTS": "160",
@@ -6855,11 +6856,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "205.5",
-    "Fantasy Points Per Game": "4.89",
-    "PLAYER_ID": "202351"
+    "Fantasy Points Per Game": "4.89"
   },
   {
     "Player": "Cartier Martin",
+    "PLAYER_ID": "201858",
     "Team": "WAS",
     "GP": "52",
     "PTS": "209",
@@ -6874,11 +6875,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "248.0",
-    "Fantasy Points Per Game": "4.77",
-    "PLAYER_ID": "201858"
+    "Fantasy Points Per Game": "4.77"
   },
   {
     "Player": "Chris Johnson",
+    "PLAYER_ID": "203187",
     "Team": "POR",
     "GP": "14",
     "PTS": "33",
@@ -6893,11 +6894,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "65.5",
-    "Fantasy Points Per Game": "4.68",
-    "PLAYER_ID": "203187"
+    "Fantasy Points Per Game": "4.68"
   },
   {
     "Player": "Melvin Ely",
+    "PLAYER_ID": "2408",
     "Team": "DEN",
     "GP": "30",
     "PTS": "69",
@@ -6912,11 +6913,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "138.5",
-    "Fantasy Points Per Game": "4.62",
-    "PLAYER_ID": "2408"
+    "Fantasy Points Per Game": "4.62"
   },
   {
     "Player": "Michael Redd",
+    "PLAYER_ID": "2072",
     "Team": "MIL",
     "GP": "10",
     "PTS": "44",
@@ -6931,11 +6932,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "46.0",
-    "Fantasy Points Per Game": "4.6",
-    "PLAYER_ID": "2072"
+    "Fantasy Points Per Game": "4.6"
   },
   {
     "Player": "Jeff Adrien",
+    "PLAYER_ID": "202399",
     "Team": "GSW",
     "GP": "23",
     "PTS": "57",
@@ -6950,11 +6951,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "105.5",
-    "Fantasy Points Per Game": "4.59",
-    "PLAYER_ID": "202399"
+    "Fantasy Points Per Game": "4.59"
   },
   {
     "Player": "Hilton Armstrong",
+    "PLAYER_ID": "200756",
     "Team": "ATL",
     "GP": "53",
     "PTS": "92",
@@ -6969,11 +6970,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "242.0",
-    "Fantasy Points Per Game": "4.57",
-    "PLAYER_ID": "200756"
+    "Fantasy Points Per Game": "4.57"
   },
   {
     "Player": "Roger Mason Jr.",
+    "PLAYER_ID": "2427",
     "Team": "NYK",
     "GP": "26",
     "PTS": "75",
@@ -6988,11 +6989,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "118.5",
-    "Fantasy Points Per Game": "4.56",
-    "PLAYER_ID": "2427"
+    "Fantasy Points Per Game": "4.56"
   },
   {
     "Player": "Ronnie Price",
+    "PLAYER_ID": "101179",
     "Team": "UTA",
     "GP": "59",
     "PTS": "197",
@@ -7007,11 +7008,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "264.5",
-    "Fantasy Points Per Game": "4.48",
-    "PLAYER_ID": "101179"
+    "Fantasy Points Per Game": "4.48"
   },
   {
     "Player": "Ian Mahinmi",
+    "PLAYER_ID": "101133",
     "Team": "DAL",
     "GP": "56",
     "PTS": "173",
@@ -7026,11 +7027,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "248.5",
-    "Fantasy Points Per Game": "4.44",
-    "PLAYER_ID": "101133"
+    "Fantasy Points Per Game": "4.44"
   },
   {
     "Player": "Jason Williams",
+    "PLAYER_ID": "1715",
     "Team": "MEM",
     "GP": "27",
     "PTS": "54",
@@ -7045,11 +7046,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "120.0",
-    "Fantasy Points Per Game": "4.44",
-    "PLAYER_ID": "1715"
+    "Fantasy Points Per Game": "4.44"
   },
   {
     "Player": "Matt Carroll",
+    "PLAYER_ID": "2679",
     "Team": "CHA",
     "GP": "54",
     "PTS": "235",
@@ -7064,11 +7065,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "240.0",
-    "Fantasy Points Per Game": "4.44",
-    "PLAYER_ID": "2679"
+    "Fantasy Points Per Game": "4.44"
   },
   {
     "Player": "Jon Brockman",
+    "PLAYER_ID": "201972",
     "Team": "MIL",
     "GP": "63",
     "PTS": "136",
@@ -7083,11 +7084,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "280.0",
-    "Fantasy Points Per Game": "4.44",
-    "PLAYER_ID": "201972"
+    "Fantasy Points Per Game": "4.44"
   },
   {
     "Player": "Josh Powell",
+    "PLAYER_ID": "2694",
     "Team": "ATL",
     "GP": "54",
     "PTS": "224",
@@ -7102,11 +7103,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "236.0",
-    "Fantasy Points Per Game": "4.37",
-    "PLAYER_ID": "2694"
+    "Fantasy Points Per Game": "4.37"
   },
   {
     "Player": "Stephen Graham",
+    "PLAYER_ID": "101211",
     "Team": "NJN",
     "GP": "59",
     "PTS": "198",
@@ -7121,11 +7122,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "256.5",
-    "Fantasy Points Per Game": "4.35",
-    "PLAYER_ID": "101211"
+    "Fantasy Points Per Game": "4.35"
   },
   {
     "Player": "David Andersen",
+    "PLAYER_ID": "2431",
     "Team": "NOH",
     "GP": "40",
     "PTS": "134",
@@ -7140,11 +7141,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "174.0",
-    "Fantasy Points Per Game": "4.35",
-    "PLAYER_ID": "2431"
+    "Fantasy Points Per Game": "4.35"
   },
   {
     "Player": "Trey Johnson",
+    "PLAYER_ID": "201234",
     "Team": "LAL",
     "GP": "8",
     "PTS": "34",
@@ -7159,11 +7160,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "34.5",
-    "Fantasy Points Per Game": "4.31",
-    "PLAYER_ID": "201234"
+    "Fantasy Points Per Game": "4.31"
   },
   {
     "Player": "Ish Smith",
+    "PLAYER_ID": "202397",
     "Team": "MEM",
     "GP": "43",
     "PTS": "101",
@@ -7178,11 +7179,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "184.0",
-    "Fantasy Points Per Game": "4.28",
-    "PLAYER_ID": "202397"
+    "Fantasy Points Per Game": "4.28"
   },
   {
     "Player": "Brian Cardinal",
+    "PLAYER_ID": "2073",
     "Team": "DAL",
     "GP": "56",
     "PTS": "145",
@@ -7197,11 +7198,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "237.5",
-    "Fantasy Points Per Game": "4.24",
-    "PLAYER_ID": "2073"
+    "Fantasy Points Per Game": "4.24"
   },
   {
     "Player": "Hamed Haddadi",
+    "PLAYER_ID": "201632",
     "Team": "MEM",
     "GP": "31",
     "PTS": "75",
@@ -7216,11 +7217,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "130.5",
-    "Fantasy Points Per Game": "4.21",
-    "PLAYER_ID": "201632"
+    "Fantasy Points Per Game": "4.21"
   },
   {
     "Player": "Chris Duhon",
+    "PLAYER_ID": "2768",
     "Team": "ORL",
     "GP": "51",
     "PTS": "125",
@@ -7235,11 +7236,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "214.0",
-    "Fantasy Points Per Game": "4.2",
-    "PLAYER_ID": "2768"
+    "Fantasy Points Per Game": "4.2"
   },
   {
     "Player": "Garrett Temple",
+    "PLAYER_ID": "202066",
     "Team": "CHA",
     "GP": "24",
     "PTS": "57",
@@ -7254,11 +7255,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "99.5",
-    "Fantasy Points Per Game": "4.15",
-    "PLAYER_ID": "202066"
+    "Fantasy Points Per Game": "4.15"
   },
   {
     "Player": "Lance Stephenson",
+    "PLAYER_ID": "202362",
     "Team": "IND",
     "GP": "12",
     "PTS": "37",
@@ -7273,11 +7274,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "49.5",
-    "Fantasy Points Per Game": "4.12",
-    "PLAYER_ID": "202362"
+    "Fantasy Points Per Game": "4.12"
   },
   {
     "Player": "Francisco Elson",
+    "PLAYER_ID": "1922",
     "Team": "UTA",
     "GP": "62",
     "PTS": "134",
@@ -7292,11 +7293,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "253.0",
-    "Fantasy Points Per Game": "4.08",
-    "PLAYER_ID": "1922"
+    "Fantasy Points Per Game": "4.08"
   },
   {
     "Player": "DJ Mbenga",
+    "PLAYER_ID": "2788",
     "Team": "NOH",
     "GP": "41",
     "PTS": "59",
@@ -7311,11 +7312,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "166.5",
-    "Fantasy Points Per Game": "4.06",
-    "PLAYER_ID": "2788"
+    "Fantasy Points Per Game": "4.06"
   },
   {
     "Player": "Xavier Henry",
+    "PLAYER_ID": "202333",
     "Team": "MEM",
     "GP": "38",
     "PTS": "165",
@@ -7330,11 +7331,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "153.5",
-    "Fantasy Points Per Game": "4.04",
-    "PLAYER_ID": "202333"
+    "Fantasy Points Per Game": "4.04"
   },
   {
     "Player": "Eduardo Najera",
+    "PLAYER_ID": "2059",
     "Team": "CHA",
     "GP": "31",
     "PTS": "69",
@@ -7349,11 +7350,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "125.0",
-    "Fantasy Points Per Game": "4.03",
-    "PLAYER_ID": "2059"
+    "Fantasy Points Per Game": "4.03"
   },
   {
     "Player": "Dominique Jones",
+    "PLAYER_ID": "202346",
     "Team": "DAL",
     "GP": "18",
     "PTS": "42",
@@ -7368,11 +7369,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "71.0",
-    "Fantasy Points Per Game": "3.94",
-    "PLAYER_ID": "202346"
+    "Fantasy Points Per Game": "3.94"
   },
   {
     "Player": "James Anderson",
+    "PLAYER_ID": "202341",
     "Team": "SAS",
     "GP": "26",
     "PTS": "94",
@@ -7387,11 +7388,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "102.0",
-    "Fantasy Points Per Game": "3.92",
-    "PLAYER_ID": "202341"
+    "Fantasy Points Per Game": "3.92"
   },
   {
     "Player": "Quincy Pondexter",
+    "PLAYER_ID": "202347",
     "Team": "NOH",
     "GP": "66",
     "PTS": "188",
@@ -7406,11 +7407,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "257.0",
-    "Fantasy Points Per Game": "3.89",
-    "PLAYER_ID": "202347"
+    "Fantasy Points Per Game": "3.89"
   },
   {
     "Player": "Juwan Howard",
+    "PLAYER_ID": "436",
     "Team": "MIA",
     "GP": "57",
     "PTS": "139",
@@ -7425,11 +7426,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "217.5",
-    "Fantasy Points Per Game": "3.82",
-    "PLAYER_ID": "436"
+    "Fantasy Points Per Game": "3.82"
   },
   {
     "Player": "Jason Collins",
+    "PLAYER_ID": "2215",
     "Team": "ATL",
     "GP": "49",
     "PTS": "96",
@@ -7444,11 +7445,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "182.5",
-    "Fantasy Points Per Game": "3.72",
-    "PLAYER_ID": "2215"
+    "Fantasy Points Per Game": "3.72"
   },
   {
     "Player": "Sasha Pavlovic",
+    "PLAYER_ID": "2562",
     "Team": "BOS",
     "GP": "31",
     "PTS": "76",
@@ -7463,11 +7464,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "114.0",
-    "Fantasy Points Per Game": "3.68",
-    "PLAYER_ID": "2562"
+    "Fantasy Points Per Game": "3.68"
   },
   {
     "Player": "Craig Brackins",
+    "PLAYER_ID": "202342",
     "Team": "PHI",
     "GP": "3",
     "PTS": "8",
@@ -7482,11 +7483,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "11.0",
-    "Fantasy Points Per Game": "3.67",
-    "PLAYER_ID": "202342"
+    "Fantasy Points Per Game": "3.67"
   },
   {
     "Player": "Kyrylo Fesenko",
+    "PLAYER_ID": "201178",
     "Team": "UTA",
     "GP": "53",
     "PTS": "106",
@@ -7501,11 +7502,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "194.0",
-    "Fantasy Points Per Game": "3.66",
-    "PLAYER_ID": "201178"
+    "Fantasy Points Per Game": "3.66"
   },
   {
     "Player": "Devin Ebanks",
+    "PLAYER_ID": "202365",
     "Team": "LAL",
     "GP": "20",
     "PTS": "62",
@@ -7520,11 +7521,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "73.0",
-    "Fantasy Points Per Game": "3.65",
-    "PLAYER_ID": "202365"
+    "Fantasy Points Per Game": "3.65"
   },
   {
     "Player": "Von Wafer",
+    "PLAYER_ID": "101144",
     "Team": "BOS",
     "GP": "58",
     "PTS": "184",
@@ -7539,11 +7540,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "211.0",
-    "Fantasy Points Per Game": "3.64",
-    "PLAYER_ID": "101144"
+    "Fantasy Points Per Game": "3.64"
   },
   {
     "Player": "Cole Aldrich",
+    "PLAYER_ID": "202332",
     "Team": "OKC",
     "GP": "18",
     "PTS": "18",
@@ -7558,11 +7559,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "64.0",
-    "Fantasy Points Per Game": "3.56",
-    "PLAYER_ID": "202332"
+    "Fantasy Points Per Game": "3.56"
   },
   {
     "Player": "Renaldo Balkman",
+    "PLAYER_ID": "200764",
     "Team": "NYK",
     "GP": "8",
     "PTS": "16",
@@ -7577,11 +7578,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "28.5",
-    "Fantasy Points Per Game": "3.56",
-    "PLAYER_ID": "200764"
+    "Fantasy Points Per Game": "3.56"
   },
   {
     "Player": "Darnell Jackson",
+    "PLAYER_ID": "201616",
     "Team": "SAC",
     "GP": "59",
     "PTS": "187",
@@ -7596,11 +7597,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "210.0",
-    "Fantasy Points Per Game": "3.56",
-    "PLAYER_ID": "201616"
+    "Fantasy Points Per Game": "3.56"
   },
   {
     "Player": "Etan Thomas",
+    "PLAYER_ID": "2041",
     "Team": "ATL",
     "GP": "13",
     "PTS": "32",
@@ -7615,11 +7616,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "46.0",
-    "Fantasy Points Per Game": "3.54",
-    "PLAYER_ID": "2041"
+    "Fantasy Points Per Game": "3.54"
   },
   {
     "Player": "Steve Novak",
+    "PLAYER_ID": "200779",
     "Team": "SAS",
     "GP": "30",
     "PTS": "104",
@@ -7634,11 +7635,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "104.0",
-    "Fantasy Points Per Game": "3.47",
-    "PLAYER_ID": "200779"
+    "Fantasy Points Per Game": "3.47"
   },
   {
     "Player": "Willie Warren",
+    "PLAYER_ID": "202378",
     "Team": "LAC",
     "GP": "19",
     "PTS": "37",
@@ -7653,11 +7654,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "64.0",
-    "Fantasy Points Per Game": "3.37",
-    "PLAYER_ID": "202378"
+    "Fantasy Points Per Game": "3.37"
   },
   {
     "Player": "Lester Hudson",
+    "PLAYER_ID": "201991",
     "Team": "WAS",
     "GP": "11",
     "PTS": "18",
@@ -7672,11 +7673,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "36.0",
-    "Fantasy Points Per Game": "3.27",
-    "PLAYER_ID": "201991"
+    "Fantasy Points Per Game": "3.27"
   },
   {
     "Player": "Mustafa Shakur",
+    "PLAYER_ID": "201203",
     "Team": "WAS",
     "GP": "22",
     "PTS": "51",
@@ -7691,11 +7692,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "71.0",
-    "Fantasy Points Per Game": "3.23",
-    "PLAYER_ID": "201203"
+    "Fantasy Points Per Game": "3.23"
   },
   {
     "Player": "Luke Walton",
+    "PLAYER_ID": "2575",
     "Team": "LAL",
     "GP": "54",
     "PTS": "91",
@@ -7710,11 +7711,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "173.5",
-    "Fantasy Points Per Game": "3.21",
-    "PLAYER_ID": "2575"
+    "Fantasy Points Per Game": "3.21"
   },
   {
     "Player": "Charlie Bell",
+    "PLAYER_ID": "2294",
     "Team": "GSW",
     "GP": "19",
     "PTS": "32",
@@ -7729,11 +7730,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "58.0",
-    "Fantasy Points Per Game": "3.05",
-    "PLAYER_ID": "2294"
+    "Fantasy Points Per Game": "3.05"
   },
   {
     "Player": "Malik Allen",
+    "PLAYER_ID": "2124",
     "Team": "ORL",
     "GP": "18",
     "PTS": "23",
@@ -7748,11 +7749,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "54.5",
-    "Fantasy Points Per Game": "3.03",
-    "PLAYER_ID": "2124"
+    "Fantasy Points Per Game": "3.03"
   },
   {
     "Player": "Armon Johnson",
+    "PLAYER_ID": "202356",
     "Team": "POR",
     "GP": "38",
     "PTS": "110",
@@ -7767,11 +7768,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "112.5",
-    "Fantasy Points Per Game": "2.96",
-    "PLAYER_ID": "202356"
+    "Fantasy Points Per Game": "2.96"
   },
   {
     "Player": "Byron Mullens",
+    "PLAYER_ID": "201957",
     "Team": "OKC",
     "GP": "13",
     "PTS": "25",
@@ -7786,11 +7787,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "38.5",
-    "Fantasy Points Per Game": "2.96",
-    "PLAYER_ID": "201957"
+    "Fantasy Points Per Game": "2.96"
   },
   {
     "Player": "Hasheem Thabeet",
+    "PLAYER_ID": "201934",
     "Team": "HOU",
     "GP": "47",
     "PTS": "53",
@@ -7805,11 +7806,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "138.5",
-    "Fantasy Points Per Game": "2.95",
-    "PLAYER_ID": "201934"
+    "Fantasy Points Per Game": "2.95"
   },
   {
     "Player": "Theo Ratliff",
+    "PLAYER_ID": "689",
     "Team": "LAL",
     "GP": "10",
     "PTS": "2",
@@ -7824,11 +7825,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "28.0",
-    "Fantasy Points Per Game": "2.8",
-    "PLAYER_ID": "689"
+    "Fantasy Points Per Game": "2.8"
   },
   {
     "Player": "Chris Quinn",
+    "PLAYER_ID": "200809",
     "Team": "SAS",
     "GP": "41",
     "PTS": "81",
@@ -7843,11 +7844,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "113.0",
-    "Fantasy Points Per Game": "2.76",
-    "PLAYER_ID": "200809"
+    "Fantasy Points Per Game": "2.76"
   },
   {
     "Player": "Mike Harris",
+    "PLAYER_ID": "200839",
     "Team": "HOU",
     "GP": "4",
     "PTS": "8",
@@ -7862,11 +7863,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "11.0",
-    "Fantasy Points Per Game": "2.75",
-    "PLAYER_ID": "200839"
+    "Fantasy Points Per Game": "2.75"
   },
   {
     "Player": "Jerry Stackhouse",
+    "PLAYER_ID": "711",
     "Team": "MIA",
     "GP": "7",
     "PTS": "12",
@@ -7881,11 +7882,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "18.5",
-    "Fantasy Points Per Game": "2.64",
-    "PLAYER_ID": "711"
+    "Fantasy Points Per Game": "2.64"
   },
   {
     "Player": "Ime Udoka",
+    "PLAYER_ID": "2137",
     "Team": "SAS",
     "GP": "20",
     "PTS": "14",
@@ -7900,11 +7901,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "52.0",
-    "Fantasy Points Per Game": "2.6",
-    "PLAYER_ID": "2137"
+    "Fantasy Points Per Game": "2.6"
   },
   {
     "Player": "Garret Siler",
+    "PLAYER_ID": "202081",
     "Team": "PHX",
     "GP": "21",
     "PTS": "45",
@@ -7919,11 +7920,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "53.5",
-    "Fantasy Points Per Game": "2.55",
-    "PLAYER_ID": "202081"
+    "Fantasy Points Per Game": "2.55"
   },
   {
     "Player": "Pape Sy",
+    "PLAYER_ID": "202377",
     "Team": "ATL",
     "GP": "3",
     "PTS": "7",
@@ -7938,11 +7939,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "7.5",
-    "Fantasy Points Per Game": "2.5",
-    "PLAYER_ID": "202377"
+    "Fantasy Points Per Game": "2.5"
   },
   {
     "Player": "Sean Marks",
+    "PLAYER_ID": "1752",
     "Team": "POR",
     "GP": "29",
     "PTS": "45",
@@ -7957,11 +7958,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "72.5",
-    "Fantasy Points Per Game": "2.5",
-    "PLAYER_ID": "1752"
+    "Fantasy Points Per Game": "2.5"
   },
   {
     "Player": "Maurice Ager",
+    "PLAYER_ID": "200772",
     "Team": "MIN",
     "GP": "4",
     "PTS": "15",
@@ -7976,11 +7977,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "10.0",
-    "Fantasy Points Per Game": "2.5",
-    "PLAYER_ID": "200772"
+    "Fantasy Points Per Game": "2.5"
   },
   {
     "Player": "Derrick Caracter",
+    "PLAYER_ID": "202382",
     "Team": "LAL",
     "GP": "41",
     "PTS": "81",
@@ -7995,11 +7996,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "99.5",
-    "Fantasy Points Per Game": "2.43",
-    "PLAYER_ID": "202382"
+    "Fantasy Points Per Game": "2.43"
   },
   {
     "Player": "Luke Babbitt",
+    "PLAYER_ID": "202337",
     "Team": "POR",
     "GP": "24",
     "PTS": "36",
@@ -8014,11 +8015,11 @@
     "Double Doubles": "1",
     "Triple Doubles": "0",
     "Total Fantasy Points": "56.5",
-    "Fantasy Points Per Game": "2.35",
-    "PLAYER_ID": "202337"
+    "Fantasy Points Per Game": "2.35"
   },
   {
     "Player": "Marcus Banks",
+    "PLAYER_ID": "2556",
     "Team": "TOR",
     "GP": "3",
     "PTS": "6",
@@ -8033,11 +8034,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "7.0",
-    "Fantasy Points Per Game": "2.33",
-    "PLAYER_ID": "2556"
+    "Fantasy Points Per Game": "2.33"
   },
   {
     "Player": "DaJuan Summers",
+    "PLAYER_ID": "201969",
     "Team": "DET",
     "GP": "22",
     "PTS": "74",
@@ -8052,11 +8053,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "50.5",
-    "Fantasy Points Per Game": "2.3",
-    "PLAYER_ID": "201969"
+    "Fantasy Points Per Game": "2.3"
   },
   {
     "Player": "Antonio Daniels",
+    "PLAYER_ID": "1498",
     "Team": "PHI",
     "GP": "4",
     "PTS": "6",
@@ -8071,11 +8072,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "9.0",
-    "Fantasy Points Per Game": "2.25",
-    "PLAYER_ID": "1498"
+    "Fantasy Points Per Game": "2.25"
   },
   {
     "Player": "Royal Ivey",
+    "PLAYER_ID": "2767",
     "Team": "OKC",
     "GP": "25",
     "PTS": "41",
@@ -8090,11 +8091,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "56.0",
-    "Fantasy Points Per Game": "2.24",
-    "PLAYER_ID": "2767"
+    "Fantasy Points Per Game": "2.24"
   },
   {
     "Player": "Quinton Ross",
+    "PLAYER_ID": "2624",
     "Team": "NJN",
     "GP": "36",
     "PTS": "57",
@@ -8109,11 +8110,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "79.5",
-    "Fantasy Points Per Game": "2.21",
-    "PLAYER_ID": "2624"
+    "Fantasy Points Per Game": "2.21"
   },
   {
     "Player": "Joe Smith",
+    "PLAYER_ID": "693",
     "Team": "LAL",
     "GP": "16",
     "PTS": "8",
@@ -8128,11 +8129,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "32.0",
-    "Fantasy Points Per Game": "2.0",
-    "PLAYER_ID": "693"
+    "Fantasy Points Per Game": "2.0"
   },
   {
     "Player": "Solomon Alabi",
+    "PLAYER_ID": "202374",
     "Team": "TOR",
     "GP": "12",
     "PTS": "6",
@@ -8147,11 +8148,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "24.0",
-    "Fantasy Points Per Game": "2.0",
-    "PLAYER_ID": "202374"
+    "Fantasy Points Per Game": "2.0"
   },
   {
     "Player": "Avery Bradley",
+    "PLAYER_ID": "202340",
     "Team": "BOS",
     "GP": "31",
     "PTS": "52",
@@ -8166,11 +8167,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "57.0",
-    "Fantasy Points Per Game": "1.84",
-    "PLAYER_ID": "202340"
+    "Fantasy Points Per Game": "1.84"
   },
   {
     "Player": "Brian Scalabrine",
+    "PLAYER_ID": "2243",
     "Team": "CHI",
     "GP": "18",
     "PTS": "20",
@@ -8185,11 +8186,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "33.0",
-    "Fantasy Points Per Game": "1.83",
-    "PLAYER_ID": "2243"
+    "Fantasy Points Per Game": "1.83"
   },
   {
     "Player": "DeMarre Carroll",
+    "PLAYER_ID": "201960",
     "Team": "HOU",
     "GP": "12",
     "PTS": "10",
@@ -8204,11 +8205,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "21.0",
-    "Fantasy Points Per Game": "1.75",
-    "PLAYER_ID": "201960"
+    "Fantasy Points Per Game": "1.75"
   },
   {
     "Player": "Pops Mensah-Bonsu",
+    "PLAYER_ID": "200822",
     "Team": "NOH",
     "GP": "7",
     "PTS": "2",
@@ -8223,11 +8224,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "12.0",
-    "Fantasy Points Per Game": "1.71",
-    "PLAYER_ID": "200822"
+    "Fantasy Points Per Game": "1.71"
   },
   {
     "Player": "Ronald Dupree",
+    "PLAYER_ID": "2648",
     "Team": "TOR",
     "GP": "3",
     "PTS": "2",
@@ -8242,11 +8243,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "5.0",
-    "Fantasy Points Per Game": "1.67",
-    "PLAYER_ID": "2648"
+    "Fantasy Points Per Game": "1.67"
   },
   {
     "Player": "Darius Songaila",
+    "PLAYER_ID": "2443",
     "Team": "PHI",
     "GP": "10",
     "PTS": "16",
@@ -8261,11 +8262,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "16.0",
-    "Fantasy Points Per Game": "1.6",
-    "PLAYER_ID": "2443"
+    "Fantasy Points Per Game": "1.6"
   },
   {
     "Player": "Hamady Ndiaye",
+    "PLAYER_ID": "202380",
     "Team": "WAS",
     "GP": "16",
     "PTS": "14",
@@ -8280,11 +8281,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "25.0",
-    "Fantasy Points Per Game": "1.56",
-    "PLAYER_ID": "202380"
+    "Fantasy Points Per Game": "1.56"
   },
   {
     "Player": "Orien Greene",
+    "PLAYER_ID": "101158",
     "Team": "NJN",
     "GP": "3",
     "PTS": "3",
@@ -8299,11 +8300,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "4.5",
-    "Fantasy Points Per Game": "1.5",
-    "PLAYER_ID": "101158"
+    "Fantasy Points Per Game": "1.5"
   },
   {
     "Player": "Fabricio Oberto",
+    "PLAYER_ID": "101177",
     "Team": "POR",
     "GP": "5",
     "PTS": "7",
@@ -8318,11 +8319,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "7.5",
-    "Fantasy Points Per Game": "1.5",
-    "PLAYER_ID": "101177"
+    "Fantasy Points Per Game": "1.5"
   },
   {
     "Player": "Morris Peterson",
+    "PLAYER_ID": "2050",
     "Team": "OKC",
     "GP": "4",
     "PTS": "4",
@@ -8337,11 +8338,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "6.0",
-    "Fantasy Points Per Game": "1.5",
-    "PLAYER_ID": "2050"
+    "Fantasy Points Per Game": "1.5"
   },
   {
     "Player": "Marcus Cousin",
+    "PLAYER_ID": "202408",
     "Team": "UTA",
     "GP": "4",
     "PTS": "4",
@@ -8356,11 +8357,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "6.0",
-    "Fantasy Points Per Game": "1.5",
-    "PLAYER_ID": "202408"
+    "Fantasy Points Per Game": "1.5"
   },
   {
     "Player": "Jarron Collins",
+    "PLAYER_ID": "2260",
     "Team": "POR",
     "GP": "28",
     "PTS": "19",
@@ -8375,11 +8376,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "38.5",
-    "Fantasy Points Per Game": "1.38",
-    "PLAYER_ID": "2260"
+    "Fantasy Points Per Game": "1.38"
   },
   {
     "Player": "Jason Kapono",
+    "PLAYER_ID": "2574",
     "Team": "PHI",
     "GP": "24",
     "PTS": "16",
@@ -8394,11 +8395,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "27.5",
-    "Fantasy Points Per Game": "1.15",
-    "PLAYER_ID": "2574"
+    "Fantasy Points Per Game": "1.15"
   },
   {
     "Player": "Sherron Collins",
+    "PLAYER_ID": "202395",
     "Team": "CHA",
     "GP": "20",
     "PTS": "17",
@@ -8413,11 +8414,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "22.5",
-    "Fantasy Points Per Game": "1.12",
-    "PLAYER_ID": "202395"
+    "Fantasy Points Per Game": "1.12"
   },
   {
     "Player": "Bobby Simmons",
+    "PLAYER_ID": "2250",
     "Team": "SAS",
     "GP": "2",
     "PTS": "0",
@@ -8432,11 +8433,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "2.0",
-    "Fantasy Points Per Game": "1.0",
-    "PLAYER_ID": "2250"
+    "Fantasy Points Per Game": "1.0"
   },
   {
     "Player": "Dexter Pittman",
+    "PLAYER_ID": "202354",
     "Team": "MIA",
     "GP": "2",
     "PTS": "2",
@@ -8451,11 +8452,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "2.0",
-    "Fantasy Points Per Game": "1.0",
-    "PLAYER_ID": "202354"
+    "Fantasy Points Per Game": "1.0"
   },
   {
     "Player": "John Lucas III",
+    "PLAYER_ID": "101249",
     "Team": "CHI",
     "GP": "2",
     "PTS": "2",
@@ -8470,11 +8471,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "2.0",
-    "Fantasy Points Per Game": "1.0",
-    "PLAYER_ID": "101249"
+    "Fantasy Points Per Game": "1.0"
   },
   {
     "Player": "Patrick Ewing",
+    "PLAYER_ID": "201607",
     "Team": "NOH",
     "GP": "7",
     "PTS": "3",
@@ -8489,11 +8490,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "6.5",
-    "Fantasy Points Per Game": "0.93",
-    "PLAYER_ID": "201607"
+    "Fantasy Points Per Game": "0.93"
   },
   {
     "Player": "Antoine Wright",
+    "PLAYER_ID": "101120",
     "Team": "SAC",
     "GP": "7",
     "PTS": "2",
@@ -8508,11 +8509,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "5.0",
-    "Fantasy Points Per Game": "0.71",
-    "PLAYER_ID": "101120"
+    "Fantasy Points Per Game": "0.71"
   },
   {
     "Player": "Andy Rautins",
+    "PLAYER_ID": "202360",
     "Team": "NYK",
     "GP": "5",
     "PTS": "8",
@@ -8527,11 +8528,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "3.5",
-    "Fantasy Points Per Game": "0.7",
-    "PLAYER_ID": "202360"
+    "Fantasy Points Per Game": "0.7"
   },
   {
     "Player": "Brian Skinner",
+    "PLAYER_ID": "1730",
     "Team": "MIL",
     "GP": "2",
     "PTS": "0",
@@ -8546,11 +8547,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "0.0",
-    "Fantasy Points Per Game": "0.0",
-    "PLAYER_ID": "1730"
+    "Fantasy Points Per Game": "0.0"
   },
   {
     "Player": "Hassan Whiteside",
+    "PLAYER_ID": "202355",
     "Team": "SAC",
     "GP": "1",
     "PTS": "0",
@@ -8565,11 +8566,11 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "0.0",
-    "Fantasy Points Per Game": "0.0",
-    "PLAYER_ID": "202355"
+    "Fantasy Points Per Game": "0.0"
   },
   {
     "Player": "Gani Lawal",
+    "PLAYER_ID": "202371",
     "Team": "PHX",
     "GP": "1",
     "PTS": "0",
@@ -8584,7 +8585,6 @@
     "Double Doubles": "0",
     "Triple Doubles": "0",
     "Total Fantasy Points": "0.0",
-    "Fantasy Points Per Game": "0.0",
-    "PLAYER_ID": "202371"
+    "Fantasy Points Per Game": "0.0"
   }
 ]

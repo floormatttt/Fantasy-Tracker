@@ -1,0 +1,79 @@
+name: Daily data refresh
+
+on:
+  schedule:
+    - cron: "0 11 * * *" # 11:00 UTC daily (~3-4am Pacific, after the night's games are final)
+  workflow_dispatch:
+
+permissions:
+  contents: write # push the refreshed data
+  actions: write  # trigger the Pages deploy
+
+concurrency:
+  group: daily-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      FP_COOKIE: ${{ secrets.FP_COOKIE }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install requests urllib3 pandas
+
+      - name: Refresh NBA data
+        id: nba
+        continue-on-error: true # stats.nba.com sometimes blocks cloud IPs; don't block the NFL step
+        working-directory: python/FBB pipeline
+        run: python update_nba_daily.py
+
+      - name: Fetch NFL weekly data (FantasyPros)
+        id: nfl
+        if: ${{ env.FP_COOKIE != '' }}
+        continue-on-error: true
+        run: |
+          # NFL seasons run Sep-Feb: Jan/Feb games belong to the previous year's season.
+          month=$(date -u +%-m); year=$(date -u +%Y)
+          if [ "$month" -lt 3 ]; then year=$((year - 1)); fi
+          if [ "$month" -ge 3 ] && [ "$month" -lt 9 ]; then
+            echo "NFL offseason, skipping."; exit 0
+          fi
+          python fetch_fantasypros_leaders.py --year "$year"
+
+      - name: Commit and push changes
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add "Past FBB Data" "Past FF Data" frontend/public
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Daily data refresh $(date -u +%Y-%m-%d)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Pushes made with GITHUB_TOKEN don't trigger other workflows, so start the deploy explicitly.
+      - name: Deploy to GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main
+
+      - name: Fail if a fetch failed
+        if: steps.nba.outcome == 'failure' || steps.nfl.outcome == 'failure'
+        run: |
+          echo "NBA: ${{ steps.nba.outcome }}, NFL: ${{ steps.nfl.outcome }}"
+          exit 1
