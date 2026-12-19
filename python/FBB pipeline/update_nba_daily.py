@@ -4,11 +4,14 @@ Generate the latest NBA season CSV, rebuild the full historical file, and
 refresh the frontend JSON assets. Intended to be run daily for the active season.
 """
 
+from __future__ import annotations
+
 import csv
 import os
 from datetime import date
 from pathlib import Path
 
+import build_nba_gamelog_json
 import build_nba_json
 from nbatracker import (
     build_fantasy_dict,
@@ -22,6 +25,12 @@ from nbatracker import (
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT_DIR / "Past FBB Data"
+GAMELOG_DIR = ROOT_DIR / "Past FBB Gamelog"
+GAMELOG_HEADERS = (
+    "SEASON_ID PLAYER_ID PLAYER_NAME TEAM_ID TEAM_ABBREVIATION TEAM_NAME GAME_ID GAME_DATE "
+    "MATCHUP WL MIN FGM FGA FG_PCT FG3M FG3A FG3_PCT FTM FTA FT_PCT OREB DREB REB AST STL "
+    "BLK TOV PF PTS PLUS_MINUS FANTASY_PTS"
+).split()
 
 
 def current_nba_season(today: date | None = None) -> str:
@@ -67,7 +76,38 @@ def generate_season_csv(season: str) -> Path:
     gamelog_data = fetch_league_gamelog(session, season)
     big_games_dict = process_games(gamelog_data)
 
+    save_gamelog_csv(gamelog_data, season)
+
     return save_combined_csv(fantasy_dict, big_games_dict, season, output_dir=DATA_DIR)
+
+
+def game_fantasy_points(game: dict) -> float:
+    """Per-game version of the season formula in nbatracker.py."""
+    stat = lambda key: game.get(key) or 0
+    doubles = sum(stat(k) >= 10 for k in ("PTS", "REB", "AST", "STL", "BLK"))
+    return float(
+        0.5 * stat("PTS") + stat("REB") + stat("AST") + 2 * stat("STL") + 2 * stat("BLK")
+        + 0.5 * stat("FG3M") - stat("TOV")
+        + (stat("PTS") >= 40) + (stat("PTS") >= 50) + (doubles >= 2) + 2 * (doubles >= 3)
+    )
+
+
+def save_gamelog_csv(data: dict, season: str) -> None:
+    headers = data["resultSets"][0]["headers"]
+    rows = data["resultSets"][0]["rowSet"]
+    if not rows:
+        return  # season hasn't started; don't write an empty file
+
+    GAMELOG_DIR.mkdir(parents=True, exist_ok=True)
+    path = GAMELOG_DIR / f"nba_gamelog_{season}.csv"
+    with open(path, "w", newline="", encoding="utf-8") as outfile:
+        writer = csv.DictWriter(outfile, fieldnames=GAMELOG_HEADERS, extrasaction="ignore")
+        writer.writeheader()
+        for row in rows:
+            game = dict(zip(headers, row))
+            game["FANTASY_PTS"] = game_fantasy_points(game)
+            writer.writerow(game)
+    print(f"Game logs saved to {path}")
 
 
 def rebuild_full_csv() -> Path:
@@ -118,6 +158,7 @@ def main():
     generate_season_csv(TARGET_SEASON)
     rebuild_full_csv()
     build_nba_json.main()
+    build_nba_gamelog_json.main()
     print(f"Daily NBA refresh complete for {TARGET_SEASON}.")
 
 
