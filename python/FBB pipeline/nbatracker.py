@@ -180,7 +180,7 @@ def save_combined_csv(fantasy_dict, big_games_dict, season, output_dir="."):
         ])
 
     # Sort by Fantasy Points Per Game descending
-    rows.sort(key=lambda x: x[16] if x[16] != "" else 0, reverse=True)
+    rows.sort(key=lambda x: (-(x[16] or 0), x[0]))  # name breaks ties, so reruns match
 
     output_path = Path(output_dir) / f"nba_stats_{season}.csv"
     with open(output_path, "w", newline="", encoding="utf-8") as f:

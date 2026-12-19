@@ -60,7 +60,8 @@ main() {
     (cd "python/FBB pipeline" && PYTHONDONTWRITEBYTECODE=1 "$VENV/bin/python" update_nba_daily.py)
 
     git add "Past FBB Data" "Past FBB Gamelog" frontend/public/nba_data frontend/public/nba_gamelog
-    if git diff --cached --quiet; then
+    # The manifest only holds a timestamp, so on its own it isn't new data.
+    if git diff --cached --quiet -- . ':!frontend/public/nba_data/manifest.json'; then
         echo "No data changes."
     else
         git commit -q -m "NBA data refresh $(date +%Y-%m-%d)"
