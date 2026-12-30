@@ -92807,22 +92807,8 @@
   },
   {
     "season": "2026",
-    "PLAYER_ID": "19810",
-    "#": "109",
-    "Player": "Darnell Mooney",
-    "Pos": "WR",
-    "Team": "NYG",
-    "GP": "13",
-    "TTL": "-88.6",
-    "AVG": "-6.8",
-    "stdev": "4.0295",
-    "improvement_score": "52.1000",
-    "consistency_score": "80.2499"
-  },
-  {
-    "season": "2026",
     "PLAYER_ID": "27446",
-    "#": "110",
+    "#": "109",
     "Player": "Isaac TeSlaa",
     "Pos": "WR",
     "Team": "DET",
@@ -92836,7 +92822,7 @@
   {
     "season": "2026",
     "PLAYER_ID": "25419",
-    "#": "111",
+    "#": "110",
     "Player": "Zachariah Branch",
     "Pos": "WR",
     "Team": "ATL",
@@ -92850,7 +92836,7 @@
   {
     "season": "2026",
     "PLAYER_ID": "26404",
-    "#": "112",
+    "#": "111",
     "Player": "Anthony Gould",
     "Pos": "WR",
     "Team": "IND",
@@ -92864,7 +92850,7 @@
   {
     "season": "2026",
     "PLAYER_ID": "27805",
-    "#": "113",
+    "#": "112",
     "Player": "Myles Price",
     "Pos": "WR",
     "Team": "MIN",
@@ -92878,7 +92864,7 @@
   {
     "season": "2026",
     "PLAYER_ID": "23000",
-    "#": "114",
+    "#": "113",
     "Player": "Brian Thomas Jr.",
     "Pos": "WR",
     "Team": "JAC",
@@ -92892,7 +92878,7 @@
   {
     "season": "2026",
     "PLAYER_ID": "17258",
-    "#": "115",
+    "#": "114",
     "Player": "Calvin Ridley",
     "Pos": "WR",
     "Team": "TEN",
@@ -92902,6 +92888,20 @@
     "stdev": "6.1137",
     "improvement_score": "56.6906",
     "consistency_score": "69.3832"
+  },
+  {
+    "season": "2026",
+    "PLAYER_ID": "19810",
+    "#": "115",
+    "Player": "Darnell Mooney",
+    "Pos": "WR",
+    "Team": "NYG",
+    "GP": "14",
+    "TTL": "-98.9",
+    "AVG": "-7.1",
+    "stdev": "3.9853",
+    "improvement_score": "47.3476",
+    "consistency_score": "80.4749"
   },
   {
     "season": "2026",
